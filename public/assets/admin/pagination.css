@@ -1,0 +1,16 @@
+.admin-pagination{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:14px;color:var(--muted);font-size:12px}
+.admin-pagination nav{display:flex;align-items:center;gap:5px;margin:0;flex-wrap:wrap}
+.admin-pagination .page-control{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 8px;border:1px solid var(--line);border-radius:8px;background:#fff;text-decoration:none;font-weight:650}
+.admin-pagination a:hover{background:#f3edff;border-color:var(--violet)}
+.admin-pagination [aria-current=page]{background:var(--violet);border-color:var(--violet);color:#fff}
+.admin-pagination [aria-disabled=true]{color:var(--soft);background:transparent}
+.admin-pagination .page-gap{padding:0 4px}
+
+/* Scoped common pagination, independent of utility frameworks and module cascade. */
+.admin-pagination{font:14px/1.4 system-ui,sans-serif;color:var(--muted,#526277);max-width:100%;min-width:0}
+.admin-pagination nav{width:auto;max-width:100%;padding:0;border:0;background:transparent;gap:6px}
+.admin-pagination .page-control{box-sizing:border-box;flex:0 0 auto;min-width:44px;min-height:44px;max-height:44px;font:600 14px/1 system-ui,sans-serif;margin:0;padding:0 10px;border-color:var(--line,#cbd5e1);color:var(--charcoal,#243047)}
+.admin-pagination [aria-current=page]{background:var(--violet,#5425b5);border-color:var(--violet,#5425b5);color:white}
+.admin-pagination [aria-disabled=true]{color:#64748b;background:#f8fafc;border-color:#cbd5e1}
+.admin-pagination .page-control:focus-visible{outline:3px solid var(--violet,#5425b5);outline-offset:2px}
+@media(max-width:600px){.admin-pagination{align-items:flex-start;flex-direction:column}.admin-pagination nav{justify-content:flex-start}}

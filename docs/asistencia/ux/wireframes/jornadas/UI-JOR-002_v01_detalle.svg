@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844"><title>UI-JOR-002 | Detalle de jornada</title>
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#f6f7f8" stroke="none"/>
+<rect x="0" y="0" width="390" height="66" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="16" y="14" width="40" height="40" rx="5" fill="#ebedef" stroke="#c6cbd0"/>
+<text x="36" y="40" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#262a2d" text-anchor="middle">CPQ</text>
+<text x="68" y="28" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#262a2d" text-anchor="start">CPQ Concreto</text>
+<text x="68" y="46" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#5d656b" text-anchor="start">Demostración</text>
+<text x="373" y="35" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#5d656b" text-anchor="end">Mi espacio</text>
+<line x1="0" y1="66" x2="390" y2="66" stroke="#c6cbd0" stroke-width="1"/>
+<text x="18" y="103" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#262a2d" text-anchor="start">Detalle de jornada</text>
+<text x="18" y="125" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="start">01/12/2026 · Originales y cálculo por versión.</text>
+<line x1="16" y1="801" x2="374" y2="801" stroke="#c6cbd0" stroke-width="1"/>
+<text x="195" y="820" font-family="Arial, sans-serif" font-size="10" font-weight="600" fill="#5d656b" text-anchor="middle">UI-JOR-002 · V01 · Wireframe</text>
+<text x="195" y="834" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#5d656b" text-anchor="middle">Datos ficticios / Tecnología Acerca</text>
+<rect x="18" y="150" width="354" height="132" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="32" y="177" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#262a2d" text-anchor="start">Estado: Por revisar</text>
+<text x="32" y="202" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Horario programado: 07:00–17:00</text>
+<text x="32" y="224" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Intervalo registrado: 9 h 58 min</text>
+<text x="32" y="246" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Pausa: 60 min · Cómputo pendiente</text>
+<text x="32" y="267" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="start">No es un reporte confirmado.</text>
+<text x="18" y="315" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#262a2d" text-anchor="start">Marcajes originales</text>
+<rect x="18" y="330" width="354" height="52" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="30" y="352" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">07:02</text>
+<text x="98" y="351" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#262a2d" text-anchor="start">Entrada</text>
+<text x="98" y="369" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="start">Obra A</text>
+<rect x="18" y="391" width="354" height="52" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="30" y="413" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">10:30</text>
+<text x="98" y="412" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#262a2d" text-anchor="start">Cambio de obra</text>
+<text x="98" y="430" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="start">Obra B</text>
+<rect x="18" y="452" width="354" height="52" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="30" y="474" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">13:00</text>
+<text x="98" y="473" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#262a2d" text-anchor="start">Inicio descanso</text>
+<text x="98" y="491" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="start">Obra B</text>
+<rect x="18" y="513" width="354" height="52" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="30" y="535" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">14:00</text>
+<text x="98" y="534" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#262a2d" text-anchor="start">Fin descanso</text>
+<text x="98" y="552" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="start">Obra B</text>
+<rect x="18" y="574" width="354" height="52" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="30" y="596" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">17:00</text>
+<text x="98" y="595" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#262a2d" text-anchor="start">Salida</text>
+<text x="98" y="613" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="start">Obra B</text>
+<text x="18" y="662" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#5d656b" text-anchor="start">Si falta un marcaje o no coincide con tu jornada,</text>
+<text x="18" y="680" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#5d656b" text-anchor="start">solicita una aclaración.</text>
+<rect x="18" y="719" width="354" height="45" rx="5" fill="#41484d" stroke="#41484d"/>
+<text x="195.0" y="746.5" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">Solicitar aclaración</text>
+</svg>

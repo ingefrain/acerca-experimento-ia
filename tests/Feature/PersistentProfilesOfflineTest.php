@@ -1,0 +1,18 @@
+<?php
+namespace Tests\Feature;
+use App\Attendance\Security\{ProfileAccess,Authorization};
+use App\Attendance\Offline\OfflineAuthorization;
+use App\Attendance\LaborAuthorities;
+use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Str;
+use Illuminate\Foundation\Testing\RefreshDatabase;
+use Tests\Concerns\CreatesOfflineCapture;
+use Tests\TestCase;
+class PersistentProfilesOfflineTest extends TestCase {
+ use RefreshDatabase,CreatesOfflineCapture;
+ public function test_p38_v1_bytes_and_signature_are_never_rewritten_and_source_is_not_substituted():void {$f=$this->offlineFixture();$o=$f['e']->organization_id;$old=DB::table('labor_offline_authorizations')->first();$this->assertSame('acerca-offline-1',$f['package']['package']['protocol']);$ref=$f['package']['package']['capabilities'][0];$original=DB::table('labor_authorities')->find($ref['id']);app(LaborAuthorities::class)->grant($this->dual,$o,['user_id'=>$this->responsible->id,'capability'=>$ref['capability'],'expires_at'=>now()->addDay()->toIso8601String(),'verified_reference'=>'Otra fuente legítima equivalente']);app(LaborAuthorities::class)->revoke($this->dual,$o,$ref['id']);$item=$this->offlineItem($f,'entry','08:00');$this->assertSame('recovery_required',$this->uploadOffline($f,[$item])['items'][0]['status']);$this->assertEquals($old,DB::table('labor_offline_authorizations')->first());}
+ public function test_p39_v2_indefinite_has_finite_twelve_hour_package_and_p40_recovers_evidence():void {$f=$this->offlineFixture();$o=$f['e']->organization_id;config(['attendance.security_management_enabled'=>true]);$this->responsible->organizations()->syncWithoutDetaching([$o=>['role'=>'organization_viewer','is_active'=>true]]);foreach(['terminal.operate','terminal.assist','terminal.offline.prepare'] as $cap)foreach(DB::table('labor_authorities')->where('organization_id',$o)->where('user_id',$this->responsible->id)->where('capability',$cap)->whereNull('revoked_at')->get() as $a)app(LaborAuthorities::class)->revoke($this->dual,$o,$a->id);
+  $s=app(ProfileAccess::class);$v=$s->preview($this->dual,$o,['action'=>'assign','command_uuid'=>(string)Str::uuid(),'template'=>'resident','scope_kind'=>'center','employer_entity_id'=>$f['employer']->id,'center_id'=>$f['center'],'user_ids'=>[$this->responsible->id],'expiry_mode'=>'indefinite','reason'=>'Perfil ficticio de captura supervisada']);$r=$s->execute($this->dual,$o,$v['token']);$f['package']=app(OfflineAuthorization::class)->prepare($this->responsible,$o,$f['terminal']['id'],['device_id'=>(string)Str::uuid(),'employment_ids'=>[$f['period']->id]]);$p=$f['package']['package'];$this->assertSame('acerca-offline-2',$p['protocol']);$this->assertSame(43200,strtotime($p['expires_at'])-strtotime($p['issued_at']));foreach($p['capabilities'] as $ref){$this->assertNull($ref['expires_at']);$this->assertArrayHasKey('source_id',$ref['provenance']);}
+  $item=$this->offlineItem($f,'entry','08:00');$d=json_decode($item['payload'],true);$d['protocol']=$p['protocol'];$item['payload']=json_encode($d);$item['digest']=hash('sha256',$item['payload']);$v=$s->preview($this->dual,$o,['action'=>'withdraw','command_uuid'=>(string)Str::uuid(),'assignment_ids'=>$r['assignment_ids'],'reason'=>'Retirada del perfil antes de reconectar']);$s->execute($this->dual,$o,$v['token']);$this->assertSame('recovery_required',$this->uploadOffline($f,[$item])['items'][0]['status']);$this->assertDatabaseCount('labor_offline_declarations',0);$this->assertSame('pending_review',$this->uploadOffline($f,[$item],true)['items'][0]['status']);$this->assertSame($item['payload'],DB::table('labor_offline_declarations')->value('payload_json'));$this->assertDatabaseCount('labor_attendance_commands',0);
+ }
+}

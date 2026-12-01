@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#f5f5f5" stroke="none"/>
+<rect x="0" y="0" width="390" height="68" rx="0" fill="#fff" stroke="none"/>
+<rect x="18" y="15" width="38" height="38" rx="8" fill="#e2e2e2" stroke="#a8a8a8"/>
+<text x="37" y="40" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" fill="#222" text-anchor="middle">LOGO</text>
+<text x="68" y="29" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#222" text-anchor="start">EMPRESA DEMO</text>
+<text x="68" y="47" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#555" text-anchor="start">Obra A · Checador</text>
+<path d="M0 68L390 68" stroke="#ccc" fill="none"/>
+<text x="20" y="94" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#666" text-anchor="start">UI-CH-003  /  BORRADOR</text>
+<text x="20" y="125" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#222" text-anchor="start">Entrada registrada</text>
+<rect x="20" y="146" width="350" height="110" rx="9" fill="#eee" stroke="#bbb"/>
+<text x="195.0" y="200" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#222" text-anchor="middle">07:02:14</text>
+<text x="195.0" y="226" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#555" text-anchor="middle">Hora del servidor · ejemplo</text>
+<rect x="20" y="269" width="350" height="89" rx="8" fill="#e6e6e6" stroke="#aaa"/>
+<text x="34" y="294" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">Registro confirmado</text>
+<text x="34" y="316" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#444" text-anchor="start">Entrada almacenada en el servidor. Conserva</text>
+<text x="34" y="334" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#444" text-anchor="start">este comprobante.</text>
+<rect x="20" y="370" width="350" height="71" rx="8" fill="#fff" stroke="#bbb"/>
+<text x="34" y="394" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">Folio: DEMO-000184</text>
+<text x="34" y="416" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#444" text-anchor="start">Obra A · QR fijo · Empleado 024</text>
+<rect x="20" y="453" width="350" height="47" rx="7" fill="#444" stroke="#444"/>
+<text x="195.0" y="482" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Finalizar</text>
+<rect x="20" y="511" width="350" height="47" rx="7" fill="#fff" stroke="#aaa"/>
+<text x="195.0" y="540" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#333" text-anchor="middle">Consultar mis reportes (iniciar sesión)</text>
+<text x="20" y="581" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#444" text-anchor="start">Este recibo no equivale a la conformidad bilateral del</text>
+<text x="20" y="598" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#444" text-anchor="start">reporte de jornada.</text>
+<path d="M20 797L370 797" stroke="#ccc" fill="none"/>
+<text x="195.0" y="821" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#666" text-anchor="middle">Tecnología ACERCA  ·  Datos ficticios</text>
+</svg>

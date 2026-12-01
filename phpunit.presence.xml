@@ -1,0 +1,1 @@
+<phpunit bootstrap="vendor/autoload.php" cacheResult="false"><testsuites><testsuite name="Presence PostgreSQL"><file>tests/Feature/SitePresenceTest.php</file><file>tests/Feature/RememberLoginTest.php</file></testsuite></testsuites></phpunit>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800"><title>UI-CON-001 | Reporte semanal · Nueva versión</title>
+<rect x="0" y="0" width="1280" height="800" rx="6" fill="#f6f7f8" stroke="none"/>
+<rect x="0" y="0" width="1280" height="64" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="18" y="14" width="40" height="36" rx="5" fill="#ebedef" stroke="#c6cbd0"/>
+<text x="38" y="37" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="middle">AC</text>
+<text x="70" y="38" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#262a2d" text-anchor="start">ACERCA / ASISTENCIA</text>
+<text x="1255" y="38" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#5d656b" text-anchor="end">CPQ Concreto · Demostración</text>
+<rect x="0" y="64" width="216" height="736" rx="0" fill="#ffffff" stroke="none"/>
+<line x1="216" y1="64" x2="216" y2="800" stroke="#c6cbd0"/>
+<text x="20" y="100" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#5d656b" text-anchor="start">CONTROL LABORAL</text>
+<text x="24" y="143" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Resumen</text>
+<text x="24" y="186" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Empleados</text>
+<text x="24" y="229" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Obras y puntos</text>
+<text x="24" y="272" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Horarios</text>
+<text x="24" y="315" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Jornadas</text>
+<text x="24" y="358" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Aclaraciones</text>
+<rect x="12" y="377" width="192" height="37" rx="5" fill="#ebedef" stroke="none"/>
+<text x="24" y="401" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">Confirmaciones</text>
+<text x="24" y="444" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Reportes</text>
+<text x="24" y="487" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Auditoría</text>
+<text x="244" y="111" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#262a2d" text-anchor="start">Reporte semanal · Nueva versión</text>
+<text x="244" y="136" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#5d656b" text-anchor="start">EMP-024 · Periodo 30/11–06/12/2026 · V2 publicada</text>
+<line x1="244" y1="762" x2="1256" y2="762" stroke="#c6cbd0"/>
+<text x="244" y="784" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">UI-CON-001 · V01 · Wireframe</text>
+<text x="1256" y="784" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="end">Datos ficticios / Tecnología Acerca</text>
+<rect x="244" y="164" width="1012" height="80" rx="6" fill="#ebedef" stroke="#c6cbd0"/>
+<text x="258" y="186" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">V1 conserva sus manifestaciones históricas</text>
+<text x="258" y="207" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#5d656b" text-anchor="start">Una captura recibida tardíamente cambió el contenido. V2 necesita dos manifestaciones nuevas; V1 no se borra ni se presenta como vigente.</text>
+<rect x="244" y="260" width="492" height="167" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="260" y="287" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#262a2d" text-anchor="start">Versión V1 · Histórica</text>
+<text x="260" y="317" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">Empresa: acuerdo · 07/12 09:10</text>
+<text x="260" y="345" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">Empleado: acuerdo · 07/12 09:32</text>
+<text x="260" y="389" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#5d656b" text-anchor="start">Motivo de sustitución: conciliación tardía.</text>
+<rect x="750" y="260" width="506" height="167" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="766" y="287" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#262a2d" text-anchor="start">Versión V2 · Vigente</text>
+<text x="766" y="317" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">Empresa: pendiente</text>
+<text x="766" y="345" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">Empleado: pendiente</text>
+<text x="766" y="383" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#5d656b" text-anchor="start">La aprobación de V1 no aplica a esta versión.</text>
+<rect x="244" y="443" width="1012" height="93" rx="5" fill="#ffffff" stroke="#c6cbd0"/>
+<rect x="244" y="443" width="1012" height="36" rx="4" fill="#ebedef" stroke="none"/>
+<text x="256" y="466" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Fecha laboral</text>
+<text x="416" y="466" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">V1</text>
+<text x="651" y="466" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">V2</text>
+<text x="886" y="466" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Motivo del cambio</text>
+<line x1="244" y1="479" x2="1256" y2="479" stroke="#c6cbd0"/>
+<text x="256" y="500" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#262a2d" text-anchor="start">02/12/2026</text>
+<text x="416" y="500" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Salida reconocida 17:00</text>
+<text x="651" y="500" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Salida reconocida 17:05</text>
+<text x="886" y="500" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Captura offline conciliada · AJ-010</text>
+<rect x="244" y="554" width="1012" height="82" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<rect x="260" y="573" width="17" height="17" rx="2" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="288" y="586" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Manifiesto como representante autorizado de la empresa mi conformidad con el contenido exacto de V2.</text>
+<text x="288" y="614" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="start">Confirmación expresa; reautenticación según política. No hay selección por defecto.</text>
+<rect x="244" y="660" width="220" height="40" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="354.0" y="685.0" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#262a2d" text-anchor="middle">Consultar V1</text>
+<rect x="752" y="660" width="242" height="40" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="873.0" y="685.0" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#262a2d" text-anchor="middle">Registrar desacuerdo</text>
+<rect x="1008" y="660" width="248" height="40" rx="6" fill="#ebedef" stroke="#c6cbd0"/>
+<text x="1132" y="685" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#5d656b" text-anchor="middle">Confirmar V2 como empresa</text>
+</svg>

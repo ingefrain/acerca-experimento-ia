@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#f5f5f5" stroke="none"/>
+<rect x="0" y="0" width="390" height="68" rx="0" fill="#fff" stroke="none"/>
+<rect x="18" y="15" width="38" height="38" rx="8" fill="#e2e2e2" stroke="#a8a8a8"/>
+<text x="37" y="40" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" fill="#222" text-anchor="middle">LOGO</text>
+<text x="68" y="29" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#222" text-anchor="start">EMPRESA DEMO</text>
+<text x="68" y="47" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#555" text-anchor="start">Residente · Con conexión</text>
+<path d="M0 68L390 68" stroke="#ccc" fill="none"/>
+<text x="20" y="94" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#666" text-anchor="start">UI-OFF-001  /  BORRADOR</text>
+<text x="20" y="125" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#222" text-anchor="start">Preparar dispositivo</text>
+<text x="20" y="160" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#444" text-anchor="start">Descarga sólo la información necesaria para la</text>
+<text x="20" y="179" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#444" text-anchor="start">captura asistida.</text>
+<rect x="20" y="196" width="350" height="90" rx="8" fill="#fff" stroke="#bbb"/>
+<text x="34" y="220" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">Centros autorizados</text>
+<text x="34" y="242" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#444" text-anchor="start">Obra A y Obra B · Personal dentro de tu</text>
+<text x="34" y="260" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#444" text-anchor="start">alcance</text>
+<rect x="20" y="298" width="350" height="90" rx="8" fill="#fff" stroke="#bbb"/>
+<text x="34" y="322" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">Vigencia de autorización</text>
+<text x="34" y="344" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#444" text-anchor="start">24 h desde emisión · hipótesis configurable</text>
+<text x="34" y="362" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#444" text-anchor="start">para pruebas</text>
+<rect x="20" y="400" width="350" height="90" rx="8" fill="#fff" stroke="#bbb"/>
+<text x="34" y="424" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">Almacenamiento local</text>
+<text x="34" y="446" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#444" text-anchor="start">Comprobar espacio, escritura y disponibilidad</text>
+<text x="34" y="464" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#444" text-anchor="start">de la aplicación.</text>
+<rect x="20" y="502" width="350" height="47" rx="7" fill="#444" stroke="#444"/>
+<text x="195.0" y="531" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Preparar o renovar</text>
+<text x="20" y="573" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#444" text-anchor="start">Si falla la preparación o caduca el permiso,</text>
+<text x="20" y="591" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#444" text-anchor="start">utiliza la libreta y regulariza después. No se</text>
+<text x="20" y="609" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#444" text-anchor="start">guardan contraseñas ni reportes privados.</text>
+<path d="M20 797L370 797" stroke="#ccc" fill="none"/>
+<text x="195.0" y="821" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#666" text-anchor="middle">Tecnología ACERCA  ·  Datos ficticios</text>
+</svg>

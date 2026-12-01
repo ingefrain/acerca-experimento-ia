@@ -1,0 +1,228 @@
+{
+  "kind": "Prototipo documental, no pruebas del motor",
+  "date": "2026-11-30",
+  "checks": [
+    "Filtro de perfiles real en prototipo.",
+    "Escape cierra modal y devuelve foco al disparador.",
+    "Edición: impacto neto, dependencia, conflicto de revisión, confirmación y toast simulados.",
+    "Pertenencia a grupo: revisar todas las capacidades antes de confirmar simulación.",
+    "Indefinido bloqueado con origen finito; alternativa temporal explícita en revisión.",
+    "Retiro conserva fuentes independientes en simulación.",
+    "Nueva definición sin personas; transición bloqueada por dependencia.",
+    "Navegación con enlaces/teclado; cero recursos HTTP/API. Diez estados por cinco anchos sin desbordamiento de página."
+  ],
+  "screens": [
+    {
+      "name": "prototipo-perfiles",
+      "width": 320
+    },
+    {
+      "name": "prototipo-perfiles",
+      "width": 390
+    },
+    {
+      "name": "prototipo-perfiles",
+      "width": 768
+    },
+    {
+      "name": "prototipo-perfiles",
+      "width": 1440
+    },
+    {
+      "name": "prototipo-perfiles",
+      "width": 1920
+    },
+    {
+      "name": "prototipo-ficha-perfil",
+      "width": 320
+    },
+    {
+      "name": "prototipo-ficha-perfil",
+      "width": 390
+    },
+    {
+      "name": "prototipo-ficha-perfil",
+      "width": 768
+    },
+    {
+      "name": "prototipo-ficha-perfil",
+      "width": 1440
+    },
+    {
+      "name": "prototipo-ficha-perfil",
+      "width": 1920
+    },
+    {
+      "name": "prototipo-impacto-perfil",
+      "width": 320
+    },
+    {
+      "name": "prototipo-impacto-perfil",
+      "width": 390
+    },
+    {
+      "name": "prototipo-impacto-perfil",
+      "width": 768
+    },
+    {
+      "name": "prototipo-impacto-perfil",
+      "width": 1440
+    },
+    {
+      "name": "prototipo-impacto-perfil",
+      "width": 1920
+    },
+    {
+      "name": "prototipo-conflicto-revision",
+      "width": 320
+    },
+    {
+      "name": "prototipo-conflicto-revision",
+      "width": 390
+    },
+    {
+      "name": "prototipo-conflicto-revision",
+      "width": 768
+    },
+    {
+      "name": "prototipo-conflicto-revision",
+      "width": 1440
+    },
+    {
+      "name": "prototipo-conflicto-revision",
+      "width": 1920
+    },
+    {
+      "name": "prototipo-grupos",
+      "width": 320
+    },
+    {
+      "name": "prototipo-grupos",
+      "width": 390
+    },
+    {
+      "name": "prototipo-grupos",
+      "width": 768
+    },
+    {
+      "name": "prototipo-grupos",
+      "width": 1440
+    },
+    {
+      "name": "prototipo-grupos",
+      "width": 1920
+    },
+    {
+      "name": "prototipo-usuarios",
+      "width": 320
+    },
+    {
+      "name": "prototipo-usuarios",
+      "width": 390
+    },
+    {
+      "name": "prototipo-usuarios",
+      "width": 768
+    },
+    {
+      "name": "prototipo-usuarios",
+      "width": 1440
+    },
+    {
+      "name": "prototipo-usuarios",
+      "width": 1920
+    },
+    {
+      "name": "prototipo-limite-origen",
+      "width": 320
+    },
+    {
+      "name": "prototipo-limite-origen",
+      "width": 390
+    },
+    {
+      "name": "prototipo-limite-origen",
+      "width": 768
+    },
+    {
+      "name": "prototipo-limite-origen",
+      "width": 1440
+    },
+    {
+      "name": "prototipo-limite-origen",
+      "width": 1920
+    },
+    {
+      "name": "prototipo-usuario",
+      "width": 320
+    },
+    {
+      "name": "prototipo-usuario",
+      "width": 390
+    },
+    {
+      "name": "prototipo-usuario",
+      "width": 768
+    },
+    {
+      "name": "prototipo-usuario",
+      "width": 1440
+    },
+    {
+      "name": "prototipo-usuario",
+      "width": 1920
+    },
+    {
+      "name": "prototipo-retirar-pertenencia",
+      "width": 320
+    },
+    {
+      "name": "prototipo-retirar-pertenencia",
+      "width": 390
+    },
+    {
+      "name": "prototipo-retirar-pertenencia",
+      "width": 768
+    },
+    {
+      "name": "prototipo-retirar-pertenencia",
+      "width": 1440
+    },
+    {
+      "name": "prototipo-retirar-pertenencia",
+      "width": 1920
+    },
+    {
+      "name": "prototipo-transicion-bloqueada",
+      "width": 320
+    },
+    {
+      "name": "prototipo-transicion-bloqueada",
+      "width": 390
+    },
+    {
+      "name": "prototipo-transicion-bloqueada",
+      "width": 768
+    },
+    {
+      "name": "prototipo-transicion-bloqueada",
+      "width": 1440
+    },
+    {
+      "name": "prototipo-transicion-bloqueada",
+      "width": 1920
+    }
+  ],
+  "result": "PASS",
+  "operational_files_unchanged": 1522,
+  "migrations_created_or_executed": false,
+  "database_connections": false,
+  "local_html_links_verified": 2551,
+  "planned_backend_tests": 48,
+  "backend_tests_executed": false,
+  "initial_test_note": "El navegador anterior no estaba disponible; se abrió uno headless aislado. La primera conexión durante su arranque falló; el recorrido completo y su repetición finalizaron PASS.",
+  "gallery_checks": [
+    "Filtro Prototipo + Diseño de seguridad laboral muestra 10 estados y enlace navegable",
+    "Galería sin desbordamiento en cinco anchos; históricos conservados"
+  ]
+}

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800"><title>UI-REP-001 | Reportes y exportaciones</title>
+<rect x="0" y="0" width="1280" height="800" rx="6" fill="#f6f7f8" stroke="none"/>
+<rect x="0" y="0" width="1280" height="64" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="18" y="14" width="40" height="36" rx="5" fill="#ebedef" stroke="#c6cbd0"/>
+<text x="38" y="37" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="middle">AC</text>
+<text x="70" y="38" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#262a2d" text-anchor="start">ACERCA / ASISTENCIA</text>
+<text x="1255" y="38" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#5d656b" text-anchor="end">CPQ Concreto · Demostración</text>
+<rect x="0" y="64" width="216" height="736" rx="0" fill="#ffffff" stroke="none"/>
+<line x1="216" y1="64" x2="216" y2="800" stroke="#c6cbd0"/>
+<text x="20" y="100" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#5d656b" text-anchor="start">CONTROL LABORAL</text>
+<text x="24" y="143" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Resumen</text>
+<text x="24" y="186" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Empleados</text>
+<text x="24" y="229" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Obras y puntos</text>
+<text x="24" y="272" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Horarios</text>
+<text x="24" y="315" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Jornadas</text>
+<text x="24" y="358" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Aclaraciones</text>
+<text x="24" y="401" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Confirmaciones</text>
+<rect x="12" y="420" width="192" height="37" rx="5" fill="#ebedef" stroke="none"/>
+<text x="24" y="444" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">Reportes</text>
+<text x="24" y="487" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Auditoría</text>
+<text x="244" y="111" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#262a2d" text-anchor="start">Reportes y exportaciones</text>
+<text x="244" y="136" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#5d656b" text-anchor="start">Consulta privada por ámbito laboral. Los formatos son candidatos, no homologación STPS.</text>
+<line x1="244" y1="762" x2="1256" y2="762" stroke="#c6cbd0"/>
+<text x="244" y="784" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">UI-REP-001 · V01 · Wireframe</text>
+<text x="1256" y="784" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="end">Datos ficticios / Tecnología Acerca</text>
+<text x="244" y="180" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Entidad patronal</text>
+<rect x="244" y="188" width="228" height="40" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="256" y="209" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Entidad de demostración v</text>
+<text x="486" y="180" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Centro</text>
+<rect x="486" y="188" width="228" height="40" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="498" y="209" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Todos los autorizados v</text>
+<text x="728" y="180" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Periodo</text>
+<rect x="728" y="188" width="228" height="40" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="740" y="209" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">30/11–06/12/2026</text>
+<text x="970" y="180" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Estado de reporte</text>
+<rect x="970" y="188" width="286" height="40" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="982" y="209" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Todos v</text>
+<rect x="244" y="256" width="1012" height="204" rx="5" fill="#ffffff" stroke="#c6cbd0"/>
+<rect x="244" y="256" width="1012" height="36" rx="4" fill="#ebedef" stroke="none"/>
+<text x="256" y="279" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Trabajador</text>
+<text x="446" y="279" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Periodo</text>
+<text x="598" y="279" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Versión</text>
+<text x="730" y="279" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Empresa</text>
+<text x="930" y="279" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Trabajador</text>
+<text x="1135" y="279" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Acción</text>
+<line x1="244" y1="292" x2="1256" y2="292" stroke="#c6cbd0"/>
+<text x="256" y="313" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#262a2d" text-anchor="start">EMP-024 · Ana T.</text>
+<text x="446" y="313" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Sem. 49</text>
+<text x="598" y="313" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">V2 vigente</text>
+<text x="730" y="313" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Confirmó</text>
+<text x="930" y="313" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Pendiente</text>
+<text x="1135" y="313" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Consultar</text>
+<line x1="244" y1="348" x2="1256" y2="348" stroke="#c6cbd0"/>
+<text x="256" y="369" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#262a2d" text-anchor="start">EMP-017 · Luis M.</text>
+<text x="446" y="369" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Sem. 49</text>
+<text x="598" y="369" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">V1 vigente</text>
+<text x="730" y="369" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Confirmó</text>
+<text x="930" y="369" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Desacuerdo</text>
+<text x="1135" y="369" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Consultar</text>
+<line x1="244" y1="404" x2="1256" y2="404" stroke="#c6cbd0"/>
+<text x="256" y="425" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#262a2d" text-anchor="start">EMP-006 · Eva R.</text>
+<text x="446" y="425" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Sem. 49</text>
+<text x="598" y="425" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">V1 vigente</text>
+<text x="730" y="425" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Confirmó</text>
+<text x="930" y="425" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Confirmó</text>
+<text x="1135" y="425" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Consultar</text>
+<rect x="244" y="480" width="1012" height="162" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="260" y="507" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#262a2d" text-anchor="start">Preparar exportación privada</text>
+<text x="260" y="536" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Formato candidato</text>
+<rect x="260" y="544" width="300" height="40" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="272" y="565" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">CSV + manifiesto v</text>
+<text x="576" y="536" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Versión</text>
+<rect x="576" y="544" width="332" height="40" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="588" y="565" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Vigentes e historial seleccionado v</text>
+<rect x="930" y="544" width="310" height="40" rx="6" fill="#44494d" stroke="#44494d"/>
+<text x="1085.0" y="569.0" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Generar exportación</text>
+<text x="260" y="612" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#5d656b" text-anchor="start">Incluye originales, ajustes, estados y manifestaciones según permiso. La descarga exige autorización vigente; no hay enlace público.</text>
+<text x="244" y="680" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#5d656b" text-anchor="start">Sin exportaciones públicas · La entrega a autoridad se realiza mediante el procedimiento aprobado.</text>
+</svg>

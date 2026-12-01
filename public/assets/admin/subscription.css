@@ -1,0 +1,600 @@
+.subscription-portal {
+    display: grid;
+    gap: 22px;
+    width: 100%;
+}
+
+.subscription-portal > .card {
+    margin: 0;
+}
+
+.subscription-overview {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.summary-card {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    min-width: 0;
+    min-height: 174px;
+    padding: 20px;
+    border: 1px solid #e8e9f0;
+    border-radius: 13px;
+    background: linear-gradient(145deg, #fff, #faf9ff);
+    box-shadow: 0 7px 20px rgb(35 25 64 / 7%);
+}
+
+.summary-card:nth-child(1) {
+    background: linear-gradient(145deg, #f3fffa, #edf9f4);
+}
+
+.summary-card:nth-child(2) {
+    background: linear-gradient(145deg, #fffaf2, #fff7ec);
+}
+
+.summary-card:nth-child(3),
+.summary-card:nth-child(4) {
+    background: linear-gradient(145deg, #fff, #f7f4ff);
+}
+
+.summary-icon {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border-radius: 50%;
+    background: #ebe3ff;
+    color: #6834bd;
+}
+
+.summary-copy {
+    display: grid;
+    gap: 3px;
+    min-width: 0;
+}
+
+.summary-label,
+.section-kicker,
+.plan-details-grid dt,
+.charge-grid dt {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+.summary-card strong,
+.summary-card small {
+    display: block;
+}
+
+.summary-card strong {
+    overflow-wrap: anywhere;
+    font-size: clamp(19px, 1.5vw, 23px);
+    line-height: 1.18;
+    letter-spacing: -.025em;
+}
+
+.summary-card small {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.summary-state.state-active .summary-icon {
+    background: #e7f7ed;
+    color: #14743e;
+}
+
+.summary-state.state-past_due .summary-icon {
+    background: #fff4d9;
+    color: #946000;
+}
+
+.summary-state.state-expired .summary-icon,
+.summary-state.state-suspended .summary-icon {
+    background: #fdecef;
+    color: #a71937;
+}
+
+.coverage-banner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 24px;
+    align-items: center;
+    padding: 20px 22px;
+    border: 1px solid #d9c9fa;
+    border-left: 5px solid var(--violet);
+    border-radius: 13px;
+    background: linear-gradient(135deg, #fbf9ff, #f4efff);
+}
+
+.coverage-heading {
+    display: flex;
+    gap: 13px;
+    align-items: flex-start;
+}
+
+.coverage-icon {
+    display: grid;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    place-items: center;
+    border-radius: 50%;
+    background: #e9ddff;
+    color: #6834bd;
+}
+
+.coverage-banner h2,
+.plan-details h2,
+.economic-section h2 {
+    margin: 3px 0 0;
+    font-size: 18px;
+}
+
+.coverage-banner p,
+.section-heading p {
+    margin: 6px 0 0;
+    color: var(--muted);
+}
+
+.coverage-facts {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 9px;
+    margin: 0;
+}
+
+.coverage-facts div {
+    padding: 8px 11px;
+    border: 1px solid #ddd1f4;
+    border-radius: 10px;
+    background: rgb(255 255 255 / 82%);
+}
+
+.coverage-facts dt {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.coverage-facts dd {
+    margin: 2px 0 0;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+.plan-details,
+.charge-card {
+    min-width: 0;
+}
+
+.plan-details-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0;
+    margin: 18px 0 0;
+}
+
+.plan-details-grid div,
+.charge-grid div {
+    min-width: 0;
+    padding: 4px 16px;
+    border-left: 1px solid var(--line);
+    border-radius: 0;
+    background: transparent;
+}
+
+.plan-details-grid div:first-child,
+.charge-grid div:first-child {
+    border-left: 0;
+    padding-left: 0;
+}
+
+.plan-details-grid div:last-child,
+.charge-grid div:last-child {
+    padding-right: 0;
+}
+
+.plan-details-grid dd,
+.charge-grid dd {
+    margin: 5px 0 0;
+    overflow-wrap: anywhere;
+    font-weight: 750;
+}
+
+.contracted-solutions {
+    margin-top: 20px;
+}
+
+.contracted-solutions h3 {
+    margin: 0 0 10px;
+    font-size: 14px;
+}
+
+.solution-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.solution-list li {
+    padding: 7px 11px;
+    border-radius: 999px;
+    background: #f1eafe;
+    color: #6834bd;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+.economic-section {
+    min-width: 0;
+}
+
+.section-heading {
+    display: grid;
+    grid-template-columns: 38px minmax(0, 1fr);
+    gap: 18px;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.section-icon,
+.charge-icon {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    place-items: center;
+    border-radius: 11px;
+    background: #f0eaff;
+    color: #6840d1;
+}
+
+.compact-heading {
+    margin-bottom: 0;
+}
+
+.charges-list {
+    display: grid;
+    gap: 12px;
+}
+
+.charge-card {
+    padding: 17px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: none;
+}
+
+.charge-card:target {
+    border-color: #7a3cff;
+    box-shadow: 0 0 0 4px rgb(122 60 255 / 12%);
+}
+
+.charge-card[id] {
+    scroll-margin-top: 90px;
+}
+
+.charge-outstanding {
+    border-color: #f0cd8b;
+    border-left: 1px solid #f0cd8b;
+    background: linear-gradient(100deg, #fffaf0, #fff 58%);
+    box-shadow: 0 8px 20px rgb(128 84 0 / 6%);
+}
+
+.charge-paid {
+    background: #fff;
+    box-shadow: none;
+    opacity: .9;
+}
+
+.charge-header {
+    display: grid;
+    grid-template-columns: 38px minmax(0, 1fr) auto;
+    gap: 13px;
+    align-items: start;
+}
+
+.charge-icon {
+    width: 36px;
+    height: 36px;
+}
+
+.charge-title {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    align-items: center;
+    min-width: 0;
+}
+
+.charge-header h3 {
+    margin: 3px 0;
+    overflow-wrap: anywhere;
+    font-size: 16px;
+}
+
+.charge-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.charge-card .badge {
+    padding: 5px 9px;
+    border-radius: 999px;
+    background: #f0edf3;
+    color: #574f60;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .03em;
+    text-transform: uppercase;
+}
+
+.charge-card .status-pending,
+.charge-card .status-partial,
+.charge-card .status-overdue {
+    background: #fff0d1;
+    color: #805400;
+}
+
+.charge-card .status-paid {
+    background: #e6f5eb;
+    color: #17693b;
+}
+
+.charge-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+    margin: 16px 0 0 51px;
+}
+
+.charge-grid dd {
+    font-variant-numeric: tabular-nums;
+}
+
+.charge-outstanding .charge-balance {
+    background: transparent;
+}
+
+.charge-note {
+    margin: 14px 0 0;
+    padding: 10px 12px;
+    border-radius: 9px;
+    background: #fff7df;
+    color: #765000;
+    font-size: 12px;
+}
+
+.checkout-action {
+    display: grid;
+    justify-items: end;
+    gap: 6px;
+    max-width: 280px;
+    margin: 0;
+}
+
+.checkout-button {
+    min-width: 220px;
+    padding: 11px 17px;
+    border: 0;
+    border-radius: 9px;
+    background: #6834bd;
+    color: #fff;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.checkout-button:hover {
+    background: #55249f;
+}
+
+.checkout-button:focus-visible {
+    outline: 3px solid rgb(104 52 189 / 28%);
+    outline-offset: 3px;
+}
+
+.checkout-action > p {
+    max-width: 620px;
+    margin: 0;
+    text-align: right;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.checkout-action .checkout-error {
+    width: 100%;
+    max-width: none;
+    padding: 10px 12px;
+    border-radius: 9px;
+    background: #fdecef;
+    color: #941a33;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.payments-table {
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    background: #fff;
+}
+
+.payments-head,
+.payment-row {
+    display: grid;
+    grid-template-columns: 130px minmax(180px, 1.6fr) 120px minmax(150px, 1fr) minmax(130px, 1fr);
+    gap: 14px;
+    align-items: center;
+    padding: 14px 16px;
+}
+
+.payments-head {
+    background: #f5f3fa;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+.payment-row {
+    border-top: 1px solid var(--line);
+}
+
+.payment-row:hover {
+    background: #fcfbff;
+}
+
+.payment-row > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.payment-row small {
+    display: block;
+    margin-top: 3px;
+    color: var(--muted);
+}
+
+.payment-value {
+    font-variant-numeric: tabular-nums;
+}
+
+.empty-portal-state {
+    text-align: center;
+}
+
+@media (max-width: 1150px) {
+    .subscription-overview {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .plan-details-grid,
+    .charge-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .charge-header {
+        grid-template-columns: 38px minmax(0, 1fr);
+    }
+
+    .checkout-action {
+        grid-column: 2;
+        justify-items: start;
+        max-width: none;
+    }
+
+    .checkout-action > p {
+        text-align: left;
+    }
+}
+
+@media (max-width: 800px) {
+    .coverage-banner {
+        grid-template-columns: 1fr;
+    }
+
+    .coverage-facts {
+        justify-content: flex-start;
+    }
+
+    .plan-details-grid,
+    .charge-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .charge-grid {
+        margin-left: 0;
+    }
+
+    .payments-table {
+        display: grid;
+        gap: 12px;
+        overflow: visible;
+        border: 0;
+        background: transparent;
+    }
+
+    .payments-head {
+        display: none;
+    }
+
+    .payment-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px 18px;
+        padding: 16px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: #fff;
+    }
+
+    .payment-row > div::before {
+        display: block;
+        margin-bottom: 3px;
+        color: var(--muted);
+        content: attr(data-label);
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: .04em;
+        text-transform: uppercase;
+    }
+}
+
+@media (max-width: 560px) {
+    .subscription-overview,
+    .plan-details-grid,
+    .charge-grid,
+    .payment-row {
+        grid-template-columns: 1fr;
+    }
+
+    .coverage-banner,
+    .charge-card {
+        padding: 17px;
+    }
+
+    .section-heading {
+        display: grid;
+    }
+
+    .charge-header {
+        grid-template-columns: 36px minmax(0, 1fr);
+    }
+
+    .checkout-action {
+        grid-column: 1 / -1;
+        justify-items: stretch;
+        padding-top: 13px;
+        border-top: 1px solid var(--line);
+    }
+
+    .checkout-action {
+        align-items: stretch;
+    }
+
+    .checkout-button {
+        width: 100%;
+    }
+
+    .checkout-action > p {
+        text-align: left;
+    }
+}
+
+/* Trial offers use the existing cards and controls, stacked first on phones. */
+.trial-plan-choices { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.trial-plan-choices > .card { min-width: 0; overflow-wrap: anywhere; }
+.trial-plan-choices button { min-height: 44px; max-width: 100%; white-space: normal; }
+@media (min-width: 800px) { .trial-plan-choices { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

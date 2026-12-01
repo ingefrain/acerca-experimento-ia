@@ -1,0 +1,11 @@
+BORRADOR PARA REVISIÓN Y PUBLICACIÓN EXPRESA. NO PUBLICADO.
+
+Conservación de fotografías de Fichas de producto
+
+Para nuevas pruebas gratuitas sujetas a esta política, si el negocio no contrata Fichas de producto, sus fotografías podrán eliminarse después de 30 días desde el vencimiento de la prueba. Para nuevas contrataciones pagadas sujetas a esta política, podrán eliminarse después de 90 días desde el fin de la cobertura efectiva de Fichas, incluido el periodo de gracia aplicable. La contratación o regularización del servicio antes del vencimiento cancela la elegibilidad de eliminación.
+
+Esta regla se refiere exclusivamente a las fotografías. No elimina las fichas, Leads ni los registros legales o comerciales, sujetos a sus propias políticas. No modifica retroactivamente condiciones de pruebas ni contratos históricos. El negocio debe conservar sus originales fuera de ACERCA.
+
+Pendientes antes de activar eliminación: publicación y aceptación de la versión aplicable; identificación persistente de su alcance prospectivo y de la fecha real del fin de cobertura; política de copias de seguridad y su retención. Un respaldo PostgreSQL no incluye fotografías. No prometer eliminación inmediata de las copias de seguridad ni recuperación de archivos ya retirados sin definir esos procedimientos.
+
+Estado técnico: no existe tarea, comando ni programación de borrado por inactividad. Despublicar una ficha conserva su fotografía. El reemplazo elimina sólo un archivo administrado que haya quedado sin referencias, después de confirmar la transacción. Las referencias compartidas en fotos, logos, portadas y productos de Menús se comprueban antes de retirarlo. Antes de una futura eliminación deberá verificarse nuevamente la cobertura vigente bajo bloqueo, para proteger renovaciones y regularizaciones concurrentes.

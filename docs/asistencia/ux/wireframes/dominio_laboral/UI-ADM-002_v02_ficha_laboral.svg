@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800"><title>UI-ADM-002 · Ficha laboral</title>
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#f5f6f7" stroke="none"/>
+<rect x="0" y="0" width="1280" height="66" rx="0" fill="#fff" stroke="none"/>
+<text x="30" y="41" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#272b30" text-anchor="start">acerca</text>
+<text x="220" y="39" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#272b30" text-anchor="start">CPQ Concreto · Demostración</text>
+<text x="1245" y="39" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596169" text-anchor="end">Responsable autorizado</text>
+<rect x="0" y="66" width="204" height="734" rx="0" fill="#e8eaed" stroke="none"/>
+<text x="27" y="105" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Resumen</text>
+<rect x="12" y="131" width="180" height="39" rx="5" fill="#fff" stroke="#c9ced2"/>
+<text x="27" y="154" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#272b30" text-anchor="start">Empleados</text>
+<text x="27" y="203" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Obras</text>
+<text x="27" y="252" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Horarios</text>
+<text x="27" y="301" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Jornadas</text>
+<text x="27" y="350" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Reportes</text>
+<text x="27" y="399" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Configuración</text>
+<text x="236" y="111" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#272b30" text-anchor="start">Ficha laboral · 024</text>
+<text x="236" y="139" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#596169" text-anchor="start">Identidad laboral y cuenta de Acerca son conceptos diferentes.</text>
+<rect x="1085" y="87" width="152" height="38" rx="6" fill="#fff" stroke="#c9ced2"/>
+<text x="1161.0" y="111.0" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#272b30" text-anchor="middle">⚙  Avanzado</text>
+<rect x="236" y="167" width="1002" height="113" rx="8" fill="#fff" stroke="#c9ced2"/>
+<text x="259" y="198" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#272b30" text-anchor="start">Trabajador de demostración</text>
+<text x="259" y="225" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#272b30" text-anchor="start">Número 024 · Relación laboral activa</text>
+<text x="259" y="251" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#596169" text-anchor="start">Cuenta personal: sin vincular · Acceso al portal: pendiente</text>
+<rect x="1032" y="200" width="180" height="42" rx="6" fill="#444a50" stroke="#444a50"/>
+<text x="1122.0" y="226.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Invitar trabajador</text>
+<rect x="236" y="298" width="488" height="209" rx="8" fill="#fff" stroke="#c9ced2"/>
+<text x="258" y="331" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#272b30" text-anchor="start">Relación actual</text>
+<text x="258" y="363" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Entidad patronal: Entidad de demostración</text>
+<text x="258" y="391" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Alta: 04 ene 2027</text>
+<text x="258" y="419" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Centro: Obra A</text>
+<text x="258" y="447" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Horario: Diurno</text>
+<rect x="258" y="459" width="205" height="36" rx="6" fill="#fff" stroke="#c9ced2"/>
+<text x="360.5" y="482.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#272b30" text-anchor="middle">Ver asignaciones</text>
+<rect x="744" y="298" width="494" height="209" rx="8" fill="#fff" stroke="#c9ced2"/>
+<text x="766" y="331" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#272b30" text-anchor="start">Acceso y dispositivos</text>
+<text x="766" y="363" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#272b30" text-anchor="start">Sin cuenta activa</text>
+<text x="766" y="390" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Puede registrar mediante captura asistida.</text>
+<text x="766" y="420" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#596169" text-anchor="start">No es una baja laboral.</text>
+<rect x="766" y="459" width="205" height="36" rx="6" fill="#fff" stroke="#c9ced2"/>
+<text x="868.5" y="482.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#272b30" text-anchor="middle">Gestionar acceso</text>
+<rect x="236" y="525" width="1002" height="193" rx="8" fill="#fff" stroke="#c9ced2"/>
+<text x="258" y="558" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#272b30" text-anchor="start">Historial laboral</text>
+<line x1="258" y1="571" x2="1216" y2="571" stroke="#c9ced2"/>
+<text x="258" y="600" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#272b30" text-anchor="start">Relación actual</text>
+<text x="508" y="600" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">04 ene 2027 — vigente</text>
+<text x="940" y="600" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Activa</text>
+<line x1="258" y1="617" x2="1216" y2="617" stroke="#c9ced2"/>
+<text x="258" y="645" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#272b30" text-anchor="start">Relación anterior (ejemplo)</text>
+<text x="508" y="645" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">2025 — 2026</text>
+<text x="940" y="645" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Finalizada</text>
+<text x="258" y="692" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596169" text-anchor="start">Baja o recontratación: conservar referencias y registros anteriores.</text>
+</svg>

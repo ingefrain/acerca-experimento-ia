@@ -1,0 +1,160 @@
+{
+  "version": "0.1",
+  "estado": "propuesta estática",
+  "pantallas": [
+    {
+      "archivo": "UI-ORG-003_v01_mockup_responsables.svg",
+      "pantalla": "Responsables, facultades y alcance",
+      "width": 1440,
+      "height": 920,
+      "sha256": "9284d3d3f8884270cb758cef9528ab567cfcd1cfc0d33ff1d96679b323478268"
+    },
+    {
+      "archivo": "UI-ORG-003_v01_mockup_delegacion.svg",
+      "pantalla": "Delegación explícita por obra y vigencia",
+      "width": 1440,
+      "height": 920,
+      "sha256": "b989143b2e8f60b4c9e6cf0eb47aeb8cbef2920f70346f8901b55e291d8a4b63"
+    },
+    {
+      "archivo": "UI-ORG-003_v01_mockup_revocacion.svg",
+      "pantalla": "Revocación de una delegación sin borrar evidencia",
+      "width": 1440,
+      "height": 920,
+      "sha256": "700f2b4da25a3102f8b5230dfccf4364d3c39491382278bbba0931646570836e"
+    },
+    {
+      "archivo": "UI-VIN-003_v01_mockup_administracion.svg",
+      "pantalla": "Gestión de credenciales laborales por empleado",
+      "width": 1440,
+      "height": 920,
+      "sha256": "efb6e3f0c9ad04b662de72567b6b2683d880dbe22546445dfaf3ee5f17d2540e"
+    },
+    {
+      "archivo": "UI-PRI-001_v01_mockup_editor.svg",
+      "pantalla": "Edición de aviso laboral independiente",
+      "width": 1440,
+      "height": 920,
+      "sha256": "7bf8d4d59b91c0190c4a1581f6c7d77d9863be6e1a193d1c51820ac6a5de5beb"
+    },
+    {
+      "archivo": "UI-PRI-001_v01_mockup_publicacion.svg",
+      "pantalla": "Revisión y bloqueo de aviso no validado",
+      "width": 1440,
+      "height": 920,
+      "sha256": "e9fa4772ffe2cc4d479c6d69c0f2c9b858ce66d708cac890aaec027a6cfb0bde"
+    },
+    {
+      "archivo": "UI-PRI-001_v01_mockup_conservacion.svg",
+      "pantalla": "Conservación y acceso de salida por categoría",
+      "width": 1440,
+      "height": 920,
+      "sha256": "2fc7bc8db138c0f784721b4ba63a000e768ac62ca8328bf9b8503bb2807bf7a7"
+    },
+    {
+      "archivo": "UI-PRI-001_v01_mockup_solicitudes.svg",
+      "pantalla": "Bandeja de solicitudes de derechos",
+      "width": 1440,
+      "height": 920,
+      "sha256": "f6f58fd5d94f8625b18bc420f81bb82e0daeb5245bb2023693f8c1c14a9ceee7"
+    },
+    {
+      "archivo": "UI-PRI-001_v01_mockup_solicitud_detalle.svg",
+      "pantalla": "Revisión de solicitud y entrega privada condicionada",
+      "width": 1440,
+      "height": 920,
+      "sha256": "e530b206e6e550f8903caef145b7f9edf2e5b5348ce11d802a8197389eaf2456"
+    },
+    {
+      "archivo": "UI-AUD-001_v01_mockup_trazabilidad.svg",
+      "pantalla": "Bandeja de actuaciones con filtros y alcance",
+      "width": 1440,
+      "height": 920,
+      "sha256": "e635b569762277b99af9fbc35527624fb18529828de75238352d8d66d4535ba6"
+    },
+    {
+      "archivo": "UI-AUD-001_v01_mockup_detalle.svg",
+      "pantalla": "Trazabilidad de original, solicitud, ajuste y cálculo",
+      "width": 1440,
+      "height": 920,
+      "sha256": "8e39afb3ae0f7ad2111331736d73a024386359dcbb3c574339edcfad13b1962f"
+    },
+    {
+      "archivo": "UI-VIN-002_v01_mockup_autorizacion.svg",
+      "pantalla": "Autorización supervisada mediante coincidencia",
+      "width": 1440,
+      "height": 920,
+      "sha256": "6feba48b704872129cbfcfb4e5c6c0cdb08fdd7d60c8cc7f21250c0459d6b097"
+    },
+    {
+      "archivo": "UI-PRI-001_v01_mockup_recepcion.svg",
+      "pantalla": "Recepción del aviso: texto y finalidad separados",
+      "width": 390,
+      "height": 844,
+      "sha256": "ca8306df8d594bbd3f7a3a995d80307786b568d1a6947167aa5581be67c7ec32"
+    },
+    {
+      "archivo": "UI-PRI-001_v01_mockup_constancia.svg",
+      "pantalla": "Constancia de recepción versionada, ejemplo futuro",
+      "width": 390,
+      "height": 844,
+      "sha256": "667fe2e21df1e2c257ecfcfb0ffe4b7614021bac97caa76e95cdb0dcbad4b926"
+    },
+    {
+      "archivo": "UI-VIN-001_v01_mockup_desafio.svg",
+      "pantalla": "Solicitud de vinculación supervisada, lado trabajador",
+      "width": 390,
+      "height": 844,
+      "sha256": "b0cde58e6115b83af0d3b9c30c7b75b5349fe4f69395fea7316feb1a28e864f5"
+    },
+    {
+      "archivo": "UI-VIN-003_v01_mockup_dispositivos.svg",
+      "pantalla": "Dispositivos laborales propios y estado",
+      "width": 390,
+      "height": 844,
+      "sha256": "5880fb4250d3d77d8805bbaa195394f2a2429fc7e1386105eecb64ebb62fbcc6"
+    },
+    {
+      "archivo": "UI-VIN-003_v01_mockup_revocar.svg",
+      "pantalla": "Revocación propia de una credencial laboral",
+      "width": 390,
+      "height": 844,
+      "sha256": "15a1fd71a4ab53802e3839cd31de8c4aeb273eebd72437f8a6c69b5df3fa7441"
+    },
+    {
+      "archivo": "UI-NOT-001_v01_mockup_preferencias.svg",
+      "pantalla": "Web Push voluntario y canales alternativos",
+      "width": 390,
+      "height": 844,
+      "sha256": "254a1a13b84b326b7f706abb59cc1d938c82057101c50e49ca546c8f5de20c53"
+    },
+    {
+      "archivo": "UI-PRI-001_v01_mockup_historico.svg",
+      "pantalla": "Acceso histórico con organización activa y concesión vigente",
+      "width": 390,
+      "height": 844,
+      "sha256": "808d1fa0a73e1fa6e21a00c662a24301bf4b63b2fc21e4ed9fc3fa11fe0f0d93"
+    },
+    {
+      "archivo": "UI-PRI-001_v01_mockup_salida.svg",
+      "pantalla": "Organización inactiva: sin bypass, canal de salida previsto",
+      "width": 390,
+      "height": 844,
+      "sha256": "6d3e0eb0e5f735ca6f53c74b94ceb314b5253953cda7d72c45ac0c8b615ff36b"
+    },
+    {
+      "archivo": "UI-PRI-001_v01_mockup_ejercicio_derechos.svg",
+      "pantalla": "Solicitud de derechos, sin entrega automática",
+      "width": 390,
+      "height": 844,
+      "sha256": "92c8104f20080ad4907c0b843a76bc396beb4ade3d286e380932c89cd168b48c"
+    },
+    {
+      "archivo": "UI-AUT-005_v01_mockup_recuperacion.svg",
+      "pantalla": "Recuperación global separada de la vinculación laboral",
+      "width": 390,
+      "height": 844,
+      "sha256": "8f24828eca8e14aa374117d711d4ea01f9bfc6b0d7e1ecc6f13ff44a1425bc11"
+    }
+  ]
+}

@@ -1,0 +1,1406 @@
+{
+    "account_activations": {
+        "columns": [
+            "created_at",
+            "created_by",
+            "expires_at",
+            "id",
+            "organization_id",
+            "revoked_at",
+            "token_hash",
+            "updated_at",
+            "used_at",
+            "user_id"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "created_by"
+                ],
+                "table": "users",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "user_id"
+                ],
+                "table": "users",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "analytics_events": {
+        "columns": [
+            "created_at",
+            "event_type",
+            "id",
+            "ip_hash",
+            "metadata",
+            "organization_id",
+            "referrer",
+            "smart_link_id",
+            "source",
+            "user_agent"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "smart_link_id"
+                ],
+                "table": "smart_links",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "appointments": {
+        "columns": [
+            "branch_id",
+            "confirmation_token_hash",
+            "created_at",
+            "customer_confirmed_at",
+            "customer_email",
+            "customer_name",
+            "customer_phone",
+            "duration_minutes",
+            "ends_at",
+            "id",
+            "notes",
+            "organization_id",
+            "public_reference",
+            "requires_customer_confirmation",
+            "service_id",
+            "source",
+            "staff_member_id",
+            "starts_at",
+            "status",
+            "updated_at"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "branch_id"
+                ],
+                "table": "branches",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "service_id"
+                ],
+                "table": "services",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "staff_member_id"
+                ],
+                "table": "staff_members",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "billing_events": {
+        "columns": [
+            "action",
+            "attempts",
+            "available_at",
+            "created_at",
+            "deduplication_key",
+            "id",
+            "last_error",
+            "organization_id",
+            "payload",
+            "processed_at",
+            "provider",
+            "provider_account_id",
+            "provider_environment",
+            "provider_event_id",
+            "received_at",
+            "resource_id",
+            "status",
+            "topic",
+            "updated_at"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "billing_operations": {
+        "columns": [
+            "attempts",
+            "billing_plan_version_id",
+            "charge_id",
+            "completed_at",
+            "created_at",
+            "id",
+            "idempotency_key",
+            "kind",
+            "last_error",
+            "next_attempt_at",
+            "organization_id",
+            "provider",
+            "provider_account_id",
+            "provider_environment",
+            "provider_resource_id",
+            "request_data",
+            "status",
+            "subscription_id",
+            "updated_at"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "billing_plan_version_id"
+                ],
+                "table": "billing_plan_versions",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "charge_id"
+                ],
+                "table": "charges",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "subscription_id"
+                ],
+                "table": "subscriptions",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "billing_plan_versions": {
+        "columns": [
+            "amount",
+            "billing_interval",
+            "created_at",
+            "currency",
+            "id",
+            "is_active",
+            "plan_id",
+            "provider",
+            "provider_account_id",
+            "provider_environment",
+            "provider_plan_id",
+            "trial_days",
+            "updated_at",
+            "version"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "plan_id"
+                ],
+                "table": "plans",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "branches": {
+        "columns": [
+            "address",
+            "created_at",
+            "email",
+            "id",
+            "is_active",
+            "name",
+            "organization_id",
+            "phone",
+            "slug",
+            "updated_at"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "cache": {
+        "columns": [
+            "expiration",
+            "key",
+            "value"
+        ],
+        "foreign": []
+    },
+    "cache_locks": {
+        "columns": [
+            "expiration",
+            "key",
+            "owner"
+        ],
+        "foreign": []
+    },
+    "charges": {
+        "columns": [
+            "amount",
+            "concept",
+            "created_at",
+            "currency",
+            "due_date",
+            "id",
+            "kind",
+            "organization_id",
+            "period_end",
+            "period_start",
+            "provider",
+            "provider_account_id",
+            "provider_environment",
+            "provider_invoice_id",
+            "provider_invoice_status",
+            "provider_updated_at",
+            "status",
+            "subscription_id",
+            "updated_at"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "subscription_id"
+                ],
+                "table": "subscriptions",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "commercial_solutions": {
+        "columns": [
+            "commercial_layer",
+            "created_at",
+            "description",
+            "id",
+            "is_active",
+            "name",
+            "slug",
+            "updated_at"
+        ],
+        "foreign": []
+    },
+    "failed_jobs": {
+        "columns": [
+            "connection",
+            "exception",
+            "failed_at",
+            "id",
+            "payload",
+            "queue",
+            "uuid"
+        ],
+        "foreign": []
+    },
+    "job_batches": {
+        "columns": [
+            "cancelled_at",
+            "created_at",
+            "failed_job_ids",
+            "failed_jobs",
+            "finished_at",
+            "id",
+            "name",
+            "options",
+            "pending_jobs",
+            "total_jobs"
+        ],
+        "foreign": []
+    },
+    "jobs": {
+        "columns": [
+            "attempts",
+            "available_at",
+            "created_at",
+            "id",
+            "payload",
+            "queue",
+            "reserved_at"
+        ],
+        "foreign": []
+    },
+    "leads": {
+        "columns": [
+            "business_name",
+            "city",
+            "created_at",
+            "email",
+            "id",
+            "interested_service",
+            "message",
+            "metadata",
+            "name",
+            "organization_id",
+            "phone",
+            "source",
+            "status",
+            "updated_at"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "legal_acceptances": {
+        "columns": [
+            "accepted_at",
+            "created_at",
+            "document_id",
+            "id",
+            "kind",
+            "lead_id",
+            "metadata",
+            "occurred_at",
+            "organization_id",
+            "source",
+            "updated_at",
+            "user_id"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "document_id"
+                ],
+                "table": "legal_documents",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "lead_id"
+                ],
+                "table": "leads",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "user_id"
+                ],
+                "table": "users",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "legal_documents": {
+        "columns": [
+            "content",
+            "created_at",
+            "created_by",
+            "effective_at",
+            "external_url",
+            "id",
+            "organization_id",
+            "privacy_email",
+            "published_at",
+            "responsible_name",
+            "scope_key",
+            "status",
+            "title",
+            "type",
+            "updated_at",
+            "version"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "created_by"
+                ],
+                "table": "users",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "menu_categories": {
+        "columns": [
+            "created_at",
+            "description",
+            "id",
+            "is_active",
+            "menu_id",
+            "name",
+            "sort_order",
+            "updated_at"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "menu_id"
+                ],
+                "table": "menus",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "menu_items": {
+        "columns": [
+            "created_at",
+            "description",
+            "id",
+            "image_path",
+            "is_active",
+            "menu_category_id",
+            "name",
+            "price",
+            "sort_order",
+            "updated_at"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "menu_category_id"
+                ],
+                "table": "menu_categories",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "menus": {
+        "columns": [
+            "branch_id",
+            "created_at",
+            "currency",
+            "description",
+            "id",
+            "is_active",
+            "name",
+            "organization_id",
+            "slug",
+            "updated_at"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "branch_id"
+                ],
+                "table": "branches",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "microsite_links": {
+        "columns": [
+            "created_at",
+            "icon",
+            "id",
+            "is_active",
+            "label",
+            "microsite_id",
+            "sort_order",
+            "type",
+            "updated_at",
+            "url"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "microsite_id"
+                ],
+                "table": "microsites",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "microsites": {
+        "columns": [
+            "branch_id",
+            "cover_path",
+            "created_at",
+            "description",
+            "id",
+            "is_active",
+            "logo_path",
+            "organization_id",
+            "primary_color",
+            "secondary_color",
+            "slug",
+            "title",
+            "updated_at"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "branch_id"
+                ],
+                "table": "branches",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "migrations": {
+        "columns": [
+            "batch",
+            "id",
+            "migration"
+        ],
+        "foreign": []
+    },
+    "notifications": {
+        "columns": [
+            "created_at",
+            "data",
+            "id",
+            "notifiable_id",
+            "notifiable_type",
+            "read_at",
+            "type",
+            "updated_at"
+        ],
+        "foreign": []
+    },
+    "organization_followups": {
+        "columns": [
+            "completed_at",
+            "completed_by",
+            "created_at",
+            "due_date",
+            "id",
+            "note",
+            "organization_id",
+            "updated_at",
+            "user_id"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "completed_by"
+                ],
+                "table": "users",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "user_id"
+                ],
+                "table": "users",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "organization_notes": {
+        "columns": [
+            "created_at",
+            "id",
+            "note",
+            "organization_id",
+            "updated_at",
+            "user_id"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "user_id"
+                ],
+                "table": "users",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "organization_user": {
+        "columns": [
+            "created_at",
+            "is_active",
+            "organization_id",
+            "role",
+            "updated_at",
+            "user_id"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "user_id"
+                ],
+                "table": "users",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "organizations": {
+        "columns": [
+            "address",
+            "business_type",
+            "contact_name",
+            "created_at",
+            "email",
+            "id",
+            "is_active",
+            "name",
+            "notes",
+            "phone",
+            "requires_customer_confirmation",
+            "setup_completed_at",
+            "setup_verifications",
+            "slug",
+            "updated_at"
+        ],
+        "foreign": []
+    },
+    "password_reset_tokens": {
+        "columns": [
+            "created_at",
+            "email",
+            "token"
+        ],
+        "foreign": []
+    },
+    "payments": {
+        "columns": [
+            "amount",
+            "charge_id",
+            "concept",
+            "created_at",
+            "created_by",
+            "currency",
+            "id",
+            "idempotency_key",
+            "notes",
+            "organization_id",
+            "origin",
+            "paid_at",
+            "payment_method",
+            "provider",
+            "provider_account_id",
+            "provider_environment",
+            "provider_payment_id",
+            "provider_status",
+            "provider_updated_at",
+            "reference",
+            "subscription_id",
+            "updated_at"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "charge_id"
+                ],
+                "table": "charges",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "created_by"
+                ],
+                "table": "users",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "subscription_id"
+                ],
+                "table": "subscriptions",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "plan_solutions": {
+        "columns": [
+            "commercial_solution_id",
+            "created_at",
+            "id",
+            "limits",
+            "limits_schema_version",
+            "plan_id",
+            "updated_at"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "commercial_solution_id"
+                ],
+                "table": "commercial_solutions",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "plan_id"
+                ],
+                "table": "plans",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "plans": {
+        "columns": [
+            "billing_interval",
+            "created_at",
+            "currency",
+            "description",
+            "id",
+            "is_active",
+            "name",
+            "price",
+            "slug",
+            "updated_at"
+        ],
+        "foreign": []
+    },
+    "privacy_requests": {
+        "columns": [
+            "created_at",
+            "description",
+            "id",
+            "organization_id",
+            "requested_at",
+            "requester_email",
+            "requester_name",
+            "resolution_notes",
+            "resolved_at",
+            "status",
+            "type",
+            "updated_at",
+            "user_id"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "user_id"
+                ],
+                "table": "users",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "sandbox_demo_records": {
+        "columns": [
+            "fingerprint",
+            "id",
+            "identity_hash",
+            "logical_key",
+            "row_key",
+            "run_id",
+            "table_name"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "run_id"
+                ],
+                "table": "sandbox_demo_runs",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "sandbox_demo_runs": {
+        "columns": [
+            "actor_id",
+            "base_date",
+            "created_at",
+            "dataset",
+            "id",
+            "manifest_hash",
+            "plan_hash",
+            "status",
+            "summary",
+            "updated_at",
+            "version"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "actor_id"
+                ],
+                "table": "users",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "schedule_blocks": {
+        "columns": [
+            "branch_id",
+            "created_at",
+            "ends_at",
+            "id",
+            "organization_id",
+            "reason",
+            "staff_member_id",
+            "starts_at",
+            "updated_at"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "branch_id"
+                ],
+                "table": "branches",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "staff_member_id"
+                ],
+                "table": "staff_members",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "service_staff_member": {
+        "columns": [
+            "created_at",
+            "service_id",
+            "staff_member_id",
+            "updated_at"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "service_id"
+                ],
+                "table": "services",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "staff_member_id"
+                ],
+                "table": "staff_members",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "services": {
+        "columns": [
+            "branch_id",
+            "created_at",
+            "description",
+            "duration_minutes",
+            "id",
+            "is_active",
+            "name",
+            "organization_id",
+            "price",
+            "updated_at"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "branch_id"
+                ],
+                "table": "branches",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "sessions": {
+        "columns": [
+            "id",
+            "ip_address",
+            "last_activity",
+            "payload",
+            "user_agent",
+            "user_id"
+        ],
+        "foreign": []
+    },
+    "smart_links": {
+        "columns": [
+            "branch_id",
+            "code",
+            "created_at",
+            "destination_type",
+            "destination_url",
+            "id",
+            "is_active",
+            "name",
+            "organization_id",
+            "updated_at"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "branch_id"
+                ],
+                "table": "branches",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "staff_members": {
+        "columns": [
+            "avatar_path",
+            "bio",
+            "branch_id",
+            "created_at",
+            "email",
+            "id",
+            "is_active",
+            "name",
+            "organization_id",
+            "phone",
+            "updated_at"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "branch_id"
+                ],
+                "table": "branches",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "subscription_solutions": {
+        "columns": [
+            "commercial_solution_id",
+            "created_at",
+            "id",
+            "limits",
+            "limits_schema_version",
+            "solution_name_snapshot",
+            "subscription_id",
+            "updated_at"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "commercial_solution_id"
+                ],
+                "table": "commercial_solutions",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "subscription_id"
+                ],
+                "table": "subscriptions",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "subscription_state_changes": {
+        "columns": [
+            "created_at",
+            "from_status",
+            "id",
+            "organization_id",
+            "subscription_id",
+            "to_status",
+            "user_id"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "subscription_id"
+                ],
+                "table": "subscriptions",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "user_id"
+                ],
+                "table": "users",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "subscriptions": {
+        "columns": [
+            "amount",
+            "billing_interval",
+            "billing_mode",
+            "cancel_at_period_end",
+            "cancel_requested_at",
+            "cancelled_at",
+            "commercial_terms_confirmed_at",
+            "commercial_terms_confirmed_by",
+            "created_at",
+            "currency",
+            "ends_at",
+            "external_reference",
+            "grace_ends_at",
+            "id",
+            "is_current",
+            "last_synced_at",
+            "notes",
+            "organization_id",
+            "paid_through",
+            "plan_id",
+            "provider",
+            "provider_account_id",
+            "provider_environment",
+            "provider_next_payment_at",
+            "provider_plan_version_id",
+            "provider_status",
+            "provider_subscription_id",
+            "provider_updated_at",
+            "renews_at",
+            "starts_at",
+            "status",
+            "trial_ends_at",
+            "updated_at",
+            "usage_timezone"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "commercial_terms_confirmed_by"
+                ],
+                "table": "users",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "plan_id"
+                ],
+                "table": "plans",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "provider_plan_version_id"
+                ],
+                "table": "billing_plan_versions",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    },
+    "users": {
+        "columns": [
+            "activation_pending",
+            "created_at",
+            "email",
+            "email_verified_at",
+            "id",
+            "is_active",
+            "is_super_admin",
+            "name",
+            "password",
+            "remember_token",
+            "updated_at",
+            "welcome_seen_at"
+        ],
+        "foreign": []
+    },
+    "working_hours": {
+        "columns": [
+            "branch_id",
+            "created_at",
+            "day_of_week",
+            "end_time",
+            "id",
+            "is_active",
+            "organization_id",
+            "staff_member_id",
+            "start_time",
+            "updated_at"
+        ],
+        "foreign": [
+            {
+                "columns": [
+                    "branch_id"
+                ],
+                "table": "branches",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "organization_id"
+                ],
+                "table": "organizations",
+                "foreign": [
+                    "id"
+                ]
+            },
+            {
+                "columns": [
+                    "staff_member_id"
+                ],
+                "table": "staff_members",
+                "foreign": [
+                    "id"
+                ]
+            }
+        ]
+    }
+}

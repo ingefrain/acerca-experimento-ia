@@ -1,0 +1,1 @@
+<ol class="booking-steps" aria-label="Pasos de reserva">@foreach(['Servicio', 'Fecha y hora', 'Profesional', 'Datos', 'Resumen'] as $label)<li @if($loop->iteration === $currentStep) aria-current="step" @endif class="{{ $loop->iteration <= $currentStep ? 'reached' : '' }}"><span>{{ $loop->iteration }}</span>{{ $label }}</li>@endforeach</ol>

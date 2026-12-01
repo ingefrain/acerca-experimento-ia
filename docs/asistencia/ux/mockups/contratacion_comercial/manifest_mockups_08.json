@@ -1,0 +1,167 @@
+{
+  "version": "0.1",
+  "estado": "propuesta estática",
+  "pantallas": [
+    {
+      "archivo": "UI-ORG-001_v01_mockup_catalogo_soluciones.svg",
+      "pantalla": "Catálogo interno y nueva capa Operación",
+      "width": 1440,
+      "height": 920,
+      "sha256": "7bef923363cc1647bf22565c3451bbb6e10ec6a7e0fbfefcbf476d9af5e62698"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_solucion_borrador.svg",
+      "pantalla": "Identidad y puertas de activación",
+      "width": 1440,
+      "height": 920,
+      "sha256": "5023de6219c71a486cf717e39d9d31a75d4ae2846c0c53a7eba7790b71b9a766"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_niveles.svg",
+      "pantalla": "Niveles y capacidades comerciales candidatas",
+      "width": 1440,
+      "height": 920,
+      "sha256": "ef685dfffd6338db954b57a047e63a554595f1ee02cfe7a2222d7a423d05e53d"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_nivel_editor.svg",
+      "pantalla": "Edición de métricas y precio pendiente",
+      "width": 1440,
+      "height": 920,
+      "sha256": "2af4318fa081e77720143174becdc7e59c733141a1d3d55bdb052e1565c3c960"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_plan_combinado.svg",
+      "pantalla": "Composición de plan multiservicio",
+      "width": 1440,
+      "height": 920,
+      "sha256": "8b2966916024a9b66812d9289f76a966f187fd17825672dca0228de1728b23e4"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_plan_publicacion.svg",
+      "pantalla": "Revisión de publicación y snapshots",
+      "width": 1440,
+      "height": 920,
+      "sha256": "3836d2189042a052a64ea715d9390a7d192c878a4e9143f4bfc0907ce9fb3492"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_habilitacion_piloto.svg",
+      "pantalla": "Habilitación piloto sin bypass comercial",
+      "width": 1440,
+      "height": 920,
+      "sha256": "dad6e91d6beb82bcd0265e124ad175a85721270f886892580669782a605de936"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_mi_plan.svg",
+      "pantalla": "Mi plan y disponibilidad futura",
+      "width": 1440,
+      "height": 920,
+      "sha256": "ca4270c1f183f7531d81015d8fe9f1ffb7c021e36e03dc12a051f9f2dc98e0f5"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_comparador.svg",
+      "pantalla": "Comparación de planes sin oferta pública",
+      "width": 1440,
+      "height": 920,
+      "sha256": "f51348323d2d58aacb374a69d3c2c49c7e90aba3eb4df820aad71905eac591aa"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_onboarding.svg",
+      "pantalla": "Onboarding laboral y requisitos de captura",
+      "width": 1440,
+      "height": 920,
+      "sha256": "523b0ace556c63e524a15aab77153ab6ae606bcdfab2c1ed6d3f7e3757d75e14"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_capacidades_exceso.svg",
+      "pantalla": "Consumo y exceso sin pérdida de registros",
+      "width": 1440,
+      "height": 920,
+      "sha256": "0266b8cb1625dbd136bd67030e8ee2d10aeb1eb6cf093c829d90ad37724ba5bf"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_ampliacion_revision.svg",
+      "pantalla": "Revisión de ampliación y nuevo snapshot",
+      "width": 1440,
+      "height": 920,
+      "sha256": "bbfcd996d25f323ffd98bb83b7c44de0b943646bac40fbb234d7cc9283e51ecb"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_cobertura_finalizada.svg",
+      "pantalla": "Vencimiento y salida documental",
+      "width": 1440,
+      "height": 920,
+      "sha256": "ca4bfa17331a29c06d89c36e5bbfa007d3bdad0a5bd633090a79c3dd9fa49cfd"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_cobranza_conciliacion.svg",
+      "pantalla": "Cobranza e idempotencia sin acceso laboral",
+      "width": 1440,
+      "height": 920,
+      "sha256": "638ffda3f79fa03603e7d5a2333ef32f331ac731fbf7fe322a7306f55bc70433"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_reduccion_revision.svg",
+      "pantalla": "Revisión de reducción de capacidad",
+      "width": 1440,
+      "height": 920,
+      "sha256": "d91c8381e5a5ef4f2f490a7c0dbda4709d3c6bfa00536bfe76f643aaa4f25db7"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_movil_disponibilidad.svg",
+      "pantalla": "Móvil · Mi plan y disponibilidad",
+      "width": 390,
+      "height": 844,
+      "sha256": "86ecfac559e67047e3389ecbae958c1216f137b3e434576b6f17efe1fa3fa7c0"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_movil_trial.svg",
+      "pantalla": "Móvil · Prueba de 30 días sin cargo",
+      "width": 390,
+      "height": 844,
+      "sha256": "9cf2486050090bf7414b612efd1e57a790c98483d495aa216c605a2d8a32bd24"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_movil_checkout.svg",
+      "pantalla": "Móvil · Cotización y aceptación explícita",
+      "width": 390,
+      "height": 844,
+      "sha256": "21ec2147701bc873d15eb9786f90ef20c037f18bd71feb790e45213d213abd38"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_movil_pago_pendiente.svg",
+      "pantalla": "Móvil · Pago pendiente sin cobertura nueva",
+      "width": 390,
+      "height": 844,
+      "sha256": "22b480459ea973a26725a0cb6c40bc9b57244eb70b343b43d65c238c2e54fd47"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_movil_reactivacion.svg",
+      "pantalla": "Móvil · Pago acreditado y cobertura reactivada",
+      "width": 390,
+      "height": 844,
+      "sha256": "f500a2dea9125151d7784d8b0390003d2d35e51bca091259b5a12d15f686dd5f"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_movil_salida.svg",
+      "pantalla": "Móvil · Canal de salida documental",
+      "width": 390,
+      "height": 844,
+      "sha256": "ee4366f067d46c8c699437f01481902e4654d3869803bf29e31a08fdd01105f2"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_movil_pago_rechazado.svg",
+      "pantalla": "Móvil · Pago rechazado",
+      "width": 390,
+      "height": 844,
+      "sha256": "97126f563ab36b7b8d5943d33e57cb506f0343f7be79232b68c107e1f8ee9b26"
+    },
+    {
+      "archivo": "UI-ORG-001_v01_mockup_movil_pago_desconocido.svg",
+      "pantalla": "Móvil · Resultado desconocido y conciliación",
+      "width": 390,
+      "height": 844,
+      "sha256": "416829414a34b17eb8cea9301b1497f19f5e8b5b2b946287932530e0572df1cd"
+    }
+  ]
+}

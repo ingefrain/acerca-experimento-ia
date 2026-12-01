@@ -1,0 +1,7 @@
+<x-admin.filter-panel>
+@if(request()->routeIs('admin.appointments.calendar'))<input type="hidden" name="week" value="{{ $start->toDateString() }}">@else<div><label for="filter-date">Fecha</label><input id="filter-date" type="date" name="date" value="{{ request('date') }}"></div>@endif
+<div><label for="filter-status">Estado</label><select id="filter-status" name="status"><option value="">Todos</option>@foreach(\App\Models\Appointment::STATUSES as $value => $label)<option value="{{ $value }}" @selected(request('status') === $value)>{{ $label }}</option>@endforeach</select></div>
+@foreach(['organization_id' => ['Organización', $organizations], 'branch_id' => ['Sucursal', $branches], 'service_id' => ['Servicio', $services], 'staff_member_id' => ['Profesional', $staffMembers]] as $field => [$label, $options])
+<div><label for="filter-{{ $field }}">{{ $label }}</label><select id="filter-{{ $field }}" name="{{ $field }}"><option value="">Todos</option>@foreach($options as $option)<option value="{{ $option->id }}" @selected(request($field) == $option->id)>{{ $option->name }}@if($field === 'branch_id') · {{ $option->organization->name }}@endif</option>@endforeach</select></div>
+@endforeach
+<div><label for="filter-customer">Cliente</label><input id="filter-customer" name="customer" value="{{ request('customer') }}" placeholder="Buscar nombre"></div><div class="actions"><button type="submit">Filtrar</button><a href="{{ url()->current() }}" class="btn btn-secondary">Limpiar</a></div></x-admin.filter-panel>

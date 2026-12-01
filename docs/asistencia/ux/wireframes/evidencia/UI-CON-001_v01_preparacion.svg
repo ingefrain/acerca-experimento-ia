@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800"><title>UI-CON-001 | Preparar reporte semanal</title>
+<rect x="0" y="0" width="1280" height="800" rx="6" fill="#f6f7f8" stroke="none"/>
+<rect x="0" y="0" width="1280" height="64" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="18" y="14" width="40" height="36" rx="5" fill="#ebedef" stroke="#c6cbd0"/>
+<text x="38" y="37" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="middle">AC</text>
+<text x="70" y="38" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#262a2d" text-anchor="start">ACERCA / ASISTENCIA</text>
+<text x="1255" y="38" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#5d656b" text-anchor="end">CPQ Concreto · Demostración</text>
+<rect x="0" y="64" width="216" height="736" rx="0" fill="#ffffff" stroke="none"/>
+<line x1="216" y1="64" x2="216" y2="800" stroke="#c6cbd0"/>
+<text x="20" y="100" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#5d656b" text-anchor="start">CONTROL LABORAL</text>
+<text x="24" y="143" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Resumen</text>
+<text x="24" y="186" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Empleados</text>
+<text x="24" y="229" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Obras y puntos</text>
+<text x="24" y="272" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Horarios</text>
+<text x="24" y="315" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Jornadas</text>
+<text x="24" y="358" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Aclaraciones</text>
+<rect x="12" y="377" width="192" height="37" rx="5" fill="#ebedef" stroke="none"/>
+<text x="24" y="401" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">Confirmaciones</text>
+<text x="24" y="444" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Reportes</text>
+<text x="24" y="487" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Auditoría</text>
+<text x="244" y="111" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#262a2d" text-anchor="start">Preparar reporte semanal</text>
+<text x="244" y="136" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#5d656b" text-anchor="start">Periodo 30/11–06/12/2026 · Versión candidata (borrador) · EMP-024</text>
+<line x1="244" y1="762" x2="1256" y2="762" stroke="#c6cbd0"/>
+<text x="244" y="784" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">UI-CON-001 · V01 · Wireframe</text>
+<text x="1256" y="784" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="end">Datos ficticios / Tecnología Acerca</text>
+<rect x="244" y="165" width="1012" height="112" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="260" y="192" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#262a2d" text-anchor="start">Estado de revisión</text>
+<text x="260" y="213" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#5d656b" text-anchor="start">Comprobar integridad del periodo antes de publicar. Publicar no equivale a confirmar.</text>
+<text x="260" y="247" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">4 jornadas revisadas · 1 incompleta · 1 captura offline recibida en conciliación</text>
+<rect x="244" y="293" width="1012" height="180" rx="5" fill="#ffffff" stroke="#c6cbd0"/>
+<rect x="244" y="293" width="1012" height="36" rx="4" fill="#ebedef" stroke="none"/>
+<text x="256" y="316" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Fecha</text>
+<text x="411" y="316" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Intervalo registrado</text>
+<text x="611" y="316" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Pausa registrada</text>
+<text x="816" y="316" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Cómputo / revisión</text>
+<text x="1051" y="316" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Estado</text>
+<line x1="244" y1="329" x2="1256" y2="329" stroke="#c6cbd0"/>
+<text x="256" y="350" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#262a2d" text-anchor="start">30/11</text>
+<text x="411" y="350" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">07:02–17:00</text>
+<text x="611" y="350" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">60 min</text>
+<text x="816" y="350" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">8 h 58 min · ejemplo</text>
+<text x="1051" y="350" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Revisada</text>
+<line x1="244" y1="377" x2="1256" y2="377" stroke="#c6cbd0"/>
+<text x="256" y="398" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#262a2d" text-anchor="start">01/12</text>
+<text x="411" y="398" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">07:02–17:00 (ajuste)</text>
+<text x="611" y="398" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">60 min</text>
+<text x="816" y="398" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Ajuste AJ-009</text>
+<text x="1051" y="398" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Revisada</text>
+<line x1="244" y1="425" x2="1256" y2="425" stroke="#c6cbd0"/>
+<text x="256" y="446" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#262a2d" text-anchor="start">02/12</text>
+<text x="411" y="446" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Entrada 07:03</text>
+<text x="611" y="446" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Sin retorno</text>
+<text x="816" y="446" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">No determinado</text>
+<text x="1051" y="446" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Incompleta</text>
+<rect x="244" y="488" width="1012" height="85" rx="6" fill="#ebedef" stroke="#c6cbd0"/>
+<text x="258" y="510" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">Pendientes visibles</text>
+<text x="258" y="531" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#5d656b" text-anchor="start">Resolver discrepancias o documentar el carácter provisional. Un periodo incompleto no puede presentarse como jornada definitiva ni como acuerdo bilateral.</text>
+<rect x="244" y="589" width="1012" height="65" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="260" y="614" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">Estado patronal: sin manifestación · Estado trabajador: sin manifestación</text>
+<text x="260" y="637" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="start">La manifestación patronal se realiza mediante una acción independiente sobre la versión publicada.</text>
+<rect x="244" y="670" width="210" height="40" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="349.0" y="695.0" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#262a2d" text-anchor="middle">Guardar borrador</text>
+<rect x="950" y="670" width="306" height="40" rx="6" fill="#44494d" stroke="#44494d"/>
+<text x="1103.0" y="695.0" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Publicar versión para revisión</text>
+</svg>

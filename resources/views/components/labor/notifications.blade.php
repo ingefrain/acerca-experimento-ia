@@ -1,0 +1,1 @@
+<div class="admin-toast-region" data-admin-toasts aria-live="polite" aria-atomic="false">@if(session('status')||session('success'))<div class="admin-toast" data-toast role="status"><span aria-hidden="true">✓</span><span>{{ session('status')??session('success') }}</span><button type="button" data-toast-close aria-label="Cerrar confirmación">×</button></div>@endif</div>

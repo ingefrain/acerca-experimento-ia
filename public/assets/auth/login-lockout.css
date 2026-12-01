@@ -1,0 +1,8 @@
+.login-lockout{margin:0 0 18px;padding:15px 16px;border:1px solid #e2d8f8;border-left:4px solid #6733d4;border-radius:12px;background:#f8f5ff;color:#31254c}
+.login-lockout h2{margin:0 0 7px;font-size:16px;line-height:1.35}
+.login-lockout p{margin:6px 0;font-size:13px;line-height:1.55}
+.login-lockout p:last-child{margin-bottom:0}
+.login-lockout a{font-weight:700}
+.login-panel [data-login-submit]:disabled{opacity:.58;cursor:not-allowed;filter:saturate(.5)}
+.login-panel [data-login-submit]:disabled:hover{transform:none}
+@media(max-width:520px){.login-lockout{padding:13px 14px}.login-lockout h2{font-size:15px}}

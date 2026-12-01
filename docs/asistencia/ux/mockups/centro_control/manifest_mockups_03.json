@@ -1,0 +1,96 @@
+{
+  "screens": [
+    {
+      "file": "UI-ADM-001_v01_mockup_resumen.svg",
+      "title": "Resumen de asistencia",
+      "width": 1440,
+      "height": 920,
+      "sha256": "34ddfa908c2d5506ad09ee212ef4081c0b06e0fa6cba5233dc5112c3b6a690dd"
+    },
+    {
+      "file": "UI-JOR-001_v01_mockup_equipo.svg",
+      "title": "Jornadas del equipo",
+      "width": 1440,
+      "height": 920,
+      "sha256": "c0de4ca82740645b39dddc405cbe8400caa77952b7f1fcfbbf056f217df6fb8b"
+    },
+    {
+      "file": "UI-CEN-001_v01_mockup_listado.svg",
+      "title": "Obras y centros de trabajo",
+      "width": 1440,
+      "height": 920,
+      "sha256": "49239aaf602121f31d8b60626c92c268d0965c6fac1d5bdd9661f58f75b52316"
+    },
+    {
+      "file": "UI-CEN-001_v01_mockup_alta.svg",
+      "title": "Nueva obra",
+      "width": 1440,
+      "height": 920,
+      "sha256": "57d2b477c2cd146d0df2cf3e66825f678220cdeb69b1c47672cb0b6c2e8f7fc5"
+    },
+    {
+      "file": "UI-CEN-001_v01_mockup_detalle.svg",
+      "title": "Detalle de obra",
+      "width": 1440,
+      "height": 920,
+      "sha256": "3c0e17f756770b4ad2b915eeab2852c3f338cfa469d4233c7e228cfb156128a3"
+    },
+    {
+      "file": "UI-CEN-001_v01_mockup_cierre.svg",
+      "title": "Revisión de cierre de obra",
+      "width": 1440,
+      "height": 920,
+      "sha256": "f9a55da499d6b493207fc98abcf29d6bc9de4b7769653572ab0369693f1677af"
+    },
+    {
+      "file": "UI-CEN-002_v01_mockup_inventario.svg",
+      "title": "Inventario de placas NFC y QR",
+      "width": 1440,
+      "height": 920,
+      "sha256": "e8083c8b637952a129a0202247e115c92994ef8ea167cf36c12e34c6380ad195"
+    },
+    {
+      "file": "UI-CEN-005_v01_mockup_reasignar.svg",
+      "title": "Reasignación de placa",
+      "width": 1440,
+      "height": 920,
+      "sha256": "0d44defee0287f29658d3b4e96d7bc190dd0bf4ca6f9f56de0a361d42266b953"
+    },
+    {
+      "file": "UI-CEN-005_v01_mockup_historial.svg",
+      "title": "Historial de asignaciones de placa",
+      "width": 1440,
+      "height": 920,
+      "sha256": "1593d372ef3fe4cea54162ddcdca7c91b10d067b894186de030a1af1854931aa"
+    },
+    {
+      "file": "UI-TER-001_v01_mockup_configuracion.svg",
+      "title": "Configuración de terminales",
+      "width": 1440,
+      "height": 920,
+      "sha256": "05dc5fb80cda772b004be50c5b0c486f55fccb66579be21deaa4ecfb7b59e674"
+    },
+    {
+      "file": "UI-CEN-001_v01_mockup_limites.svg",
+      "title": "Límites de ubicación y política",
+      "width": 1440,
+      "height": 920,
+      "sha256": "2c7c6ebfabcc15b90fe28358dc9825bf081b4c199a5cc06c57aa401144d07a74"
+    },
+    {
+      "file": "UI-CEN-003_v01_mockup_ubicacion.svg",
+      "title": "Configurar ubicación",
+      "width": 390,
+      "height": 844,
+      "sha256": "39005852d385ebc1d44336f0769242aa3c69203a90e92a68c73ae916cdee6ec5"
+    },
+    {
+      "file": "UI-CEN-003_v01_mockup_politica_cambiada.svg",
+      "title": "Política de ubicación modificada",
+      "width": 390,
+      "height": 844,
+      "sha256": "3c264207d21975df6573be763f66ff53072a26998073360c63f3737f1df19e1a"
+    }
+  ],
+  "text_measurement_issues": []
+}

@@ -1,0 +1,3 @@
+.activation-delivery [hidden] { display: none !important; }
+html:has(.activation-delivery dialog[open]) { overflow: hidden; }
+.activation-delivery button { min-height: 44px; white-space: normal; max-width: 100%; }

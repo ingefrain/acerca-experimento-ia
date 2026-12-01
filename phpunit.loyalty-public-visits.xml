@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="UTF-8"?><phpunit bootstrap="vendor/autoload.php" colors="true" cacheResult="false"><testsuites><testsuite name="Public visits PostgreSQL"><file>tests/Postgres/LoyaltyPublicVisitRequestsTest.php</file></testsuite></testsuites></phpunit>

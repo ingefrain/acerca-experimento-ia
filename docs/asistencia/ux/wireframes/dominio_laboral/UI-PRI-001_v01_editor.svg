@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800"><title>UI-PRI-001 · Aviso laboral</title>
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#f5f6f7" stroke="none"/>
+<rect x="0" y="0" width="1280" height="66" rx="0" fill="#fff" stroke="none"/>
+<text x="30" y="41" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#272b30" text-anchor="start">acerca</text>
+<text x="220" y="39" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#272b30" text-anchor="start">CPQ Concreto · Demostración</text>
+<text x="1245" y="39" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596169" text-anchor="end">Responsable autorizado</text>
+<rect x="0" y="66" width="204" height="734" rx="0" fill="#e8eaed" stroke="none"/>
+<text x="27" y="105" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Resumen</text>
+<text x="27" y="154" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Empleados</text>
+<text x="27" y="203" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Obras</text>
+<text x="27" y="252" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Horarios</text>
+<text x="27" y="301" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Jornadas</text>
+<text x="27" y="350" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Reportes</text>
+<rect x="12" y="376" width="180" height="39" rx="5" fill="#fff" stroke="#c9ced2"/>
+<text x="27" y="399" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#272b30" text-anchor="start">Configuración</text>
+<text x="236" y="111" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#272b30" text-anchor="start">Aviso de privacidad laboral</text>
+<text x="236" y="139" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#596169" text-anchor="start">Administrar versiones por entidad responsable y finalidad.</text>
+<rect x="1085" y="87" width="152" height="38" rx="6" fill="#fff" stroke="#c9ced2"/>
+<text x="1161.0" y="111.0" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#272b30" text-anchor="middle">⚙  Avanzado</text>
+<rect x="236" y="167" width="1002" height="101" rx="8" fill="#fff" stroke="#c9ced2"/>
+<text x="258" y="198" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#596169" text-anchor="start">Entidad responsable</text>
+<text x="258" y="224" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#272b30" text-anchor="start">Entidad de demostración</text>
+<text x="1018" y="202" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#272b30" text-anchor="start">Borrador V2</text>
+<text x="1018" y="224" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#596169" text-anchor="start">V1 publicada (ejemplo)</text>
+<rect x="236" y="286" width="1002" height="275" rx="8" fill="#fff" stroke="#c9ced2"/>
+<text x="258" y="318" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#272b30" text-anchor="start">Contenido del aviso</text>
+<rect x="258" y="336" width="956" height="148" rx="4" fill="#f5f6f7" stroke="#c9ced2"/>
+<text x="276" y="366" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#272b30" text-anchor="start">[Texto laboral por revisar y aprobar]</text>
+<text x="276" y="397" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#596169" text-anchor="start">Identidad del responsable · Finalidades · Datos tratados</text>
+<text x="276" y="425" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#596169" text-anchor="start">Ubicación puntual · Conservación · Derechos ARCO</text>
+<text x="276" y="453" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#596169" text-anchor="start">No utilizar este ejemplo como aviso de privacidad real.</text>
+<text x="258" y="520" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596169" text-anchor="start">La publicación conserva el texto exacto y no sobrescribe versiones anteriores.</text>
+<rect x="236" y="578" width="1002" height="77" rx="8" fill="#fff" stroke="#c9ced2"/>
+<text x="258" y="607" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#272b30" text-anchor="start">Historial y constancias</text>
+<text x="258" y="632" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596169" text-anchor="start">Consultar quién recibió cada versión, según permisos.</text>
+<rect x="1040" y="594" width="173" height="42" rx="6" fill="#fff" stroke="#c9ced2"/>
+<text x="1126.5" y="620.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#272b30" text-anchor="middle">Ver versiones</text>
+<rect x="1040" y="680" width="198" height="42" rx="6" fill="#444a50" stroke="#444a50"/>
+<text x="1139.0" y="706.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Revisar publicación</text>
+<rect x="852" y="680" width="170" height="42" rx="6" fill="#fff" stroke="#c9ced2"/>
+<text x="937.0" y="706.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#272b30" text-anchor="middle">Guardar borrador</text>
+</svg>

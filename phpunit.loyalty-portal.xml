@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="vendor/autoload.php" colors="true" cacheResult="false">
+    <testsuites><testsuite name="Loyalty public portal PostgreSQL">
+        <file>tests/Postgres/LoyaltySelfServicePortalTest.php</file>
+    </testsuite></testsuites>
+</phpunit>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800"><title>UI-ACL-002 | Aclaraciones pendientes</title>
+<rect x="0" y="0" width="1280" height="800" rx="6" fill="#f6f7f8" stroke="none"/>
+<rect x="0" y="0" width="1280" height="64" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="18" y="14" width="40" height="36" rx="5" fill="#ebedef" stroke="#c6cbd0"/>
+<text x="38" y="37" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="middle">AC</text>
+<text x="70" y="38" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#262a2d" text-anchor="start">ACERCA / ASISTENCIA</text>
+<text x="1255" y="38" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#5d656b" text-anchor="end">CPQ Concreto · Demostración</text>
+<rect x="0" y="64" width="216" height="736" rx="0" fill="#ffffff" stroke="none"/>
+<line x1="216" y1="64" x2="216" y2="800" stroke="#c6cbd0"/>
+<text x="20" y="100" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#5d656b" text-anchor="start">CONTROL LABORAL</text>
+<text x="24" y="143" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Resumen</text>
+<text x="24" y="186" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Empleados</text>
+<text x="24" y="229" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Obras y puntos</text>
+<text x="24" y="272" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Horarios</text>
+<text x="24" y="315" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Jornadas</text>
+<rect x="12" y="334" width="192" height="37" rx="5" fill="#ebedef" stroke="none"/>
+<text x="24" y="358" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">Aclaraciones</text>
+<text x="24" y="401" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Confirmaciones</text>
+<text x="24" y="444" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Reportes</text>
+<text x="24" y="487" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Auditoría</text>
+<text x="244" y="111" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#262a2d" text-anchor="start">Aclaraciones pendientes</text>
+<text x="244" y="136" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#5d656b" text-anchor="start">Organización activa · Alcance asignado al responsable.</text>
+<line x1="244" y1="762" x2="1256" y2="762" stroke="#c6cbd0"/>
+<text x="244" y="784" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">UI-ACL-002 · V01 · Wireframe</text>
+<text x="1256" y="784" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="end">Datos ficticios / Tecnología Acerca</text>
+<text x="244" y="180" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Centro de trabajo</text>
+<rect x="244" y="188" width="230" height="40" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="256" y="209" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Todos los autorizados v</text>
+<text x="490" y="180" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Estado</text>
+<rect x="490" y="188" width="230" height="40" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="502" y="209" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Pendientes v</text>
+<text x="736" y="180" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Periodo</text>
+<rect x="736" y="188" width="260" height="40" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="748" y="209" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">30/11–06/12/2026</text>
+<rect x="1010" y="188" width="246" height="40" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="1133.0" y="213.0" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#262a2d" text-anchor="middle">Filtrar</text>
+<rect x="244" y="255" width="1012" height="222" rx="5" fill="#ffffff" stroke="#c6cbd0"/>
+<rect x="244" y="255" width="1012" height="36" rx="4" fill="#ebedef" stroke="none"/>
+<text x="256" y="278" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Folio</text>
+<text x="368" y="278" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Trabajador</text>
+<text x="544" y="278" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Centro</text>
+<text x="680" y="278" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Fecha laboral</text>
+<text x="820" y="278" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Motivo</text>
+<text x="1010" y="278" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Estado</text>
+<text x="1150" y="278" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">Acción</text>
+<line x1="244" y1="291" x2="1256" y2="291" stroke="#c6cbd0"/>
+<text x="256" y="312" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#262a2d" text-anchor="start">ACL-0042</text>
+<text x="368" y="312" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">EMP-024 · Ana T.</text>
+<text x="544" y="312" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Obra A</text>
+<text x="680" y="312" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">01/12/2026</text>
+<text x="820" y="312" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Omisión de salida</text>
+<text x="1010" y="312" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Pendiente</text>
+<text x="1150" y="312" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Revisar</text>
+<line x1="244" y1="353" x2="1256" y2="353" stroke="#c6cbd0"/>
+<text x="256" y="374" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#262a2d" text-anchor="start">ACL-0043</text>
+<text x="368" y="374" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">EMP-017 · Luis M.</text>
+<text x="544" y="374" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Obra B</text>
+<text x="680" y="374" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">02/12/2026</text>
+<text x="820" y="374" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Pausa abierta</text>
+<text x="1010" y="374" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">En revisión</text>
+<text x="1150" y="374" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Revisar</text>
+<line x1="244" y1="415" x2="1256" y2="415" stroke="#c6cbd0"/>
+<text x="256" y="436" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#262a2d" text-anchor="start">ACL-0044</text>
+<text x="368" y="436" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">EMP-006 · Eva R.</text>
+<text x="544" y="436" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Obra A</text>
+<text x="680" y="436" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">02/12/2026</text>
+<text x="820" y="436" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Captura tardía</text>
+<text x="1010" y="436" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Pendiente</text>
+<text x="1150" y="436" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Revisar</text>
+<rect x="244" y="505" width="1012" height="88" rx="6" fill="#ebedef" stroke="#c6cbd0"/>
+<text x="258" y="527" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">La falta de un marcaje no acredita ausencia</text>
+<text x="258" y="548" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#5d656b" text-anchor="start">Revisa las declaraciones y la evidencia disponible. Una omisión, una captura offline pendiente y un rechazo de ubicación tienen causas distintas. No inventar tiempos.</text>
+<text x="244" y="632" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#5d656b" text-anchor="start">Mostrando 3 solicitudes ficticias · 1 de 1</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844"><title>UI-DES-001 | Descanso agotado</title>
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#f6f7f8" stroke="none"/>
+<rect x="0" y="0" width="390" height="66" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="16" y="14" width="40" height="40" rx="5" fill="#ebedef" stroke="#c6cbd0"/>
+<text x="36" y="40" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#262a2d" text-anchor="middle">CPQ</text>
+<text x="68" y="28" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#262a2d" text-anchor="start">CPQ Concreto</text>
+<text x="68" y="46" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#5d656b" text-anchor="start">Demostración</text>
+<text x="373" y="35" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#5d656b" text-anchor="end">Mi espacio</text>
+<line x1="0" y1="66" x2="390" y2="66" stroke="#c6cbd0" stroke-width="1"/>
+<text x="18" y="103" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#262a2d" text-anchor="start">Descanso agotado</text>
+<text x="18" y="125" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="start">El descanso continúa abierto hasta registrar el regreso.</text>
+<line x1="16" y1="801" x2="374" y2="801" stroke="#c6cbd0" stroke-width="1"/>
+<text x="195" y="820" font-family="Arial, sans-serif" font-size="10" font-weight="600" fill="#5d656b" text-anchor="middle">UI-DES-001 · V01 · Wireframe</text>
+<text x="195" y="834" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#5d656b" text-anchor="middle">Datos ficticios / Tecnología Acerca</text>
+<rect x="18" y="160" width="354" height="226" rx="6" fill="#ebedef" stroke="#c6cbd0"/>
+<text x="195" y="195" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#5d656b" text-anchor="middle">Tiempo transcurrido</text>
+<text x="195" y="247" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#262a2d" text-anchor="middle">00:45:00</text>
+<text x="195" y="281" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="middle">Inicio 13:00 · Almuerzo previo 20 min</text>
+<line x1="38" y1="299" x2="352" y2="299" stroke="#c6cbd0" stroke-width="1"/>
+<text x="40" y="325" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#262a2d" text-anchor="start">Consumido: 65 min</text>
+<text x="350" y="325" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="end">Exceso: 5 min</text>
+<rect x="40" y="342" width="310" height="12" rx="6" fill="#d4d7da" stroke="none"/>
+<text x="195" y="374" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="middle">Bolsa asignada: 60 min</text>
+<rect x="18" y="406" width="354" height="106" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="32" y="432" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#262a2d" text-anchor="start">Si ya regresaste a trabajar, recuerda</text>
+<text x="32" y="451" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#262a2d" text-anchor="start">registrar tu regreso. El sistema no ha</text>
+<text x="32" y="470" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#262a2d" text-anchor="start">cerrado el descanso.</text>
+<text x="32" y="488" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#5d656b" text-anchor="start">Recordatorio según canales habilitados.</text>
+<rect x="18" y="542" width="354" height="52" rx="5" fill="#41484d" stroke="#41484d"/>
+<text x="195.0" y="573.0" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">Registrar regreso al trabajo</text>
+<rect x="18" y="608" width="354" height="44" rx="5" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="195.0" y="635.0" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#262a2d" text-anchor="middle">Solicitar aclaración</text>
+<text x="18" y="693" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#5d656b" text-anchor="start">Si todavía estás en descanso, no registres un</text>
+<text x="18" y="712" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#5d656b" text-anchor="start">regreso que no ha ocurrido.</text>
+</svg>

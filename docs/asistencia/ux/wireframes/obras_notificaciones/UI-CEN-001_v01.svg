@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800"><title>Wireframe de baja fidelidad | Acerca Asistencia</title>
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#f6f7f8" stroke="none"/>
+<rect x="0" y="0" width="214" height="800" rx="0" fill="#ebedef" stroke="none"/>
+<rect x="214" y="0" width="1066" height="65" rx="0" fill="#ffffff" stroke="none"/>
+<text x="22" y="39" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#262a2d" text-anchor="start">acerca</text>
+<text x="22" y="62" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#62686d" text-anchor="start">ASISTENCIA</text>
+<text x="23" y="109" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#62686d" text-anchor="start">CPQ · DEMOSTRACIÓN</text>
+<rect x="25" y="141" width="13" height="13" rx="2" fill="#b4b9bd" stroke="none"/>
+<text x="48" y="154" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Resumen</text>
+<rect x="25" y="186" width="13" height="13" rx="2" fill="#b4b9bd" stroke="none"/>
+<text x="48" y="199" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Empleados</text>
+<rect x="12" y="219" width="190" height="38" rx="4" fill="#d4d7da" stroke="none"/>
+<rect x="25" y="231" width="13" height="13" rx="2" fill="#b4b9bd" stroke="none"/>
+<text x="48" y="244" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#262a2d" text-anchor="start">Obras y centros</text>
+<rect x="25" y="276" width="13" height="13" rx="2" fill="#b4b9bd" stroke="none"/>
+<text x="48" y="289" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Puntos y placas</text>
+<rect x="25" y="321" width="13" height="13" rx="2" fill="#b4b9bd" stroke="none"/>
+<text x="48" y="334" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Horarios</text>
+<rect x="25" y="366" width="13" height="13" rx="2" fill="#b4b9bd" stroke="none"/>
+<text x="48" y="379" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Jornadas</text>
+<rect x="25" y="411" width="13" height="13" rx="2" fill="#b4b9bd" stroke="none"/>
+<text x="48" y="424" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Reportes</text>
+<rect x="25" y="456" width="13" height="13" rx="2" fill="#b4b9bd" stroke="none"/>
+<text x="48" y="469" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Configuración</text>
+<line x1="214" y1="65" x2="1280" y2="65" stroke="#c6cbd0" stroke-width="1" />
+<text x="240" y="40" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#262a2d" text-anchor="start">Administración de asistencia</text>
+<text x="1254" y="40" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#62686d" text-anchor="end">Administrador autorizado</text>
+<text x="244" y="104" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#262a2d" text-anchor="start">Obras y centros de trabajo</text>
+<text x="244" y="129" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#62686d" text-anchor="start">Crea obras, delega responsables y establece límites de configuración.</text>
+<line x1="236" y1="752" x2="1258" y2="752" stroke="#c6cbd0" stroke-width="1" />
+<text x="244" y="776" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#62686d" text-anchor="start">UI-CEN-001 · V01 · Wireframe de baja fidelidad</text>
+<text x="1250" y="776" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#62686d" text-anchor="end">Datos ficticios / sin estilos definitivos</text>
+<rect x="244" y="150" width="595" height="576" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="264" y="179" font-family="Arial, sans-serif" font-size="18" font-weight="600" fill="#262a2d" text-anchor="start">Obras</text>
+<rect x="672" y="161" width="146" height="34" rx="5" fill="#3c4349" stroke="#3c4349"/>
+<text x="745.0" y="183.0" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">+ Nueva obra</text>
+<text x="264" y="218" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#262a2d" text-anchor="start">Buscar</text>
+<rect x="264" y="228" width="352" height="38" rx="4" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="276" y="252.0" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Nombre o código</text>
+<text x="631" y="218" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#262a2d" text-anchor="start">Estado</text>
+<rect x="631" y="228" width="187" height="38" rx="4" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="643" y="252.0" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Todas</text>
+<line x1="798" y1="245.0" x2="803" y2="250.0" stroke="#62686d" stroke-width="1" />
+<line x1="803" y1="250.0" x2="808" y2="245.0" stroke="#62686d" stroke-width="1" />
+<rect x="264" y="284" width="554" height="33" rx="3" fill="#f1f2f3" stroke="none"/>
+<text x="276" y="305" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#262a2d" text-anchor="start">Obra / código</text>
+<text x="470" y="305" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#262a2d" text-anchor="start">Responsable</text>
+<text x="610" y="305" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#262a2d" text-anchor="start">Estado</text>
+<text x="751" y="305" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#262a2d" text-anchor="start">Puntos</text>
+<line x1="264" y1="379" x2="818" y2="379" stroke="#c6cbd0" stroke-width="1" />
+<text x="276" y="343" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#262a2d" text-anchor="start">Obra A · O-001</text>
+<text x="470" y="343" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Residente A</text>
+<rect x="606" y="327" width="105" height="24" rx="12" fill="#f1f2f3" stroke="#c6cbd0"/>
+<text x="658.5" y="343" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#62686d" text-anchor="middle">Activa</text>
+<text x="774" y="343" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="middle">2</text>
+<line x1="264" y1="441" x2="818" y2="441" stroke="#c6cbd0" stroke-width="1" />
+<text x="276" y="405" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#262a2d" text-anchor="start">Obra B · O-002</text>
+<text x="470" y="405" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Residente A</text>
+<rect x="606" y="389" width="105" height="24" rx="12" fill="#f1f2f3" stroke="#c6cbd0"/>
+<text x="658.5" y="405" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#62686d" text-anchor="middle">Pendiente</text>
+<text x="774" y="405" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="middle">0</text>
+<line x1="264" y1="503" x2="818" y2="503" stroke="#c6cbd0" stroke-width="1" />
+<text x="276" y="467" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#262a2d" text-anchor="start">Obra C · O-003</text>
+<text x="470" y="467" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#262a2d" text-anchor="start">Sin asignar</text>
+<rect x="606" y="451" width="105" height="24" rx="12" fill="#f1f2f3" stroke="#c6cbd0"/>
+<text x="658.5" y="467" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#62686d" text-anchor="middle">Cerrada</text>
+<text x="774" y="467" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="middle">0</text>
+<text x="264" y="545" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#62686d" text-anchor="start">Selecciona una obra para consultar su historial.</text>
+<rect x="264" y="565" width="554" height="137" rx="5" fill="#f1f2f3" stroke="#c6cbd0"/>
+<text x="280" y="590" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">Vista del residente (variante)</text>
+<text x="280" y="612" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#62686d" text-anchor="start">Sólo aparecen las obras delegadas.</text>
+<text x="280" y="632" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#62686d" text-anchor="start">Sin acción Nueva obra ni edición de límites.</text>
+<text x="280" y="652" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#62686d" text-anchor="start">Puede configurar puntos y personal autorizado.</text>
+<rect x="853" y="150" width="399" height="576" rx="6" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="874" y="180" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#262a2d" text-anchor="start">Nueva obra</text>
+<text x="874" y="200" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#62686d" text-anchor="start">Configuración administrativa</text>
+<text x="874" y="224" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#262a2d" text-anchor="start">Nombre de la obra</text>
+<rect x="874" y="234" width="357" height="38" rx="4" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="886" y="258.0" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Obra D</text>
+<text x="874" y="291" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#262a2d" text-anchor="start">Entidad patronal</text>
+<rect x="874" y="301" width="357" height="38" rx="4" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="886" y="325.0" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Entidad de prueba</text>
+<line x1="1211" y1="318.0" x2="1216" y2="323.0" stroke="#62686d" stroke-width="1" />
+<line x1="1216" y1="323.0" x2="1221" y2="318.0" stroke="#62686d" stroke-width="1" />
+<text x="874" y="358" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#262a2d" text-anchor="start">Desde</text>
+<rect x="874" y="368" width="171" height="38" rx="4" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="886" y="392.0" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Fecha</text>
+<text x="1060" y="358" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#262a2d" text-anchor="start">Hasta (opcional)</text>
+<rect x="1060" y="368" width="171" height="38" rx="4" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="1072" y="392.0" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Fecha</text>
+<text x="874" y="425" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#262a2d" text-anchor="start">Residente autorizado</text>
+<rect x="874" y="435" width="357" height="38" rx="4" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="886" y="459.0" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Seleccionar</text>
+<line x1="1211" y1="452.0" x2="1216" y2="457.0" stroke="#62686d" stroke-width="1" />
+<line x1="1216" y1="457.0" x2="1221" y2="452.0" stroke="#62686d" stroke-width="1" />
+<text x="874" y="492" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#262a2d" text-anchor="start">Radio mínimo (m)</text>
+<rect x="874" y="502" width="171" height="38" rx="4" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="886" y="526.0" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">30</text>
+<text x="1060" y="492" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#262a2d" text-anchor="start">Radio máximo (m)</text>
+<rect x="1060" y="502" width="171" height="38" rx="4" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="1072" y="526.0" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">100</text>
+<text x="874" y="565" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#62686d" text-anchor="start">Rango ficticio. El residente no edita estos límites.</text>
+<text x="874" y="583" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#62686d" text-anchor="start">La obra quedará pendiente de configurar.</text>
+<rect x="874" y="659" width="117" height="42" rx="5" fill="#ffffff" stroke="#c6cbd0"/>
+<text x="932.5" y="685.0" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#262a2d" text-anchor="middle">Cancelar</text>
+<rect x="1001" y="659" width="230" height="42" rx="5" fill="#3c4349" stroke="#3c4349"/>
+<text x="1116.0" y="685.0" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">Crear y delegar</text>
+</svg>

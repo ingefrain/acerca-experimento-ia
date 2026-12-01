@@ -1,0 +1,4 @@
+<?php
+$root=dirname(__DIR__,2);chdir($root);$port=(int)($_SERVER['SERVER_PORT']??0);if(!in_array($port,[8894],true)){http_response_code(403);exit;}$kind='verification';$host=$_SERVER['HTTP_HOST']??'';if(!in_array($_SERVER['REMOTE_ADDR']??'',['127.0.0.1','::1'],true)||!in_array($host,['localhost:'.$port,'127.0.0.1:'.$port],true)){http_response_code(403);exit('Local acceptance only');}
+$path=parse_url($_SERVER['REQUEST_URI'],PHP_URL_PATH);$file=realpath($root.'/public'.rawurldecode($path));if($path!=='/'&&$file&&str_starts_with($file,realpath($root.'/public').DIRECTORY_SEPARATOR)&&is_file($file)&&!str_ends_with($file,'.php'))return false;
+define('LARAVEL_START',microtime(true));require __DIR__.'/runtime.php';[$app]=acceptanceBoot($kind);$app->handleRequest(\Illuminate\Http\Request::capture());

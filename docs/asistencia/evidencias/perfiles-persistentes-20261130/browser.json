@@ -1,0 +1,390 @@
+{
+  "checks": [
+    "Tab conserva el foco dentro del modal",
+    "Modal: Escape cierra y devuelve foco",
+    "Crear perfil por AJAX con revisión y confirmación reales",
+    "Asignación directa masiva sin grupo y sin recarga completa",
+    "Retirada masiva de perfiles directos sin retirar accesos personales",
+    "Retirada de perfil directo conserva asignación de grupo",
+    "Designación inicial visible sólo al operador autorizado",
+    "Sin excepciones JavaScript y sin desbordamiento en cinco anchos"
+  ],
+  "screens": [
+    {
+      "name": "usuarios",
+      "width": 320,
+      "scroll": 305
+    },
+    {
+      "name": "usuarios",
+      "width": 390,
+      "scroll": 375
+    },
+    {
+      "name": "usuarios",
+      "width": 768,
+      "scroll": 753
+    },
+    {
+      "name": "usuarios",
+      "width": 1440,
+      "scroll": 1425
+    },
+    {
+      "name": "usuarios",
+      "width": 1920,
+      "scroll": 1905
+    },
+    {
+      "name": "asignar-perfil",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "name": "asignar-perfil",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "name": "asignar-perfil",
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "name": "asignar-perfil",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "name": "asignar-perfil",
+      "width": 1920,
+      "scroll": 1920
+    },
+    {
+      "name": "usuario-detalle",
+      "width": 320,
+      "scroll": 305
+    },
+    {
+      "name": "usuario-detalle",
+      "width": 390,
+      "scroll": 375
+    },
+    {
+      "name": "usuario-detalle",
+      "width": 768,
+      "scroll": 753
+    },
+    {
+      "name": "usuario-detalle",
+      "width": 1440,
+      "scroll": 1425
+    },
+    {
+      "name": "usuario-detalle",
+      "width": 1920,
+      "scroll": 1905
+    },
+    {
+      "name": "perfiles",
+      "width": 320,
+      "scroll": 305
+    },
+    {
+      "name": "perfiles",
+      "width": 390,
+      "scroll": 375
+    },
+    {
+      "name": "perfiles",
+      "width": 768,
+      "scroll": 753
+    },
+    {
+      "name": "perfiles",
+      "width": 1440,
+      "scroll": 1425
+    },
+    {
+      "name": "perfiles",
+      "width": 1920,
+      "scroll": 1905
+    },
+    {
+      "name": "crear-perfil",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "name": "crear-perfil",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "name": "crear-perfil",
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "name": "crear-perfil",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "name": "crear-perfil",
+      "width": 1920,
+      "scroll": 1920
+    },
+    {
+      "name": "revision-impacto",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "name": "revision-impacto",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "name": "revision-impacto",
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "name": "revision-impacto",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "name": "revision-impacto",
+      "width": 1920,
+      "scroll": 1920
+    },
+    {
+      "name": "grupos",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "name": "grupos",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "name": "grupos",
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "name": "grupos",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "name": "grupos",
+      "width": 1920,
+      "scroll": 1920
+    },
+    {
+      "name": "grupo-detalle",
+      "width": 320,
+      "scroll": 305
+    },
+    {
+      "name": "grupo-detalle",
+      "width": 390,
+      "scroll": 375
+    },
+    {
+      "name": "grupo-detalle",
+      "width": 768,
+      "scroll": 753
+    },
+    {
+      "name": "grupo-detalle",
+      "width": 1440,
+      "scroll": 1425
+    },
+    {
+      "name": "grupo-detalle",
+      "width": 1920,
+      "scroll": 1905
+    },
+    {
+      "name": "integrantes",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "name": "integrantes",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "name": "integrantes",
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "name": "integrantes",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "name": "integrantes",
+      "width": 1920,
+      "scroll": 1920
+    },
+    {
+      "name": "asignacion-masiva-impacto",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "name": "asignacion-masiva-impacto",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "name": "asignacion-masiva-impacto",
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "name": "asignacion-masiva-impacto",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "name": "asignacion-masiva-impacto",
+      "width": 1920,
+      "scroll": 1920
+    },
+    {
+      "name": "retirada-masiva-impacto",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "name": "retirada-masiva-impacto",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "name": "retirada-masiva-impacto",
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "name": "retirada-masiva-impacto",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "name": "retirada-masiva-impacto",
+      "width": 1920,
+      "scroll": 1920
+    },
+    {
+      "name": "editar-perfil",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "name": "editar-perfil",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "name": "editar-perfil",
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "name": "editar-perfil",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "name": "editar-perfil",
+      "width": 1920,
+      "scroll": 1920
+    },
+    {
+      "name": "retirada-impacto",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "name": "retirada-impacto",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "name": "retirada-impacto",
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "name": "retirada-impacto",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "name": "retirada-impacto",
+      "width": 1920,
+      "scroll": 1920
+    },
+    {
+      "name": "designacion-inicial",
+      "width": 320,
+      "scroll": 305
+    },
+    {
+      "name": "designacion-inicial",
+      "width": 390,
+      "scroll": 375
+    },
+    {
+      "name": "designacion-inicial",
+      "width": 768,
+      "scroll": 753
+    },
+    {
+      "name": "designacion-inicial",
+      "width": 1440,
+      "scroll": 1425
+    },
+    {
+      "name": "designacion-inicial",
+      "width": 1920,
+      "scroll": 1920
+    },
+    {
+      "name": "designacion-explicita",
+      "width": 320,
+      "scroll": 320
+    },
+    {
+      "name": "designacion-explicita",
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "name": "designacion-explicita",
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "name": "designacion-explicita",
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "name": "designacion-explicita",
+      "width": 1920,
+      "scroll": 1920
+    }
+  ],
+  "errors": []
+}

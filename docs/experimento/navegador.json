@@ -1,0 +1,58 @@
+{
+  "screens": [
+    {
+      "name": "01-inicio-limpio-1440",
+      "title": "Empresas ficticias · evaluación local · ACERCA",
+      "width": 1440,
+      "scroll": 1440,
+      "path": "/evaluacion-local"
+    },
+    {
+      "name": "02-asistencia-1440",
+      "title": "Control de asistencia · ACERCA",
+      "width": 1440,
+      "scroll": 1425,
+      "path": "/asistencia"
+    },
+    {
+      "name": "03-asistencia-390",
+      "title": "Control de asistencia · ACERCA",
+      "width": 390,
+      "scroll": 375,
+      "path": "/asistencia"
+    },
+    {
+      "name": "04-usuarios-1440",
+      "title": "Gestión de accesos · ACERCA",
+      "width": 1440,
+      "scroll": 1425,
+      "path": "/laboral/1/accesos/usuarios"
+    },
+    {
+      "name": "05-usuarios-320",
+      "title": "Gestión de accesos · ACERCA",
+      "width": 320,
+      "scroll": 305,
+      "path": "/laboral/1/accesos/usuarios"
+    },
+    {
+      "name": "04-perfiles-1440",
+      "title": "Gestión de accesos · ACERCA",
+      "width": 1440,
+      "scroll": 1425,
+      "path": "/laboral/1/accesos/perfiles"
+    },
+    {
+      "name": "04-grupos-1440",
+      "title": "Gestión de accesos · ACERCA",
+      "width": 1440,
+      "scroll": 1440,
+      "path": "/laboral/1/accesos/grupos"
+    }
+  ],
+  "checks": [
+    "Cross-organization denial confirmed",
+    "Initial operator login; two fictitious companies; explicit first designation; responsible login; assistance/users/profiles/groups navigation; logout"
+  ],
+  "errors": []
+}

@@ -1,0 +1,31 @@
+@extends('layouts.admin')
+@section('title', 'Tarjetas')
+@section('subtitle', 'Administra tus tarjetas NFC y QR desde un solo lugar')
+@section('styles')<link rel="stylesheet" href="{{ asset('assets/admin/cards.css').'?v='.filemtime(public_path('assets/admin/cards.css')) }}">@endsection
+@section('content')
+<div class="cards-workspace">
+@include('admin.agenda.errors')
+<div class="cards-heading"><div><span class="cards-eyebrow">INVENTARIO NFC / QR</span><h2>Cada tarjeta, una conexión</h2><p>Encuentra un folio y conecta la tarjeta con el servicio de tu cliente.</p></div>@if(auth()->user()->is_super_admin)<button class="cards-button primary" type="button" data-create-cards>＋ Crear lote</button>@endif</div>
+<div class="cards-stats">@foreach(['total'=>'Total de tarjetas','free'=>'Libres','assigned'=>'Asignadas'] as $key=>$label)<div class="cards-stat {{ $key }}"><span>{{ $label }}</span><strong>{{ $counts[$key] }}</strong></div>@endforeach</div>
+<p class="cards-note">Resumen del folio, vendedor y lote seleccionados, antes del filtro de estado.</p>
+<section class="cards-inventory">
+<form class="cards-filters" method="GET" action="{{ route('admin.cards.index') }}">
+<label class="cards-search">Buscar folio<input name="q" maxlength="40" value="{{ request('q') }}" placeholder="Ej. T00001-001"></label>
+<label>Estado<select name="state">@foreach(['all'=>'Todas','free'=>'Libres','assigned'=>'Asignadas'] as $value=>$label)<option value="{{ $value }}" @selected($state===$value)>{{ $label }}</option>@endforeach</select></label>
+@if(auth()->user()->is_super_admin)<label>Vendedor<select name="seller"><option value="">Todos los vendedores</option>@foreach($sellers as $seller)<option value="{{ $seller->id }}" @selected(request('seller')==$seller->id)>{{ $seller->name }}</option>@endforeach</select></label>@endif
+<label>Lote<select name="batch"><option value="">Todos los lotes</option>@foreach($batches as $batch)<option value="{{ $batch->id }}" @selected(request('batch')==$batch->id)>{{ $batch->name }}</option>@endforeach</select></label><button class="cards-button primary">Buscar</button><a class="cards-reset" href="{{ route('admin.cards.index') }}">Limpiar</a>
+</form>
+<div class="cards-list-heading"><span><strong>{{ $cards->total() }}</strong> tarjetas encontradas</span>@if(auth()->user()->is_super_admin && request('batch'))<a class="cards-button secondary" href="{{ route('admin.cards.export',request('batch')) }}">↓ Descargar lote CSV</a>@endif</div>
+<p class="cards-note cards-search-note">La búsqueda por folio incluye tarjetas libres y asignadas.</p>
+<div class="cards-table-wrap"><table class="cards-table"><thead><tr><th>QR</th><th>Folio / lote</th><th>Estado</th><th>Cliente / servicio</th><th>Vendedor</th><th>Acción</th></tr></thead><tbody>
+@forelse($cards as $card)<tr><td><a class="cards-qr" href="{{ route('admin.cards.qr',$card) }}" aria-label="Descargar QR de {{ $card->folio }}" title="Descargar QR">▦ <span>QR ↓</span></a></td><td data-label="Folio"><a class="cards-folio" data-card-open href="{{ route('admin.cards.show',$card) }}">{{ $card->folio }}</a><small>{{ $card->batch->name }}</small></td><td data-label="Estado"><span class="cards-badge {{ $card->target_type ? 'assigned' : 'free' }}">{{ $card->target_type ? 'Asignada' : 'Libre' }}</span></td><td data-label="Cliente"><strong>{{ $card->target_type === 'external' ? parse_url($card->destination_url, PHP_URL_HOST) : ($card->organization?->name ?? 'Sin asignar') }}</strong><small>{{ ['microsite'=>'Micrositio / ficha de producto','agenda'=>'Agenda','loyalty'=>'Fidelización','menu'=>'Menú','external'=>'Enlace externo','smartlink'=>'Smart Link'][$card->target_type] ?? 'Lista para conectar' }}</small></td><td data-label="Vendedor">{{ $card->batch->seller->name }}</td><td><a class="cards-button {{ $card->target_type ? 'danger-outline' : 'primary' }}" data-card-open href="{{ route('admin.cards.show',$card) }}">{{ $card->target_type ? 'Corregir' : 'Asignar' }}</a></td></tr>
+@empty<tr><td colspan="6"><div class="cards-empty"><strong>No hay tarjetas para esta búsqueda</strong><p>Prueba con otro folio o limpia los filtros.</p></div></td></tr>@endforelse
+</tbody></table></div><div class="cards-pagination">{{ $cards->links() }}</div>
+</section>
+<dialog class="cards-drawer" id="card-panel" aria-label="Administrar tarjeta"><header><span>Tarjetas NFC / QR</span><button type="button" data-close-cards aria-label="Cerrar panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header><div class="cards-drawer-body" data-panel-body></div></dialog>
+@if(auth()->user()->is_super_admin)
+<dialog class="cards-drawer" id="create-card-links" aria-labelledby="create-title"><header><span>Nuevo lote</span><button type="button" data-close-cards aria-label="Cerrar panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header><div class="cards-drawer-body"><span class="cards-eyebrow">PREPARA TU INVENTARIO</span><h2 id="create-title">Crear links y asociar folios y vendedor</h2><p>Genera enlaces permanentes para imprimir QR o grabar NFC. Cada folio quedará disponible para el vendedor seleccionado.</p><form method="POST" action="{{ route('admin.cards.batch') }}" class="cards-form">@csrf<label>Nombre del lote<input name="name" maxlength="100" value="{{ old('name') }}" placeholder="Ej. Michel · Noviembre" required></label><label>Vendedor<select name="seller_id" required><option value="">Selecciona un vendedor</option>@foreach($sellers as $seller)<option value="{{ $seller->id }}" @selected(old('seller_id')==$seller->id)>{{ $seller->name }}</option>@endforeach</select></label><label>Cantidad de tarjetas<input type="number" name="quantity" min="1" max="500" value="{{ old('quantity',20) }}" required></label><p class="cards-note">De 1 a 500 tarjetas por lote. Los folios se generan automáticamente.</p><button class="cards-button primary">Crear links y asignar lote</button></form></div></dialog>
+@endif
+</div>
+@endsection
+@push('scripts')<script src="{{ asset('assets/admin/cards.js') }}" defer></script>@endpush

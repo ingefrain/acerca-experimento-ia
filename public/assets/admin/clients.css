@@ -1,0 +1,50 @@
+.content:has(.clients-page){max-width:none}
+.clients-page{min-width:0}
+.clients-toolbar{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.clients-toolbar .btn{min-height:40px}
+.clients-toolbar .clients-create{margin-left:auto}
+.clients-filters{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:16px}
+.clients-filters summary{display:flex;align-items:center;gap:12px;cursor:pointer;padding:12px 16px;list-style:none;font-size:13px}
+.clients-filters summary::-webkit-details-marker{display:none}
+.clients-filter-label{display:inline-flex;align-items:center;gap:8px;font-weight:750}
+.clients-filter-label::after{content:'▾';color:var(--muted)}
+.clients-filters[open] .clients-filter-label::after{content:'▴'}
+.clients-result-count{color:var(--muted)}
+.clients-filters form{padding:0 16px 16px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 16px}
+.clients-filters .ops-actions{align-self:end;padding-top:12px}
+.clients-table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff;isolation:isolate}
+.clients-table{width:100%;min-width:1030px;border-collapse:separate;border-spacing:0;table-layout:fixed}
+.clients-table caption{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.clients-table th,.clients-table td{padding:14px 12px;line-height:1.4}
+.clients-table th{padding-top:11px;padding-bottom:11px;font-size:10px;letter-spacing:.025em}
+.clients-table th:first-child{width:23%}.clients-table th:nth-child(2){width:12%}.clients-table th:nth-child(3){width:13%}.clients-table th:nth-child(4){width:12%}.clients-table th:nth-child(5){width:14%}.clients-table th:nth-child(6){width:13%}.clients-table th:nth-child(7){width:13%}
+.clients-table tbody tr{position:relative;cursor:pointer}
+.clients-table tbody tr:hover{background:#faf7ff}
+.clients-table tbody tr:focus-within{background:#f5efff;box-shadow:inset 0 0 0 2px var(--violet)}
+.clients-name{display:block;color:var(--charcoal);font-weight:750;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:none}
+.clients-name::after{content:'';position:absolute;inset:0;z-index:1}
+.clients-table :is(a:not(.clients-name),button,input,select,textarea){position:relative;z-index:2}
+.clients-subline{display:block;margin-top:5px;color:var(--muted);font-size:11px;line-height:1.4}
+.clients-contact{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.clients-plan{display:block;font-weight:650;margin-bottom:6px}
+.clients-table .badge{font-size:10px;padding:4px 7px}
+.clients-progress{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
+.clients-progress progress{width:76px;min-width:30px;height:6px;appearance:none;border:0;border-radius:5px;overflow:hidden;background:#eae6f2}
+.clients-progress progress::-webkit-progress-bar{background:#eae6f2;border-radius:5px}
+.clients-progress progress::-webkit-progress-value{background:var(--violet);border-radius:5px}
+.clients-progress progress::-moz-progress-bar{background:var(--violet);border-radius:5px}
+.clients-money,.clients-date{white-space:nowrap;font-variant-numeric:tabular-nums}
+.clients-action{display:inline-block;padding:4px 7px;border-radius:6px;font-size:11px;background:#f1f3f6;color:#566173}
+.clients-action-pending{background:#efe9fd;color:#6836ac}.clients-action-today{background:#fff2d9;color:#8c580b}.clients-action-overdue,.clients-overdue{color:#a62d3e}.clients-action-overdue{background:#fce9ed}
+.clients-footnote{font-size:11px;color:var(--muted);margin:16px 0}
+@media(max-width:1100px){.clients-filters form{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.clients-toolbar{gap:6px;flex-wrap:wrap}.clients-toolbar .btn{font-size:12px;padding:8px 10px}.clients-filters form{grid-template-columns:1fr}.clients-filters summary{flex-wrap:wrap}}
+
+.clients-setup{--progress-color:var(--violet)}
+.clients-setup-low{--progress-color:#c28b27;color:#8c621b}.clients-setup-low .clients-subline{color:#8c621b}
+.clients-setup-high{--progress-color:#aa8bd9;color:#77608e}
+.clients-setup-muted{color:var(--muted)}
+.clients-setup progress::-webkit-progress-value{background:var(--progress-color)}
+.clients-setup progress::-moz-progress-bar{background:var(--progress-color)}
+.clients-ready{font-size:12px;color:#487562;white-space:nowrap}.clients-ready span{font-weight:800}
+.clients-progress-help{position:relative;z-index:2;cursor:help;text-transform:none;letter-spacing:normal;color:var(--muted)}

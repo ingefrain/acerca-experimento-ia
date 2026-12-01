@@ -1,0 +1,27 @@
+@extends('layouts.labor-admin')
+@section('title','Privacidad laboral')
+@section('labor-content')
+<link rel="stylesheet" href="{{ asset('assets/employee/flow.css') }}">
+<section class="card"><h1>Privacidad laboral</h1><p>Estado: <strong>{{ $current?'Aviso vigente':($versions->count()?'Publicado · vigencia pendiente':'Sin aviso vigente') }}</strong></p>
+@if($current)<p>{{ $current->title }} · Versión {{ $current->version }} · Vigencia {{ $current->effective_at }}</p><p>{{ $received }} recibos de esta versión · {{ $pendingCount }} recepciones pendientes de asociaciones actuales.</p>@else<p>Falta un aviso vigente para esta patronal. Guarda el texto y publícalo con la fecha correspondiente. Esto no bloquea el checado.</p>@endif
+@if($draft)<p role="status">Hay un borrador sin publicar. El aviso vigente se conserva.</p>@endif
+<a href="#editor">Editar aviso</a> · <a href="#historial">Consultar historial</a>
+</section>
+<section class="card" id="editor"><h2>{{ $draft?'Editar borrador':'Crear nueva versión' }}</h2>
+<p>Guardar conserva un borrador. Sólo el botón Publicar versión, después de revisar y confirmar, publica el documento.</p>
+<form class="legal-edit-form" data-labor-privacy id="privacy-draft" method="POST" action="{{ route('labor.flow.privacy.save',[$org,$employer]) }}">@csrf<input type="hidden" name="revision" value="{{ $draft->revision??0 }}">
+
+<div class="form-actions"><button type="button" class="btn btn-secondary" data-privacy-generator-open>Ayúdame a redactar un borrador</button><a class="btn btn-secondary" href="#labor-notice-text">Ya cuento con un aviso</a></div>
+<dialog class="agenda-week-dialog" data-privacy-generator-modal aria-labelledby="labor-generator-title"><div class="agenda-dialog-header"><h2 id="labor-generator-title">Preparar aviso laboral provisional</h2><button type="button" class="btn btn-secondary" data-privacy-generator-close>Cerrar</button></div><p>Describe sólo los tratamientos laborales reales: identidad, asistencia y, cuando corresponda, ubicación. No incorpores promociones ni finalidades comerciales por defecto.</p>@include('admin.legal.privacy-generator',['laborPrivacy'=>true,'organization'=>(object)['name'=>$employerName,'address'=>'','email'=>'']])</dialog>
+<label>Título<input name="title" maxlength="160" required value="{{ old('title',$draft->title??$source->title??'') }}"></label>
+<label>Vigente desde (UTC)<input type="datetime-local" name="effective_at" required value="{{ old('effective_at',isset($draft)?\Carbon\CarbonImmutable::parse($draft->effective_at)->format('Y-m-d\TH:i'):now()->format('Y-m-d\TH:i')) }}"></label>
+<p>Texto con formato ligero: # título, **negrita**, - lista. No admite código ni recursos externos. Revisa el contenido con tu asesoría antes de publicar; los textos del laboratorio son ficticios.</p>
+<label id="labor-notice-text">Contenido<textarea rows="16" name="text" maxlength="60000" required>{{ old('text',$draft->source_text??$source->source_text??'') }}</textarea></label><button type="button" class="btn btn-secondary" data-legal-preview-button>Vista previa del texto</button><div data-legal-preview hidden></div><div class="form-actions"><button type="submit">Guardar borrador</button></div></form>
+@if($draft)<form id="privacy-publish" method="POST" action="{{ route('labor.flow.privacy.publish',[$org,$employer]) }}">@csrf<input type="hidden" name="revision" value="{{ $draft->revision }}"><label><input type="checkbox" name="confirm" value="1" required> Revisé el borrador guardado y su vigencia.</label><button type="submit">Publicar versión revisada</button></form><details><summary>Revisar borrador guardado</summary>{!! $draft->content_html !!}</details>@else<p>Para publicar, primero guarda y revisa un borrador.</p>@endif
+</section>
+<details class="card" id="historial"><summary>Historial de versiones</summary>
+@foreach($versions as $v)<article><h3>Versión {{ $v->version }} · {{ $v->title }}</h3><p>Publicada {{ $v->published_at }} · Vigente desde {{ $v->effective_at }}</p><a href="{{ route('labor.flow.privacy.manage',[$org,$employer,'clone'=>$v->id]) }}#editor">Reutilizar contenido en nuevo borrador</a><details><summary>Ver esta versión</summary>{!! $v->content_html !!}</details></article>@endforeach
+{{ $versions->links() }}</details>
+@if($current)<details class="card"><summary>⚙ Registrar entrega asistida sin cuenta</summary><p>Es una evidencia de entrega separada, nunca un recibo personal ni una aceptación en nombre del empleado.</p><form method="POST" action="{{ route('labor.flow.privacy.assisted',[$org,$employer]) }}">@csrf<input type="hidden" name="notice_id" value="{{ $current->id }}"><label>Referencia del empleado sin cuenta<input type="number" min="1" name="employee_id" required></label><label>Referencia de entrega (sin datos personales)<input name="reference" minlength="8" maxlength="160" required></label><button>Registrar entrega asistida</button></form></details>@endif
+<dialog class="privacy-confirm" data-privacy-confirm aria-labelledby="privacy-confirm-title"><h2 id="privacy-confirm-title">Confirmar sustitución</h2><p data-privacy-confirm-message></p><div class="form-actions"><button type="button" class="btn btn-secondary" data-privacy-confirm-decision="cancel">Cancelar</button><button type="button" data-privacy-confirm-decision="confirm">Confirmar</button></div></dialog><script src="{{ asset('assets/legal/privacy-editor.js') }}" defer></script>
+@endsection

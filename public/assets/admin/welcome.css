@@ -1,0 +1,8 @@
+/* Welcome configuration links retain normal HTML navigation and keyboard focus. */
+.setup-step-link{color:inherit;text-decoration:none;border-radius:10px;padding:16px 12px;transition:background-color .15s}
+.setup-step-link:hover{background:var(--surface-soft,#f4f1fa);color:inherit}
+.setup-step-link:focus-visible{outline:2px solid var(--acerca-primary,#7a3cff);outline-offset:2px;background:var(--surface-soft,#f4f1fa)}
+.setup-step-content{min-width:0;flex:1;overflow-wrap:anywhere}
+.setup-step-arrow{margin-left:auto;flex-shrink:0;font-size:22px;line-height:1.3;color:var(--acerca-primary,#7a3cff)}
+.welcome-actions{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}
+@media(max-width:480px){.welcome-actions .btn{width:100%;min-height:44px;box-sizing:border-box}.setup-step-link{gap:10px;padding:14px 8px}.setup-step-arrow{align-self:center}}

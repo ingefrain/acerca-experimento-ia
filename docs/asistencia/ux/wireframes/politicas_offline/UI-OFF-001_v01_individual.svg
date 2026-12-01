@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844"><title>UI-OFF-001 · Preparación individual</title>
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#f6f7f8" stroke="none"/>
+<rect x="0" y="0" width="390" height="66" rx="0" fill="#fff" stroke="none"/>
+<rect x="16" y="14" width="40" height="40" rx="6" fill="#e9ecef" stroke="#c6cbd0"/>
+<text x="36" y="39" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#262a2d" text-anchor="middle">CPQ</text>
+<text x="68" y="29" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#262a2d" text-anchor="start">CPQ Concreto</text>
+<text x="68" y="47" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#5d656b" text-anchor="start">Mi asistencia · Demostración</text>
+<line x1="0" y1="66" x2="390" y2="66" stroke="#c6cbd0"/>
+<text x="18" y="105" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#262a2d" text-anchor="start">Preparar mi teléfono</text>
+<text x="18" y="128" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#5d656b" text-anchor="start">Con conexión a Internet.</text>
+<text x="18" y="146" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#5d656b" text-anchor="start">Sólo tu información laboral.</text>
+<rect x="18" y="163" width="354" height="74" rx="6" fill="#fff" stroke="#c6cbd0"/>
+<text x="33" y="190" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#262a2d" text-anchor="start">Checado offline habilitado</text>
+<text x="33" y="214" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="start">Autorizado por la empresa</text>
+<rect x="18" y="254" width="354" height="113" rx="6" fill="#fff" stroke="#c6cbd0"/>
+<text x="33" y="281" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#262a2d" text-anchor="start">Instala Acerca (PWA)</text>
+<text x="33" y="303" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="start">Acceso desde el icono del teléfono.</text>
+<text x="33" y="321" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="start">Si ya la instalaste, continúa.</text>
+<rect x="33" y="329" width="324" height="29" rx="6" fill="#fff" stroke="#c6cbd0"/>
+<text x="195.0" y="348.5" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#262a2d" text-anchor="middle">Ver cómo instalar</text>
+<rect x="18" y="382" width="354" height="126" rx="6" fill="#fff" stroke="#c6cbd0"/>
+<text x="33" y="409" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#262a2d" text-anchor="start">Preparación offline</text>
+<text x="33" y="432" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="start">Empleado: 024 · Obra A y Obra B</text>
+<text x="33" y="451" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="start">Vigencia de prueba: 24 horas</text>
+<text x="33" y="470" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="start">Estado: aún no preparado</text>
+<rect x="18" y="525" width="354" height="48" rx="6" fill="#3c444a" stroke="#3c444a"/>
+<text x="195.0" y="554.0" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Preparar dispositivo</text>
+<rect x="18" y="591" width="354" height="91" rx="6" fill="#e9ecef" stroke="#c6cbd0"/>
+<text x="32" y="615" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#5d656b" text-anchor="start">Sin preparación o si se pierde el almacenamiento,</text>
+<text x="32" y="633" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#5d656b" text-anchor="start">acude al residente. No hace falta habilitar</text>
+<text x="32" y="651" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#5d656b" text-anchor="start">notificaciones para poder checar.</text>
+<rect x="18" y="704" width="354" height="44" rx="6" fill="#fff" stroke="#c6cbd0"/>
+<text x="195.0" y="731.0" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#262a2d" text-anchor="middle">Volver a mi espacio</text>
+<line x1="16" y1="796" x2="374" y2="796" stroke="#c6cbd0"/>
+<text x="195" y="815" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#5d656b" text-anchor="middle">Wireframe · Datos ficticios</text>
+<text x="195" y="833" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#5d656b" text-anchor="middle">Tecnología Acerca</text>
+</svg>

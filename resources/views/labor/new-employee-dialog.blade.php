@@ -1,0 +1,8 @@
+@if($can('employee.create'))
+@php($activeEmployers=$employers->where('status','active'))
+@php($defaultEmployer=$activeEmployers->count()===1?$activeEmployers->first()->id:'')
+@php($defaultZone=count($scheduleOptions)===1?$scheduleCatalog[array_key_first($scheduleOptions)]->calendar_timezone:'America/Mexico_City')
+<x-labor.dialog id="new-employee" title="Nuevo empleado"><p>Puede existir sin cuenta, correo ni relación laboral. La fecha de ingreso indica cuándo comenzó a trabajar en la empresa, no cuándo se creó su cuenta en Acerca.</p>
+@php($hireFields=$can('employment.create')&&$can('employer.view')?['employer_entity_id'=>['Entidad patronal',[''=>'Sin relación por ahora']+$activeEmployers->pluck('legal_name','id')->all(),$defaultEmployer,true],'starts_on'=>['Fecha de ingreso a la empresa','date','',true],'calendar_timezone'=>['Zona horaria','text',$defaultZone,true]]:[])
+@include('labor.form',['action'=>route('admin.labor.command.employee.create'),'async'=>true,'numberChoice'=>true,'fields'=>['display_name'=>['Nombre laboral','text'],'number_mode'=>['Número',['automatic'=>'Generar automáticamente','manual'=>'Capturar número existente','reservation'=>'Usar reserva existente']],'employee_number'=>['Número manual (conservar ceros)','text','',true],'identifier_id'=>['Reserva disponible',[''=>'Selecciona una reserva']+$reservations->all(),'',true]]+$hireFields,'scheduleChoice'=>($can('employment.create')&&$can('employer.view'))?$scheduleOptions:[],'scheduleDefault'=>($defaultEmployer&&count($scheduleOptions)===1)?array_key_first($scheduleOptions):'','submit'=>'Guardar empleado'])
+</x-labor.dialog>@endif

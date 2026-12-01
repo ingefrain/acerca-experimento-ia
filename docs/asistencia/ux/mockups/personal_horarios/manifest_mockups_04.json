@@ -1,0 +1,132 @@
+{
+  "version": "0.1",
+  "estado": "propuesta estática",
+  "pantallas": [
+    {
+      "archivo": "UI-ADM-002_v01_mockup_lista.svg",
+      "pantalla": "Padrón y estados independientes",
+      "width": 1440,
+      "height": 920,
+      "sha256": "726db9dfa997ef7ba3740403d358335b62493a15549864bcdc42e658f410fb86"
+    },
+    {
+      "archivo": "UI-ADM-002_v01_mockup_alta.svg",
+      "pantalla": "Alta automática con complejidad progresiva",
+      "width": 1440,
+      "height": 920,
+      "sha256": "9c4414e4a182cf90c178556a02df7d95bbb9320b13464997abff03787df23507"
+    },
+    {
+      "archivo": "UI-ADM-002_v02_mockup_ficha_laboral.svg",
+      "pantalla": "Ficha de persona, periodos, acceso y asignaciones",
+      "width": 1440,
+      "height": 920,
+      "sha256": "cbcc8a1dec0d479a4107a0158ff73f6cf0ad44485af154782007a8557767447c"
+    },
+    {
+      "archivo": "UI-ADM-002_v02_mockup_baja.svg",
+      "pantalla": "Baja programada y efecto separado del acceso",
+      "width": 1440,
+      "height": 920,
+      "sha256": "1e3097f3727547302557f972cc58ebf1933a485b0576650b1366154aae7fbf12"
+    },
+    {
+      "archivo": "UI-ADM-002_v02_mockup_recontratacion.svg",
+      "pantalla": "Recontratación con número y predecesor conservados",
+      "width": 1440,
+      "height": 920,
+      "sha256": "32c143d8895c3d6b3566b547df3e4c41dddf0739edb8a5c13bc73bac7bce2d44"
+    },
+    {
+      "archivo": "UI-ORG-002_v01_mockup_patronal.svg",
+      "pantalla": "Entidades e identidad versionada",
+      "width": 1440,
+      "height": 920,
+      "sha256": "5da9fbaaf197138d647d836a1b47fc079bdfec43c55198110525e893c2b05aa8"
+    },
+    {
+      "archivo": "UI-HOR-001_v01_mockup_lista.svg",
+      "pantalla": "Plantillas, versiones y borradores",
+      "width": 1440,
+      "height": 920,
+      "sha256": "9047f34481e25394ae20945ab681b524d690d23377aed5fab149f1cc04cead59"
+    },
+    {
+      "archivo": "UI-HOR-001_v01_mockup_editor_fijo.svg",
+      "pantalla": "Editor fijo con publicación separada",
+      "width": 1440,
+      "height": 920,
+      "sha256": "aede45f5836d197621029dfeef6d6297be2e4607ea0bf06ac23564151bca4929"
+    },
+    {
+      "archivo": "UI-HOR-001_v01_mockup_editor_nocturno.svg",
+      "pantalla": "Turno nocturno, día siguiente y revisión jurídica",
+      "width": 1440,
+      "height": 920,
+      "sha256": "4ed272e352a7fe1637ad0722eb258c83b2462d6249f5d5445e04ddee45af1794"
+    },
+    {
+      "archivo": "UI-HOR-001_v01_mockup_descansos.svg",
+      "pantalla": "Bolsa flexible, avisos y saldo",
+      "width": 1440,
+      "height": 920,
+      "sha256": "f58e18970ebdcd194b65261e00662155b50fa699543b75dfd6b2e30cb7193d29"
+    },
+    {
+      "archivo": "UI-HOR-001_v01_mockup_tolerancias.svg",
+      "pantalla": "Tolerancias de entrada y salida independientes del hecho",
+      "width": 1440,
+      "height": 920,
+      "sha256": "ec6415ee22b87e7be0a5f8415264a6f3d0fef343dccd92a1eb750c1dda91e7d7"
+    },
+    {
+      "archivo": "UI-HOR-001_v01_mockup_asignaciones.svg",
+      "pantalla": "Asignaciones por relación, vigencia y versión",
+      "width": 1440,
+      "height": 920,
+      "sha256": "00a36ce8fd56f9f13bfde5f33e7d9234a71a968867e9f8d711476ac2758d60db"
+    },
+    {
+      "archivo": "UI-HOR-001_v01_mockup_excepcion.svg",
+      "pantalla": "Excepción temporal, revisión y comparación",
+      "width": 1440,
+      "height": 920,
+      "sha256": "96d975ffa5eafae084c80cdc30b9b6015cac45d2e40b24f03365588065652562"
+    },
+    {
+      "archivo": "UI-HOR-001_v01_mockup_publicacion.svg",
+      "pantalla": "Revisión de publicación e impacto por versión",
+      "width": 1440,
+      "height": 920,
+      "sha256": "c2e79a7b736579416939a43115d9f01e0da8eb19145551a922005c74cd5dd30c"
+    },
+    {
+      "archivo": "UI-HOR-001_v01_mockup_asignar.svg",
+      "pantalla": "Alta de asignación por periodo y vigencia",
+      "width": 1440,
+      "height": 920,
+      "sha256": "0f7d7bba9ad9e28a389e982d71961871117f6d171a15491501a8ae10dd86a084"
+    },
+    {
+      "archivo": "UI-ADM-002_v01_mockup_alta_manual_movil.svg",
+      "pantalla": "Alta móvil con campo condicional",
+      "width": 390,
+      "height": 844,
+      "sha256": "bca779c2e61b9b8fdda0afe346a017d35e7233f20e33f2ec27ffcda0544f6ebd"
+    },
+    {
+      "archivo": "UI-HOR-001_v01_mockup_mi_horario_movil.svg",
+      "pantalla": "Consulta personal de horario y excepción",
+      "width": 390,
+      "height": 844,
+      "sha256": "1aeb80dcb2c4e2ad13b7fb859cd9a4a956b0072772d7dc6d53719f52614c5612"
+    },
+    {
+      "archivo": "UI-DES-001_v01_mockup_agotado.svg",
+      "pantalla": "Bolsa agotada sin cierre automático",
+      "width": 390,
+      "height": 844,
+      "sha256": "3f99ab3f214c4e84801e0e7583ea89044c0f8ca7a5e11c6e2f80a970ee3b660d"
+    }
+  ]
+}

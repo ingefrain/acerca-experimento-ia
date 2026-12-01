@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#f5f5f5" stroke="none"/>
+<rect x="0" y="0" width="390" height="68" rx="0" fill="#fff" stroke="none"/>
+<rect x="18" y="15" width="38" height="38" rx="8" fill="#e2e2e2" stroke="#a8a8a8"/>
+<text x="37" y="40" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" fill="#222" text-anchor="middle">LOGO</text>
+<text x="68" y="29" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#222" text-anchor="start">EMPRESA DEMO</text>
+<text x="68" y="47" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#555" text-anchor="start">Responsable autorizado</text>
+<path d="M0 68L390 68" stroke="#ccc" fill="none"/>
+<text x="20" y="94" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#666" text-anchor="start">UI-OFF-004  /  BORRADOR</text>
+<text x="20" y="125" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#222" text-anchor="start">Revisar conflicto</text>
+<rect x="20" y="146" width="350" height="89" rx="8" fill="#e6e6e6" stroke="#aaa"/>
+<text x="34" y="171" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">Registro recibido para revisión</text>
+<text x="34" y="193" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#444" text-anchor="start">No se ha reconocido automáticamente como</text>
+<text x="34" y="211" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#444" text-anchor="start">tiempo trabajado.</text>
+<rect x="20" y="247" width="350" height="71" rx="8" fill="#fff" stroke="#bbb"/>
+<text x="34" y="271" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">Captura: 07:02 · hora local</text>
+<text x="34" y="293" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#444" text-anchor="start">Recepción: 12:48 · hora servidor · Obra A</text>
+<rect x="20" y="330" width="350" height="90" rx="8" fill="#fff" stroke="#bbb"/>
+<text x="34" y="354" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#222" text-anchor="start">Motivo de revisión</text>
+<text x="34" y="376" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#444" text-anchor="start">La autorización o el contexto cambió antes de</text>
+<text x="34" y="394" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#444" text-anchor="start">sincronizar.</text>
+<text x="20" y="445" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#555" text-anchor="start">Evidencia o motivo de resolución</text>
+<rect x="20" y="453" width="350" height="42" rx="8" fill="#fff" stroke="#bbb"/>
+<text x="34" y="479" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#222" text-anchor="start">Añadir observación documentada</text>
+<rect x="20" y="507" width="350" height="47" rx="7" fill="#444" stroke="#444"/>
+<text x="195.0" y="536" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Proponer resolución</text>
+<rect x="20" y="565" width="350" height="47" rx="7" fill="#fff" stroke="#aaa"/>
+<text x="195.0" y="594" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#333" text-anchor="middle">Mantener pendiente</text>
+<path d="M20 797L370 797" stroke="#ccc" fill="none"/>
+<text x="195.0" y="821" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#666" text-anchor="middle">Tecnología ACERCA  ·  Datos ficticios</text>
+</svg>

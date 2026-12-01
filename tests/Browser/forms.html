@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<title>ACERCA · Pruebas de submit</title>
+<h1>Pruebas de submit en navegador</h1>
+<p>Fixtures aislados. No modifican cuentas, citas, pagos ni documentos.</p>
+<button id="run" type="button">Ejecutar pruebas</button>
+<output id="summary" aria-live="polite">Pendiente</output>
+<ol id="results"></ol>
+<div id="fixtures"></div>
+<form id="nested" method="post" target="receiver" action="/echo?case=nested">
+    <input type="hidden" name="_fixture_case" value="nested"><label>Campo anidado <span><input required name="nested" value="válido"></span></label>
+    <button>Guardar anidado</button>
+</form>
+<form id="keyboard" method="post" target="receiver" action="/echo?case=keyboard">
+    <label>Prueba Enter <input name="keyboard" value="Prueba"></label>
+    <button>Guardar con Enter</button>
+</form>
+<a href="/away">Salir para probar Atrás</a>
+<iframe name="receiver" title="Receptor aislado" hidden></iframe>
+<script src="/assets/forms/forms.js"></script>
+<script>
+(() => {
+    const fixture = document.querySelector('#fixtures');
+    const results = document.querySelector('#results');
+    const tick = () => new Promise(resolve => setTimeout(resolve, 0));
+    const assert = (condition, message) => { if (!condition) throw new Error(message); };
+    const reset = () => window.dispatchEvent(new PageTransitionEvent('pageshow', { persisted: true }));
+    let sequence = 0;
+    let currentCase = 'nested';
+    const create = (html, attributes = '') => {
+        currentCase = String(++sequence);
+        fixture.innerHTML = `<form id="case-form" method="post" action="/echo?case=test" target="receiver" ${attributes}><input type="hidden" name="_fixture_case" value="${currentCase}">${html}</form>`;
+        return fixture.querySelector('form');
+    };
+    const busy = (form, button, text = 'Espere…') => {
+        assert(form.getAttribute('aria-busy') === 'true', 'Falta aria-busy');
+        assert(button.disabled && button.getAttribute('aria-disabled') === 'true', 'Botón sin bloquear');
+        assert((button.tagName === 'INPUT' ? button.value : button.textContent) === text, 'Texto de espera incorrecto');
+    };
+    const receive = () => new Promise((resolve, reject) => {
+        const expectedCase = currentCase;
+        const handler = event => {
+            if (event.origin !== location.origin || event.data?.type !== 'forms-receipt' || event.data.fields._fixture_case !== expectedCase) return;
+            clearTimeout(timer); window.removeEventListener('message', handler); resolve(event.data);
+        };
+        const timer = setTimeout(() => { window.removeEventListener('message', handler); reject(new Error('Sin respuesta del receptor')); }, 20000);
+        window.addEventListener('message', handler);
+    });
+    const tests = [];
+    const test = (name, run) => tests.push({ name, run });
+
+    test('Inicialización con label y control anidados', async () => {
+        currentCase = 'nested';
+        const form = document.querySelector('#nested');
+        assert(form.querySelector('[data-required-mark]'), 'No se anotó el campo anidado');
+        const receipt = receive(); form.querySelector('button').click(); busy(form, form.querySelector('button')); await receipt;
+    });
+    test('POST normal, doble clic y segundo requestSubmit: un solo submit permitido', async () => {
+        const form = create('<input name="title" value="Ejemplo"><button>Guardar</button>');
+        let allowed = 0;
+        const observer = event => { if (event.target === form && !event.defaultPrevented) allowed++; };
+        window.addEventListener('submit', observer);
+        try {
+            const receipt = receive(); const button = form.querySelector('button');
+            button.click(); button.click(); form.requestSubmit();
+            busy(form, button); assert(allowed === 1, 'Doble envío permitido');
+            assert((await receipt).fields.title === 'Ejemplo', 'Se perdió el campo');
+        } finally { window.removeEventListener('submit', observer); }
+    });
+    test('Submitter name/value, _method y checkbox conservados', async () => {
+        const form = create('<input type="hidden" name="_method" value="PATCH"><input type="checkbox" name="enabled" value="1" checked><button name="action" value="publish">Publicar</button><button name="action" value="draft">Borrador</button>');
+        const receipt = receive(); const button = form.querySelector('button'); button.click(); busy(form, button);
+        assert(new FormData(form).getAll('action').length === 1, 'Submitter duplicado');
+        const { fields } = await receipt;
+        assert(fields.action === 'publish' && fields._method === 'PATCH' && fields.enabled === '1', 'Payload alterado');
+    });
+    test('input submit conserva value enviado y restaura etiqueta', async () => {
+        const form = create('<input type="submit" name="action" value="Aceptar" aria-disabled="false">');
+        const button = form.querySelector('input[type="submit"]'); const receipt = receive(); button.click(); busy(form, button);
+        assert((await receipt).fields.action === 'Aceptar', 'Value alterado'); reset();
+        assert(button.value === 'Aceptar' && !button.disabled && button.getAttribute('aria-disabled') === 'false', 'Restauración incorrecta');
+    });
+    test('Botón externo con form, formaction y formmethod POST', async () => {
+        const form = create('<input name="title" value="Externo">'); form.method = 'get';
+        fixture.insertAdjacentHTML('beforeend', '<button form="case-form" formaction="/echo?case=external" formmethod="post" name="action" value="external">Enviar externo</button>');
+        const button = fixture.querySelector('button'); const receipt = receive(); button.click(); busy(form, button);
+        const data = await receipt;
+        assert(data.method === 'POST' && data.case === 'external' && data.fields.action === 'external', 'Override alterado');
+    });
+    test('formmethod GET permanece libre y conserva sus datos', async () => {
+        const form = create('<button formmethod="get" name="action" value="preview">Vista previa</button>');
+        const button = form.querySelector('button'); const receipt = receive(); button.click();
+        assert(!button.disabled && !form.hasAttribute('aria-busy'), 'GET bloqueado');
+        const data = await receipt; assert(data.method === 'GET' && data.fields.action === 'preview', 'GET alterado');
+    });
+    test('Validación nativa cancelada; corregir permite reenviar', async () => {
+        const form = create('<input required type="email" name="email"><button>Guardar</button>');
+        const button = form.querySelector('button'); let invalid = 0;
+        form.addEventListener('invalid', () => invalid++, true); button.click();
+        assert(invalid === 1 && !button.disabled && !form.hasAttribute('aria-busy'), 'Campo inválido bloqueó el formulario');
+        form.querySelector('input[type="email"]').value = 'fixture@example.test';
+        const receipt = receive(); button.click(); busy(form, button); await receipt;
+    });
+    test('Cancelación posterior restaura HTML, ARIA y elimina proxy', async () => {
+        const form = create('<button name="action" value="save" aria-disabled="false"><span>Guardar</span></button>', 'aria-busy="false"');
+        const button = form.querySelector('button'); const original = button.innerHTML;
+        window.addEventListener('submit', event => event.preventDefault(), { once: true });
+        button.click(); busy(form, button); await tick();
+        assert(!button.disabled && button.innerHTML === original && button.getAttribute('aria-disabled') === 'false', 'No restauró botón');
+        assert(form.getAttribute('aria-busy') === 'false' && !form.querySelector('input[name="action"]'), 'No restauró formulario');
+    });
+    test('onsubmit que cancela no bloquea ni confirma por segunda vez', async () => {
+        const form = create('<button>Guardar</button>', 'onsubmit="return false"');
+        form.querySelector('button').click(); assert(!form.hasAttribute('aria-busy'), 'Cancelación inline ignorada');
+    });
+    test('Confirmación cancelada y después aceptada', async () => {
+        const form = create('<button>Publicar</button>', 'data-confirm="Publicar fixture"');
+        const original = window.confirm; let calls = 0;
+        try {
+            window.confirm = () => { calls++; return false; }; form.querySelector('button').click();
+            assert(calls === 1 && !form.hasAttribute('aria-busy'), 'Confirmación cancelada no respetada');
+            window.confirm = () => { calls++; return true; }; const receipt = receive(); form.querySelector('button').click();
+            busy(form, form.querySelector('button')); await receipt; assert(calls === 2, 'Confirmación repetida');
+        } finally { window.confirm = original; }
+    });
+    test('data-loading-text y compatibilidad data-busy-label', async () => {
+        const form = create('<button data-loading-text="Procesando…">Acción específica</button><button data-busy-label="Sincronizando…">Acción heredada</button>');
+        const receipt = receive(); form.querySelector('button').click();
+        busy(form, form.querySelector('button'), 'Procesando…'); busy(form, form.querySelectorAll('button')[1], 'Sincronizando…'); await receipt;
+    });
+    test('pageshow/BFCache restaura estados y permite otro envío', async () => {
+        const form = create('<button name="action" value="save">Guardar</button><button disabled aria-disabled="true">No disponible</button>');
+        const button = form.querySelector('button'); let receipt = receive(); button.click(); await receipt; reset();
+        assert(!form.hasAttribute('aria-busy') && !button.disabled && !button.hasAttribute('aria-disabled'), 'Estado pendiente retenido');
+        assert(form.querySelectorAll('button')[1].disabled, 'Se habilitó botón originalmente deshabilitado');
+        assert(!form.querySelector('input[name="action"]'), 'Proxy retenido');
+        receipt = receive(); button.click(); busy(form, button); await receipt;
+    });
+    test('Carga duplicada del script no duplica handlers ni submitter', async () => {
+        await new Promise((resolve, reject) => {
+            const script = document.createElement('script'); script.src = '/assets/forms/forms.js';
+            script.onload = resolve; script.onerror = reject; document.head.append(script);
+        });
+        const form = create('<button name="action" value="save">Guardar</button>');
+        const receipt = receive(); form.querySelector('button').click();
+        assert(new FormData(form).getAll('action').length === 1, 'Doble listener'); await receipt;
+    });
+    test('data-submit-local conserva el control de su propio manejador', async () => {
+        const form = create('<button>Acción local</button>', 'data-submit-local');
+        form.addEventListener('submit', event => event.preventDefault()); form.querySelector('button').click();
+        assert(!form.hasAttribute('aria-busy') && !form.querySelector('button').disabled, 'Opt-out ignorado');
+    });
+    test('requestSubmit sin submitter (switch) conserva datos y bloquea repetición', async () => {
+        const form = create('<input type="checkbox" name="is_active" value="1" checked>');
+        let allowed = 0; const observer = event => { if (event.target === form && !event.defaultPrevented) allowed++; };
+        window.addEventListener('submit', observer);
+        try {
+            const receipt = receive(); form.requestSubmit(); form.requestSubmit();
+            assert(form.getAttribute('aria-busy') === 'true' && allowed === 1, 'Switch duplicó POST');
+            assert((await receipt).fields.is_active === '1', 'Switch perdió valor');
+        } finally { window.removeEventListener('submit', observer); }
+    });
+    document.querySelector('#run').addEventListener('click', async event => {
+        event.target.disabled = true; results.replaceChildren(); let passed = 0;
+        for (const { name, run } of tests) {
+            reset(); const row = document.createElement('li'); results.append(row);
+            try { await run(); passed++; row.textContent = `PASS: ${name}`; }
+            catch (error) { row.textContent = `FAIL: ${name}: ${error.message}`; }
+        }
+        reset(); fixture.replaceChildren();
+        document.querySelector('#summary').textContent = `${passed}/${tests.length} pruebas aprobadas`;
+        event.target.disabled = false;
+    });
+})();
+</script>
+</html>

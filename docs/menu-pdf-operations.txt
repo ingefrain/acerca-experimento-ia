@@ -1,0 +1,190 @@
+MENUS PDF ASINCRONOS — operacion y limites (2026-11-08)
+
+Arquitectura y cola
+-------------------
+La peticion administrativa valida MIME detectado, cabecera/final PDF y tamano,
+reserva cuota bajo bloqueo PostgreSQL y guarda el original en almacenamiento
+privado. Responde 202; no ejecuta Poppler dentro de HTTP. pdfinfo valida estructura,
+cifrado, geometria y 1..20 paginas en el conversor aislado. El trabajo conserva
+organizacion, menu, version, estado, actividad, intentos y expiracion; el endpoint
+de estado no expone rutas locales.
+
+La cola se guarda en PostgreSQL: no es Laravel Queue ni un FIFO entre dominios.
+Cada instalacion admite 4 entradas retenidas, hasta 2 por organizacion y 2 por
+menu, con un trabajo activo por menu. Las entradas fallidas tambien ocupan cuota.
+Se procesa como maximo un documento por tick, en orden de creacion entre trabajos
+elegibles. El evento `menus:process-pdf` esta programado cada minuto, en background,
+con `withoutOverlapping(10)`. Debe existir una unica ejecucion del scheduler Laravel
+por dominio: un `schedule:run` tambien dispara los eventos existentes de Billing,
+Notifications y otras tareas. No crear un scheduler paralelo ni un daemon PDF.
+La espera normal puede acercarse a un minuto, mas el trabajo que tenga el unico slot.
+El conversor nunca usa los workers de Billing o Notifications.
+
+En localhost, `scripts/run-menu-pdf-worker.ps1` es un lanzador visible opcional:
+invoca solo `php artisan menus:process-pdf` secuencialmente, espera 10 s por defecto
+y termina con Ctrl+C/cierre de terminal. No crea servicios/tareas Windows, no usa
+`schedule:work` y no modifica BDBackup. El mutex local de instalacion evita dos
+procesadores de esa instalacion.
+
+Admision, cuotas y progreso
+--------------------------
+Valores iniciales por dominio: 1 GiB de temporales, maximo 4 documentos retenidos,
+2 por organizacion y 2 por menu. Con dos dominios en el mismo host, el presupuesto
+fisico configurado es 2 GiB en total, particionado en mitades no prestables; se
+requiere conservar ademas 512 MiB libres. Antes de admitir se reserva el tamano del
+PDF + 100 MiB de derivados + 65 MiB de raster/miniatura. Limites configurables:
+`MENU_PDF_MAX_PENDING`, `MENU_PDF_MAX_PER_ORGANIZATION`,
+`MENU_PDF_MAX_PER_MENU`, `MENU_PDF_TEMPORARY_BYTES`,
+`MENU_PDF_HOST_TEMPORARY_BYTES` y `MENU_PDF_MINIMUM_FREE_BYTES`. Cuota agotada:
+429; espacio insuficiente: 507. Las cuotas PostgreSQL son por instalacion y el
+presupuesto fisico solo se protege de forma coherente cuando ambos dominios usan
+el mismo bloqueo del host.
+
+El navegador consulta el progreso cada 10 segundos (polling tambien mientras la
+pestana esta en segundo plano); no hay WebSockets. Se informa solo el avance de
+paginas WebP verificadas. El trabajo continua si se cierra el navegador y el editor
+recupera su estado persistido al volver. La transferencia HTTP tiene timeout propio
+de 120 segundos; no es el timeout de conversion.
+
+Un PDF se procesa una pagina por vez: 150 DPI, WebP calidad 80, miniatura de hasta
+500 px, CropBox del PDF y sin recorte adicional. Maximo 20 paginas por PDF,
+12 millones de pixeles y 8000 px por lado; derivados maximo 100 MiB por documento.
+El PNG temporal de cada pagina tiene maximo 64 MiB. Raster y derivado no se
+procesan en paralelo.
+
+Limites configurados de conversion (no son mediciones de consumo)
+------------------------------------------------------------------
+La configuracion Laravel fija `memory_mb=512`, `cpu_seconds=180` y timeout externo
+Symfony de 300 segundos. En Linux, el coordinador Python configura RLIMIT_AS suave
+de 128 MiB y duro de 512 MiB; el proceso hijo unico (Poppler o PHP) tiene RLIMIT_AS
+de 512 MiB. El hijo PHP limita ademas su memoria PHP a 256 MiB con `-d
+memory_limit=256M`. Estos son techos virtuales configurados, no memoria RSS observada.
+
+En Linux, cada proceso recibe RLIMIT_CPU de 180 segundos; no constituye un contador
+agregado de CPU para todo el arbol. El coordinador aplica tambien un limite monotono
+de 180 segundos al conjunto secuencial, con timeout maximo de 60 segundos por
+invocacion de herramienta; Symfony termina la espera exterior a los 300 segundos.
+El proceso queda fijado a un CPU logico y ejecuta con nice +10. RLIMIT_FSIZE limita
+cada archivo de proceso a 64 MiB y RLIMIT_NOFILE a 64 descriptores. La memoria de
+los procesos no se suma mediante cgroups; el presupuesto conservador de limites es
+aprox. 128 MiB de coordinador + un hijo de hasta 512 MiB + el padre Laravel de hasta
+128 MiB, mas sistema y procesos auxiliares. PHP GD tiene su propio limite interno
+de 256 MiB dentro del limite virtual del hijo.
+
+En Windows se usa Job Object para un maximo agregado de 512 MiB, 180 segundos de
+CPU y 3 procesos concurrentes; es distinto del modo Linux. No usar esto como prueba
+de capacidad del VPS.
+
+Recuperacion y reintentos
+------------------------
+El trabajo intenta hasta 3 veces. Un error de conversion pasa a `failed` y queda
+visible para reintento manual; el backoff automatico al fallar es 60 s por numero de
+intento. La ocupacion temporal se retiene hasta 24 horas. Si otro conversor posee
+el slot compartido, el proceso sale con codigo 75, vuelve a `retry_wait` en 15 s y
+no consume intento. Un `processing` sin heartbeat por mas del timeout configurado
++ 60 s se recupera a `retry_wait` si quedan intentos o `failed` si se agotaron;
+el proximo intento espera el backoff base de 60 s. La limpieza de caducados solo se
+ejecuta con el mutex adquirido y nunca mientras un renderizador conserve el slot.
+
+El conversor registra `progress.json` atomicamente. En un reintento comprueba hash,
+bytes, dimensiones y contenido y reutiliza paginas completas verificadas. PDF
+invalido, pagina fuera de limites, conflicto de version/publicacion o fallo de
+integridad no publica parciales. El error no registra nombres, rutas, texto PDF ni
+diagnosticos de herramientas.
+
+Bloqueos
+--------
+Hay un mutex local por instalacion en `storage/app/menu-pdf-worker.lock`. Para que
+Efra y Acerca no conviertan simultaneamente, ambos requieren `MENU_PDF_HOST_LOCK`
+apuntando exactamente al mismo archivo local precreado en el VPS. La configuracion
+Linux falla cerrada si falta. Un descriptor heredado mantiene el slot mientras
+existan procesos hijos. La limpieza tambien toma el mutex fisico. No borrar ni
+recrear el archivo: flock protege el inode, y reemplazarlo permitiria dos locks.
+
+Diseno propuesto para el VPS (no instalado ni autorizado en este documento):
+`/var/lib/acerca-pdf/conversion.lock`, propietario `root`, grupo dedicado
+`acerca-pdf-lock`; directorio `root:acerca-pdf-lock` modo 2750 y archivo
+`root:acerca-pdf-lock` modo 0660. Miembros minimos del grupo: `efrabiz` y
+`acercamx`, agregados sin retirar sus grupos actuales. Directorio no escribible
+por los sitios impide unlink/reemplazo; los miembros abren el archivo existente en
+r+ y toman flock no bloqueante. Ambos `.env` deben referir la misma ruta. No usar
+NFS ni compartir storage, documentos, bases o credenciales. En el VPS actual ambos
+usuarios solo comparten el grupo amplio `psacln`; no es apropiado para este mutex.
+ext4 soporta flock, pero falta validar una contencion real entre ambos usuarios
+despues de provisionar grupo/archivo con autorizacion. Al morir procesos o reiniciar
+el host, el kernel libera flock; no se debe borrar el inode. El siguiente scheduler
+recupera trabajos por heartbeat y limpia solo UUID propios caducados.
+
+Archivos y publicacion
+----------------------
+Se crea una version candidata separada. Una transaccion verifica organizacion,
+version publicada esperada y ausencia de una version posterior. Solo cuando todas
+las paginas y miniatura pasan verificacion se guardan referencias; `immediate`
+publica entonces y `draft` permanece privado. Al completar, el PDF original temporal
+se elimina despues del commit y de volver a verificar derivados. Si falla la
+limpieza, queda pendiente para el siguiente tick; no se revierte una publicacion
+correcta. El raster, progress temporal y original de un trabajo fallido permanecen
+hasta reintento/caducidad. La limpieza se limita a UUID de trabajos propios sin
+referencias; no barre PDFs historicos. Los WebP publicados/archivados persisten y
+deben incluirse en el respaldo persistente habitual.
+
+Dependencias y preflight Linux de Efra (solo lectura, 2026-11-08)
+-----------------------------------------------------------------
+Verificado en el VPS: Ubuntu 22.04 jammy x86_64; PHP CLI Plesk 8.2.35 con
+`proc_open`, GD y WebP; Python 3.10.12 stdlib. `pdfinfo` y `pdftoppm` no estan
+instalados. `poppler-utils` tiene candidato apt `22.02.0-2ubuntu0.15` desde
+jammy-updates/main y aporta ambos binarios junto con sus bibliotecas Poppler. La
+instalacion minima propuesta, pendiente de autorizacion, es revisar `apt-get
+--simulate install --no-install-recommends poppler-utils` y luego instalar solo ese
+paquete; no cambiar politicas ImageMagick ni instalar Imagick.
+
+El sitio tiene permisos de escritura en su storage privado y bootstrap/cache.
+El filesystem observado es ext4; espacio libre observado aprox. 120 GB. PHP CLI
+efectivo usa memory_limit 128M. La RAM del host observada en una sola muestra fue
+3.8 GiB total y 1.5 GiB disponible, con 2 CPU logicos. No se midio RSS/CPU de
+Billing, Notifications, PHP-FPM ni carga sostenida del host; tampoco se hizo prueba
+de carga. El presupuesto configurado ronda 768 MiB de limites de proceso, mas
+overhead; la memoria disponible de una muestra no demuestra capacidad permanente.
+La aritmetica cabe en esa muestra, pero no certifica que una conversion simultanea
+no compita con Billing/Notifications u otros picos. No habilitar hasta validar
+telemetria y una conversion representativa en un entorno Linux controlado. Si hay
+presion, reducir primero el limite de hijo `memory_mb` (512 MiB en config, no es
+una variable .env actualmente) y/o admision/tamano de archivos, probar otra vez y
+mantener un unico slot; no proponer ampliar el VPS sin mediciones.
+
+El cron del usuario SSH `admin` no tenia entradas Laravel/PDF y no aparecieron
+referencias en las ubicaciones de cron del sistema consultadas. Esto NO determina
+el cron de `efrabiz`: SSH directo como `efrabiz` fue denegado y `schedule:list` no
+pudo ejecutarse por permisos de lectura del vhost. Los timers listados no mostraron
+un timer especifico de Laravel/PDF, pero Plesk Scheduled Tasks no pudo consultarse
+sin privilegios de root. Por tanto el scheduler efectivo de Efra queda pendiente;
+el propietario debe revisar Plesk > Scheduled Tasks y confirmar una sola entrada
+`artisan schedule:run` del usuario `efrabiz`, o habilitar consulta de solo lectura.
+No añadir tarea hasta descartar esa entrada. Evitar invocar `menus:process-pdf`
+ademas del scheduler, y no duplicar Billing/Notifications.
+
+Migraciones aditivas de menus para versiones/paginas y trabajos PDF: PostgreSQL 14
+compatible por UUID, JSON, claves, indices y marcas de tiempo. En localhost
+`acerca_dev` (PostgreSQL 18.6), ambas migraciones nuevas figuran aplicadas. No se
+ejecutaron migraciones en Efra. Configurar rutas absolutas para Python, PHP, pdfinfo,
+pdftoppm y el mutex antes de habilitar trabajos.
+
+Pruebas y limites de la evidencia
+---------------------------------
+Pruebas focalizadas reportadas para esta implementacion: MenuExperience,
+MenuMedia, MenuPdfAsync y MenuPdfConversion; 51 aprobadas, 572 aserciones y 1 caso
+opcional omitido por falta de cuatro PDFs autorizados en la ejecucion agrupada. Un
+caso PDF opcional ejecutado aparte cubrio cuatro documentos (32 aserciones). La
+conversion mas larga observada en ese entorno fue 83.31 s para un PDF de 20 paginas;
+es una medicion de esa maquina/documento, no capacidad del VPS ni transferencia
+por Internet. Las pruebas de carrera se realizaron localmente en Windows/PostgreSQL;
+no prueban flock entre usuarios Linux.
+
+La inspeccion visual de esta iteracion no se completo: el navegador integrado no
+permitio identificar con seguridad la URL abierta y detuvo el control del navegador.
+Las pruebas automatizadas anteriores cubren estructura/CTA/progreso, pero no
+sustituyen la revision visual real en 320, 360, 390, 430 px y escritorio. No afirmar
+validacion visual de esas medidas.
+
+No instalar, modificar cron/grupos/servicios, crear el mutex, ejecutar migraciones,
+commit, push ni desplegar como consecuencia de este documento.

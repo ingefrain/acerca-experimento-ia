@@ -1,0 +1,35 @@
+:is(.labor-management,.labor-administration){--admin-gap:20px}:is(.labor-management,.labor-administration) .labor-page{max-width:1440px;margin:auto}:is(.labor-management .labor-page,.labor-administration .employee-shell) button{font:inherit;min-height:44px;padding:10px 16px;border:1px solid var(--labor-primary,#334155);border-radius:8px;background:var(--labor-primary,#334155);color:var(--labor-on-primary,#fff);cursor:pointer}:is(.labor-management .labor-page,.labor-administration .employee-shell) button:disabled{opacity:.55;cursor:not-allowed}:is(.labor-management,.labor-administration) :focus-visible{outline:3px solid var(--labor-primary,#334155);outline-offset:3px}.labor-management .labor-page>section{padding:20px;border:1px solid var(--labor-border,#cbd5e1);border-radius:12px;background:var(--labor-surface,#fff);margin-block:20px}.labor-management .labor-page form{display:grid;gap:12px}.labor-management .labor-page form label{display:grid;gap:6px}.labor-management .labor-page form label:has(input[type=checkbox]){display:flex;gap:10px;align-items:start}.labor-management .labor-page form input[type=checkbox]{width:auto;flex-shrink:0}.labor-management .labor-table-scroll{overflow:auto;max-width:100%}.labor-management table{width:100%;border-collapse:collapse}.labor-management th,.labor-management td{text-align:left;padding:14px 12px;border-bottom:1px solid var(--labor-border,#cbd5e1)}.labor-management th{background:var(--labor-surface-muted,#f1f5f9)}.labor-admin-content{min-width:0}.labor-administration .employee-shell{max-width:1440px}.labor-administration .card{max-width:none}.labor-administration .labor-admin-workspace{min-width:0}.labor-management .activation-password-rules{padding-left:0}.labor-management .login-shell{max-width:440px}@media(min-width:1100px){.labor-administration .labor-admin-workspace{display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;align-items:start}.labor-administration .labor-section-nav{display:flex;flex-direction:column;position:sticky;top:16px;gap:8px}.labor-administration .labor-section-nav details{width:100%}.labor-management .labor-page>form{max-width:680px}.labor-management .labor-form:not([method=GET]){grid-template-columns:repeat(2,minmax(0,1fr))}.labor-management .labor-form>button,.labor-management .labor-form>p,.labor-management .labor-form>fieldset{grid-column:1/-1}.labor-management .labor-page>section:has(form[action$="/responsable"]){max-width:880px}.labor-management .labor-page form[action$="/responsable"]{grid-template-columns:repeat(2,minmax(0,1fr))}.labor-management .labor-page form[action$="/responsable"]>[data-password-component],.labor-management .labor-page form[action$="/responsable"]>label:has([type=checkbox]),.labor-management .labor-page form[action$="/responsable"]>button{grid-column:1/-1}}
+
+@media(min-width:768px){.labor-management .labor-form[method=GET]{display:grid;grid-template-columns:minmax(180px,1fr) auto;align-items:end;max-width:680px}.labor-management .labor-form[method=GET]>label{grid-column:1/-1}.labor-management .labor-form[method=GET]>input{margin:0}.labor-management .labor-form[method=GET]>button{margin:0}}
+
+.labor-management .labor-task-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin-top:20px}.labor-task-grid ul{list-style:none;padding:0;margin:0}.labor-task-grid li+li{border-top:1px solid var(--labor-border)}.labor-task-grid a{display:flex;justify-content:space-between;gap:12px;padding:12px 0;min-height:44px;align-items:center}.labor-task-grid h2{margin-top:0}
+
+.labor-admin-menu{min-width:0;margin:12px 0}.labor-admin-menu>summary{cursor:pointer;min-height:44px;padding:12px;border:1px solid var(--labor-border);border-radius:8px}.labor-administration .labor-admin-workspace>script{display:none}@media(min-width:1100px){.labor-admin-menu{margin:0;position:sticky;top:16px}.labor-admin-menu[open]>summary{display:none}.labor-administration .labor-admin-workspace>.labor-admin-content{grid-column:2}}
+
+.labor-management .labor-page .acceptance-create{max-width:520px}.acceptance-create form>button{justify-self:start}.acceptance-create input{min-width:0;max-width:100%}
+
+/* Compact forms centered; full administrative records retain their width. */
+.labor-management .labor-page .labor-compact{max-width:640px;margin:24px auto}
+.labor-management #new-company,.labor-management #enable-company,.labor-management #new-responsible{max-width:560px}
+.labor-management .labor-page .company-filters{display:flex;align-items:end;gap:16px;flex-wrap:wrap;margin:20px 0}
+.labor-management .labor-page .company-filters label{flex:1;min-width:180px}
+.labor-management .labor-page .table-responsive{max-width:100%;overflow-x:auto}
+.labor-management .labor-page table{width:100%}
+.labor-management [data-granular] small{display:block;font-weight:400}
+.labor-management [hidden]{display:none!important}
+
+.labor-management #new-company form,.labor-management #enable-company form,.labor-management #new-responsible form{grid-template-columns:1fr}
+
+/* Administrative conventions: view-level actions in the header, row actions nearby. */
+.labor-management .labor-page .admin-view-header{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin-bottom:20px}
+.labor-management .labor-page .admin-view-header h1{margin:0 0 8px}
+.labor-management .labor-page .admin-view-actions{display:flex;gap:12px;align-items:center;justify-content:flex-end;flex-wrap:wrap}
+.labor-management .labor-page .admin-view-actions form{margin:0;width:auto}
+.labor-management .labor-page form.admin-view-filters{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap;max-width:none;margin:0 0 24px}
+.labor-management .labor-page form.admin-view-filters label{flex:1;min-width:180px;margin:0}
+.labor-management .labor-page form.admin-view-filters button{width:auto;min-height:44px;margin:0}
+.labor-management [data-navigable-row]{cursor:pointer}
+.labor-management [data-navigable-row]:hover,.labor-management [data-navigable-row]:focus-within{background:var(--labor-surface-muted,#f3effc)}
+.labor-management [data-row-link]{display:inline-flex;min-height:44px;align-items:center;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.labor-management [data-row-link]:focus-visible{outline:3px solid var(--labor-primary,#5425b5);outline-offset:3px}
+@media(max-width:600px){.labor-management .labor-page .admin-view-header{flex-wrap:wrap;gap:12px}.labor-management .labor-page .admin-view-header>.admin-view-actions{margin-left:auto}.labor-management .labor-page .admin-view-actions{gap:10px}}

@@ -1,0 +1,45 @@
+{
+  "status": "propuesta visual; contrastar con CSS oficial de Acerca",
+  "colors": {
+    "bg": "#F4F5F9",
+    "white": "#FFFFFF",
+    "ink": "#18243A",
+    "muted": "#526178",
+    "line": "#DCE1EA",
+    "violet": "#7C3AED",
+    "violet_dark": "#5B21B6",
+    "violet_soft": "#F0E9FF",
+    "blue": "#2563EB",
+    "blue_soft": "#EAF1FF",
+    "navy": "#111827",
+    "success": "#166534",
+    "success_soft": "#E9F7EE",
+    "warn": "#92400E",
+    "warn_soft": "#FFF3DB",
+    "danger": "#B91C1C",
+    "danger_soft": "#FDECEC"
+  },
+  "type": {
+    "font_preview": "Lato",
+    "fallback": "Arial, sans-serif",
+    "body_px": 15,
+    "support_px": 13,
+    "title_px": 26,
+    "clock_px": 53
+  },
+  "layout": {
+    "viewport": [
+      390,
+      844
+    ],
+    "margin_px": 20,
+    "grid_px": 4,
+    "card_radius_px": 15,
+    "button_radius_px": 12,
+    "button_min_height_px": 48
+  },
+  "motion": {
+    "duration_ms": 160,
+    "prefers_reduced_motion": "sin movimiento no esencial"
+  }
+}

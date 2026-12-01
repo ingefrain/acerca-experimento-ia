@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800"><title>UI-ORG-002 · Configuración habitual</title>
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#f6f7f8" stroke="none"/>
+<rect x="0" y="0" width="1280" height="64" rx="0" fill="#fff" stroke="none"/>
+<text x="24" y="39" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#262a2d" text-anchor="start">acerca</text>
+<text x="1248" y="39" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="end">CPQ Concreto · Administración</text>
+<line x1="0" y1="64" x2="1280" y2="64" stroke="#c6cbd0"/>
+<rect x="0" y="65" width="226" height="735" rx="0" fill="#fff" stroke="none"/>
+<line x1="226" y1="65" x2="226" y2="800" stroke="#c6cbd0"/>
+<text x="22" y="108" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#5d656b" text-anchor="start">ASISTENCIA</text>
+<text x="26" y="144" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Resumen</text>
+<text x="26" y="191" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Empleados</text>
+<text x="26" y="238" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Obras y puntos</text>
+<text x="26" y="285" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Horarios</text>
+<text x="26" y="332" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Jornadas</text>
+<text x="26" y="379" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#262a2d" text-anchor="start">Reportes</text>
+<rect x="12" y="401" width="202" height="39" rx="5" fill="#e9ecef" stroke="none"/>
+<text x="26" y="426" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#262a2d" text-anchor="start">Configuración</text>
+<text x="258" y="108" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#262a2d" text-anchor="start">Configuración laboral</text>
+<text x="258" y="135" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#5d656b" text-anchor="start">Administra las políticas de asistencia de tu organización.</text>
+<rect x="258" y="164" width="982" height="54" rx="6" fill="#fff" stroke="#c6cbd0"/>
+<text x="278" y="197" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#262a2d" text-anchor="start">Continuidad sin conexión</text>
+<rect x="1055" y="173" width="169" height="36" rx="6" fill="#fff" stroke="#c6cbd0"/>
+<polygon points="1085.00,191.00 1087.77,193.34 1087.09,195.59 1083.48,196.00 1082.36,197.36 1082.67,200.98 1080.59,202.09 1077.76,199.83 1076.00,200.00 1073.66,202.77 1071.41,202.09 1071.00,198.48 1069.64,197.36 1066.02,197.67 1064.91,195.59 1067.17,192.76 1067.00,191.00 1064.23,188.66 1064.91,186.41 1068.52,186.00 1069.64,184.64 1069.33,181.02 1071.41,179.91 1074.24,182.17 1076.00,182.00 1078.34,179.23 1080.59,179.91 1081.00,183.52 1082.36,184.64 1085.98,184.33 1087.09,186.41 1084.83,189.24" fill="none" stroke="#5d656b" stroke-width="1.5" stroke-linejoin="round"/><circle cx="1076" cy="191" r="3.5" fill="none" stroke="#5d656b" stroke-width="1.5"/>
+<text x="1094" y="196" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#262a2d" text-anchor="start">Avanzado</text>
+<rect x="258" y="235" width="982" height="355" rx="6" fill="#fff" stroke="#c6cbd0"/>
+<text x="280" y="269" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#262a2d" text-anchor="start">¿Quién puede checar sin conexión?</text>
+<rect x="280" y="288" width="938" height="66" rx="6" fill="#fff" stroke="#c6cbd0"/>
+<circle cx="301" cy="309" r="8" fill="white" stroke="#5d656b" stroke-width="1.4"/>
+<text x="321" y="314" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#262a2d" text-anchor="start">Sólo online</text>
+<text x="321" y="336" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#5d656b" text-anchor="start">Los marcajes se envían al servidor en el momento.</text>
+<rect x="280" y="366" width="938" height="66" rx="6" fill="#e9ecef" stroke="#c6cbd0"/>
+<circle cx="301" cy="387" r="8" fill="white" stroke="#5d656b" stroke-width="1.4"/>
+<circle cx="301" cy="387" r="4" fill="#3c444a"/>
+<text x="321" y="392" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#262a2d" text-anchor="start">Offline supervisado</text>
+<text x="321" y="414" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#5d656b" text-anchor="start">El residente puede guardar capturas locales en su terminal.</text>
+<rect x="280" y="444" width="938" height="66" rx="6" fill="#fff" stroke="#c6cbd0"/>
+<circle cx="301" cy="465" r="8" fill="white" stroke="#5d656b" stroke-width="1.4"/>
+<text x="321" y="470" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#262a2d" text-anchor="start">Offline individual y supervisado</text>
+<text x="321" y="492" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#5d656b" text-anchor="start">También permite checar desde teléfonos personales autorizados.</text>
+<text x="280" y="551" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#5d656b" text-anchor="start">Configuración de ejemplo: offline supervisado.</text>
+<rect x="258" y="605" width="982" height="72" rx="6" fill="#e9ecef" stroke="#c6cbd0"/>
+<text x="278" y="634" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#262a2d" text-anchor="start">Antes de usar el modo offline</text>
+<text x="278" y="657" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#5d656b" text-anchor="start">Cada dispositivo debe estar preparado con conexión. Los recibos locales no son confirmaciones del servidor.</text>
+<rect x="1045" y="700" width="195" height="44" rx="6" fill="#3c444a" stroke="#3c444a"/>
+<text x="1142.5" y="727.0" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Guardar cambios</text>
+<text x="258" y="759" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#5d656b" text-anchor="start">UI-ORG-002 · Wireframe · Datos ficticios · No es configuración real</text>
+</svg>

@@ -1,0 +1,9 @@
+@extends('layouts.employee')
+@section('title','Comprobante de checado')
+@section('content')
+<link rel="stylesheet" href="{{ asset('assets/employee/flow.css') }}">
+<section class="card"><h1>{{ $record->result==='applied'?'Checado confirmado':'Declaración recibida · Pendiente de revisión' }}</h1><p>{{ \App\Attendance\LaborAttendanceState::EVENTS[$record->kind] }} · {{ $receipt['center'] }} · {{ $receipt['point'] }}</p><p>Recibido {{ $receipt['received_at'] }}</p>
+@if($record->result==='pending_review')<p role="status">{{ ['geographic_review'=>'La ubicación es exterior, incierta o no está disponible; solicita revisión al responsable.','exit_without_entry'=>'No hay entrada abierta para esta salida.','duplicate_entry'=>'Ya existe una entrada abierta.','previous_day_open'=>'Hay una jornada anterior sin cerrar.','different_center_open'=>'Existe una entrada abierta en otro centro.','break_without_entry'=>'No hay jornada abierta para iniciar un descanso.','duplicate_break'=>'Ya hay un descanso en curso.','break_end_without_start'=>'No hay descanso activo para finalizar.','exit_during_break'=>'Finaliza el descanso antes de registrar salida.'][$record->reason]??'Se requiere revisión.' }} Tu declaración se conservó sin cambiar el estado operativo. Comunícate con el responsable; no se creó una segunda jornada ni un cierre automático.</p>@else<p>El registro quedó guardado y aplicado al estado operativo.</p>@endif
+@if($receipt['authorship']??null)<p>{{ $receipt['authorship'] }}</p>@endif
+<p>Este comprobante no implica conformidad con jornadas ni un cálculo final.</p><details><summary>⚙ Datos del comprobante</summary><p>Comando {{ $record->command_id }}</p><p>Persistido {{ $receipt['persisted_at'] }} · Declarado {{ $receipt['declared_at']??'No indicado' }}</p></details><a href="{{ route('labor.flow.history',$org) }}">Consultar mis registros</a></section>
+@endsection

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844"><title>UI-CH-003 · temprano</title>
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#f5f6f7" stroke="none"/>
+<rect x="0" y="0" width="390" height="66" rx="0" fill="#fff" stroke="none"/>
+<rect x="16" y="14" width="42" height="40" rx="6" fill="#e8eaed" stroke="#c9ced2"/>
+<text x="37" y="39" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#272b30" text-anchor="middle">CPQ</text>
+<text x="70" y="30" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#272b30" text-anchor="start">CPQ Concreto</text>
+<text x="70" y="49" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#596169" text-anchor="start">Obra A · Asistencia</text>
+<line x1="0" y1="66" x2="390" y2="66" stroke="#c9ced2"/>
+<text x="195" y="824" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#596169" text-anchor="middle">Tecnología Acerca · Datos ficticios</text>
+<rect x="18" y="94" width="354" height="257" rx="9" fill="#fff" stroke="#c9ced2"/>
+<rect x="153" y="110" width="84" height="84" rx="42" fill="#e8eaed" stroke="#c9ced2"/>
+<text x="195" y="169" font-family="DejaVu Sans" font-size="43" font-weight="700" fill="#272b30" text-anchor="middle">✓</text>
+<text x="195" y="229" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#272b30" text-anchor="middle">¡Buen día!</text>
+<text x="195" y="260" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#272b30" text-anchor="middle">06:55</text>
+<text x="195" y="285" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596169" text-anchor="middle">Entrada confirmada · Folio DEMO-024</text>
+<text x="195" y="319" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#272b30" text-anchor="middle">Gracias por tu puntualidad.</text>
+<rect x="18" y="371" width="354" height="113" rx="8" fill="#e8eaed" stroke="#c9ced2"/>
+<text x="34" y="401" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#272b30" text-anchor="start">Información de tu horario</text>
+<text x="34" y="428" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#272b30" text-anchor="start">5 min antes del horario programado.</text>
+<text x="34" y="454" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#596169" text-anchor="start">La hora real del registro se conserva.</text>
+<rect x="18" y="509" width="354" height="42" rx="6" fill="#444a50" stroke="#444a50"/>
+<text x="195.0" y="535.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Listo</text>
+<rect x="18" y="566" width="354" height="42" rx="6" fill="#fff" stroke="#c9ced2"/>
+<text x="195.0" y="592.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#272b30" text-anchor="middle">Ver comprobante</text>
+<text x="195" y="658" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596169" text-anchor="middle">Si existe un error, solicita aclaración.</text>
+</svg>

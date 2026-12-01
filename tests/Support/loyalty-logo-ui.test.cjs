@@ -1,0 +1,17 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const handlers = {}, inputEvents = {}, classes = new Set(), status = {}, remove = {checked:true};
+const input = {files:[], form:{querySelector:()=>remove}, addEventListener:(name,fn)=>inputEvents[name]=fn};
+const zone = {querySelector:()=>input,classList:{add:n=>classes.add(n),remove:n=>classes.delete(n)},addEventListener:(name,fn)=>handlers[name]=fn};
+const source=fs.readFileSync('public/assets/admin/loyalty.js','utf8');
+const start=source.indexOf('// Keep the native file input');
+assert.ok(start>0);
+vm.runInNewContext(source.slice(start),{document:{querySelector:s=>s==='[data-logo-dropzone]'?zone:status}});
+handlers.dragenter();assert.equal(classes.has('is-dragging'),true);
+handlers.drop();assert.equal(classes.has('is-dragging'),false);
+input.files=[{name:'<img onerror=alert(1)>.webp'}];inputEvents.change();
+assert.equal(status.textContent,'<img onerror=alert(1)>.webp · Pulsa Guardar logo para aplicar.');
+assert.equal(remove.checked,false);
+input.files=[];inputEvents.change();assert.equal(status.textContent,'Sin imagen seleccionada.');
+console.log('OK: drag feedback, native input selection, filename as text, removal deselected and empty selection; no automatic submit.');

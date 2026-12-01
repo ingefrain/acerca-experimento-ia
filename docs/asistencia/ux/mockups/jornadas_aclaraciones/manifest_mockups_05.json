@@ -1,0 +1,139 @@
+{
+  "version": "0.1",
+  "estado": "propuesta estática",
+  "pantallas": [
+    {
+      "archivo": "UI-JOR-001_v02_mockup_lista.svg",
+      "pantalla": "Jornadas: filtros y estados independientes",
+      "width": 1440,
+      "height": 920,
+      "sha256": "a0f0050155b37bc90d9bdc66f1a22e9d1fc86caafe573df99817fdce75a88008"
+    },
+    {
+      "archivo": "UI-JOR-001_v01_mockup_detalle.svg",
+      "pantalla": "Originales y cálculo condicional",
+      "width": 1440,
+      "height": 920,
+      "sha256": "f1a3f7dcd3d123be70dfa0925aa4b3ba262e78ff614229b4596d82370cea8fc9"
+    },
+    {
+      "archivo": "UI-JOR-001_v01_mockup_incompleta.svg",
+      "pantalla": "Omisión de salida sin completar tiempos",
+      "width": 1440,
+      "height": 920,
+      "sha256": "758ff6e3acc0b3e07325e15cb26b2beb14c85c7380d0f9afbbcae6189d473cbb"
+    },
+    {
+      "archivo": "UI-JOR-001_v01_mockup_nocturna.svg",
+      "pantalla": "Cruce de medianoche y revisión de clasificación",
+      "width": 1440,
+      "height": 920,
+      "sha256": "2030a96a4910cace0df216de35c3ee09250d0a5812a25472478b186b09f35182"
+    },
+    {
+      "archivo": "UI-JOR-001_v01_mockup_incidencias.svg",
+      "pantalla": "Bandeja de anomalías sin sanciones automáticas",
+      "width": 1440,
+      "height": 920,
+      "sha256": "c4ea3d47a7178a8b9da343fb4a03a8fd0c6824cf2d4de17a3b4947df2ac258d6"
+    },
+    {
+      "archivo": "UI-ACL-002_v01_mockup_bandeja.svg",
+      "pantalla": "Bandeja de aclaraciones y revisión",
+      "width": 1440,
+      "height": 920,
+      "sha256": "314ae2e3531ba1ffbd95a64cce6fc0027ef6a4f5a5442fba5a46e2c7ff6a0bfa"
+    },
+    {
+      "archivo": "UI-ACL-002_v01_mockup_resolucion.svg",
+      "pantalla": "Resolución motivada con original preservado",
+      "width": 1440,
+      "height": 920,
+      "sha256": "e8ddd682a3b04bd7f4224f8f6fc83fc0f1352077b7830e742552b33c4e5a362b"
+    },
+    {
+      "archivo": "UI-ACL-002_v01_mockup_revision_ajuste.svg",
+      "pantalla": "Comparación antes/después y confirmación explícita",
+      "width": 1440,
+      "height": 920,
+      "sha256": "de065612b194a3ffcb4b2d02eedb8e85263716c87046c5dcfd855f40c873e454"
+    },
+    {
+      "archivo": "UI-ACL-002_v01_mockup_rechazada.svg",
+      "pantalla": "Rechazo motivado sin modificar originales",
+      "width": 1440,
+      "height": 920,
+      "sha256": "f5b434b5d29b61ea45745c3b1ce7c5a524cc752c5a333df9a0a9f42f918571d1"
+    },
+    {
+      "archivo": "UI-ACL-002_v01_mockup_conflicto.svg",
+      "pantalla": "Revisión obsoleta y recarga sin sobrescritura",
+      "width": 1440,
+      "height": 920,
+      "sha256": "3506d82ef644f08332c381244c6a79a26d6a7e5995567df868f017b1dc47f6ee"
+    },
+    {
+      "archivo": "UI-JOR-001_v01_mockup_computabilidad.svg",
+      "pantalla": "Revisión de pausa computable y regla aplicada",
+      "width": 1440,
+      "height": 920,
+      "sha256": "f67d9404e198c7522dd4b2fce50a66fc9373caed3d8606f3e56e79fc4ff48ddc"
+    },
+    {
+      "archivo": "UI-JOR-001_v01_mockup_recalculada.svg",
+      "pantalla": "Jornada recalculada con ajuste y versión histórica",
+      "width": 1440,
+      "height": 920,
+      "sha256": "8ea5ee928047ecff29ffd348f5c51fd8f7edb5ea2c5253e72728d309214f34c7"
+    },
+    {
+      "archivo": "UI-JOR-002_v01_mockup_historial.svg",
+      "pantalla": "Historial personal y estados por fecha",
+      "width": 390,
+      "height": 844,
+      "sha256": "f53ed114110b8ff2f4733bd5d299501043deb01fa97fe6cdef13e11aa1b4c3f5"
+    },
+    {
+      "archivo": "UI-JOR-002_v01_mockup_detalle.svg",
+      "pantalla": "Detalle personal de omisión",
+      "width": 390,
+      "height": 844,
+      "sha256": "1bd077c6039852853a65be7cec8a8a0b512d41738009bb066b743af330ed433f"
+    },
+    {
+      "archivo": "UI-ACL-001_v01_mockup_solicitud.svg",
+      "pantalla": "Solicitud personal de salida omitida",
+      "width": 390,
+      "height": 844,
+      "sha256": "2373df6a42a2daa43a91b638b01ccac51b4eeb3086d31f505724cc183dd9b16a"
+    },
+    {
+      "archivo": "UI-ACL-001_v01_mockup_pendiente.svg",
+      "pantalla": "Acuse de solicitud sin acreditar hora propuesta",
+      "width": 390,
+      "height": 844,
+      "sha256": "7f77e2b672ad19b39654e32ecc2b41b5738c9f094cce6bc0a59e7b12ff3be35b"
+    },
+    {
+      "archivo": "UI-ACL-001_v01_mockup_seguimiento.svg",
+      "pantalla": "Seguimiento con ajuste y original separado",
+      "width": 390,
+      "height": 844,
+      "sha256": "cc5f047cb5e1dead957798ac59b3a169b3e6fe21f97f8be94915c818dcfde2a4"
+    },
+    {
+      "archivo": "UI-ACL-001_v01_mockup_desacuerdo.svg",
+      "pantalla": "Desacuerdo posterior sin borrar resolución",
+      "width": 390,
+      "height": 844,
+      "sha256": "e95e71c3885bee98d2f21e5537ddb7e9ee11240749cf4087e537d4a3697572b8"
+    },
+    {
+      "archivo": "UI-JOR-002_v01_mockup_ajuste.svg",
+      "pantalla": "Consulta personal de jornada recalculada",
+      "width": 390,
+      "height": 844,
+      "sha256": "bfbed4836c2fa492292bd42c6cd82d61c50830d0d5c894f9cf8e9b7024f3a2a5"
+    }
+  ]
+}

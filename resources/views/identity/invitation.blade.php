@@ -1,0 +1,14 @@
+@extends('layouts.employee')
+@section('title','Invitación personal')
+@section('content')
+@if(!$invitation)<section class="card"><h1>Invitación no disponible</h1><p>Puede haber vencido, sido utilizada o revocada. Solicita al responsable revisar o reemitir tu invitación.</p><a href="{{ route('login') }}">Entrar a mi cuenta</a></section>
+@else
+<section class="card"><p class="employee-eyebrow">INCORPORACIÓN PERSONAL</p><h1>Tu acceso a {{ $organization->name }}</h1><p>Esta invitación vence el {{ $invitation->expires_at->timezone(config('acerca.timezone'))->format('d/m/Y H:i T') }}. Abrir esta página no activa el acceso.</p><p>Si no reconoces la organización o recibiste el enlace por error, no continúes.</p></section>
+@auth
+<form class="card" method="POST" action="{{ route('identity.invitation.accept',$token) }}">@csrf<input type="hidden" name="mode" value="existing"><h2>Aceptar con mi cuenta</h2><p>Continuarás como {{ auth()->user()->name }}. Tu contraseña y tus otros accesos se conservan.</p><label>Contraseña actual<input type="password" name="current_password" autocomplete="current-password" required></label><label class="identity-check"><input type="checkbox" name="confirm" value="1" required>Acepto mi acceso personal a esta organización.</label><button class="btn btn-primary">Aceptar incorporación</button></form>
+@else
+<form class="card" method="POST" action="{{ route('identity.invitation.login',$token) }}">@csrf<h2>Ya tengo una cuenta Acerca</h2><p>Utiliza tu identidad existente, aunque pertenezcas a otra empresa.</p><button class="btn btn-secondary">Iniciar sesión con mi cuenta</button></form>
+<form class="card" method="POST" action="{{ route('identity.invitation.accept',$token) }}">@csrf<input type="hidden" name="mode" value="new"><h2>Crear mi cuenta</h2><p>Elige tus credenciales personalmente. No necesitas correo para una invitación QR.</p><label>Tu nombre<input name="name" maxlength="255" autocomplete="name" required value="{{ old('name') }}"></label><label>Nombre de usuario<input name="username" maxlength="32" autocomplete="username" required value="{{ old('username') }}"></label><p class="muted">De 3 a 32 caracteres; comienza por una letra.</p>@include('identity.password-fields')@if($invitation->channel==='email')<label class="identity-check"><input type="checkbox" name="personal_email" value="1">El correo donde recibí esta invitación es personal y no corresponde a un puesto compartido. Deseo usarlo para entrar y recuperar mi cuenta.</label><p class="muted">Si no lo confirmas, puedes crear tu cuenta sin correo y entrar con tu nombre de usuario.</p>@endif<label class="identity-check"><input type="checkbox" name="confirm" value="1" required>Acepto crear mi cuenta y mi acceso personal a esta organización.</label><button class="btn btn-primary">Crear cuenta y aceptar</button></form>
+@endauth
+@endif
+@endsection

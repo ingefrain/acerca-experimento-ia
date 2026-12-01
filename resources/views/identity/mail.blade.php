@@ -1,0 +1,1 @@
+<p>ACERCA</p><h1>{{ $actionTitle }}</h1><p>Abre el enlace para revisar y confirmar la acción. Abrirlo no activa una cuenta ni cambia tu contraseña.</p><p><a href="{{ $actionUrl }}">{{ $actionTitle }}</a></p><p>Si no reconoces esta solicitud, no la completes.</p>

@@ -1,0 +1,139 @@
+{
+  "version": "0.1",
+  "estado": "propuesta estática",
+  "pantallas": [
+    {
+      "archivo": "UI-CON-001_v01_mockup_bandeja.svg",
+      "pantalla": "Bandeja de reportes y confirmaciones",
+      "width": 1440,
+      "height": 920,
+      "sha256": "5cab8c231db0861b701aecfed496de88c53c3c805a0a2845a61eccc8bedbdb9c"
+    },
+    {
+      "archivo": "UI-CON-001_v01_mockup_preparacion.svg",
+      "pantalla": "Preparación con faltantes y cierre bloqueado",
+      "width": 1440,
+      "height": 920,
+      "sha256": "f473d760db3cb7bbd0f665a8c305ecc450f6c7acfb72f0d718204aef1e449e90"
+    },
+    {
+      "archivo": "UI-CON-001_v01_mockup_reporte.svg",
+      "pantalla": "Reporte individual publicado, sin conformidad",
+      "width": 1440,
+      "height": 920,
+      "sha256": "041d066e62fd228acdb5a0391d59ee3db5bae2957f1ed93c9f56b1b49019405a"
+    },
+    {
+      "archivo": "UI-CON-001_v01_mockup_manifestacion_patronal.svg",
+      "pantalla": "Manifestación patronal explícita sobre una versión",
+      "width": 1440,
+      "height": 920,
+      "sha256": "513b5d72c2357dcd63881a2a836fea48b6a945f1ec108a354ab0e80570acf082"
+    },
+    {
+      "archivo": "UI-CON-001_v01_mockup_revision_desacuerdo.svg",
+      "pantalla": "Bandeja de desacuerdo con acceso a revisión",
+      "width": 1440,
+      "height": 920,
+      "sha256": "5700f0c1792b05fd9b8316144261d0c2f64ee6cab051c2fdea0350683fcab6c9"
+    },
+    {
+      "archivo": "UI-CON-001_v01_mockup_nueva_version.svg",
+      "pantalla": "Comparación de versiones y nuevas manifestaciones",
+      "width": 1440,
+      "height": 920,
+      "sha256": "b3409c7dcc7c1e69e61f668a875ee3059d02170253e7ab3743163890cd1c6f42"
+    },
+    {
+      "archivo": "UI-CON-001_v01_mockup_publicacion_v2.svg",
+      "pantalla": "Publicación explícita de una versión revisada",
+      "width": 1440,
+      "height": 920,
+      "sha256": "15882ac84909128792ccc772211b2c231a4c9d6d32def6c07ef5dc4ae2a54d00"
+    },
+    {
+      "archivo": "UI-REP-001_v01_mockup_exportacion.svg",
+      "pantalla": "Exportación con alcance, versión y privacidad",
+      "width": 1440,
+      "height": 920,
+      "sha256": "0d6de51598f8b8d2ec4727ef3330a177e15929ddef20468d7f8b1ed2cf794209"
+    },
+    {
+      "archivo": "UI-REP-001_v01_mockup_exportaciones.svg",
+      "pantalla": "Cola de exportaciones y descarga denegada",
+      "width": 1440,
+      "height": 920,
+      "sha256": "fcdfc04b33246043fed27e435e239700515557c1504d16bbda23190e7e2908ff"
+    },
+    {
+      "archivo": "UI-REP-001_v01_mockup_documento.svg",
+      "pantalla": "Vista preliminar de documento imprimible y anexo",
+      "width": 1440,
+      "height": 920,
+      "sha256": "0972d704b4c545a96325a0904f29b153bd9adde62201e6b4026fe728f57cbbc0"
+    },
+    {
+      "archivo": "UI-REP-001_v01_mockup_personal.svg",
+      "pantalla": "Reportes personales: vigente e histórico",
+      "width": 390,
+      "height": 844,
+      "sha256": "e2baa5613710b0be2097091c4a1be920271628b3eb22dc59cf587e2e7962aa17"
+    },
+    {
+      "archivo": "UI-CON-002_v01_mockup_revision.svg",
+      "pantalla": "Reporte personal v1 y manifestaciones",
+      "width": 390,
+      "height": 844,
+      "sha256": "5f8b1257c3a63ad1a171422c47aeea99ea3b0d877644425f0b2c25585d32d747"
+    },
+    {
+      "archivo": "UI-CON-002_v01_mockup_contenido.svg",
+      "pantalla": "Contenido semanal, acceso a detalle y evidencia",
+      "width": 390,
+      "height": 844,
+      "sha256": "6d302cba3c3e340bbb8ef4560033c9bdb4da2fa08a0dbb0298fdfa8a8c2ffad0"
+    },
+    {
+      "archivo": "UI-CON-002_v01_mockup_manifestacion.svg",
+      "pantalla": "Conformidad explícita sin opciones preseleccionadas",
+      "width": 390,
+      "height": 844,
+      "sha256": "67e326cf3eac561ccafdaf75d24e4dceb8916c5cc2e9efbc6f8a06f647effeb8"
+    },
+    {
+      "archivo": "UI-CON-002_v01_mockup_desacuerdo.svg",
+      "pantalla": "Desacuerdo del trabajador con motivo",
+      "width": 390,
+      "height": 844,
+      "sha256": "bf541a7730e76ab3b5da1c6ecc4634e328ed01e46c0de42b348eeac09a059c15"
+    },
+    {
+      "archivo": "UI-CON-002_v01_mockup_acuse.svg",
+      "pantalla": "Acuse propio y acuerdo bilateral de v2",
+      "width": 390,
+      "height": 844,
+      "sha256": "5781c80e3c88a48456fc8cc7425276573bd03941b5185198567ecb1b7f386762"
+    },
+    {
+      "archivo": "UI-CON-002_v01_mockup_version_obsoleta.svg",
+      "pantalla": "Conflicto de versión sin trasladar manifestación",
+      "width": 390,
+      "height": 844,
+      "sha256": "e4b53f51723f9117bc3a8863e513049caf3f18544de8fd9f2fc62399bce5c4ca"
+    },
+    {
+      "archivo": "UI-REP-001_v01_mockup_historico.svg",
+      "pantalla": "Consulta y descarga de versión sustituida",
+      "width": 390,
+      "height": 844,
+      "sha256": "4e41b8eea1c8a7e4da27342506f666e5ab2b13859ac6458b2234b6170918896c"
+    },
+    {
+      "archivo": "UI-CON-002_v01_mockup_detalle_diario_v2.svg",
+      "pantalla": "Detalle diario revisado: originales, ajuste y cómputo",
+      "width": 390,
+      "height": 844,
+      "sha256": "d03924c41cc7a002f650ff231ed641db10e5e5f9af8418e896c2fe99b6ae4d09"
+    }
+  ]
+}

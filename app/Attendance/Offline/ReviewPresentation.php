@@ -1,0 +1,18 @@
+<?php
+namespace App\Attendance\Offline;
+use App\Attendance\Schedules\ScheduleProjection;
+use Carbon\CarbonImmutable as Time;
+use Illuminate\Support\Facades\DB;
+/** Read-only human presentation: never supplies a missing event or changes an original. */
+final class ReviewPresentation {
+ public static function groups(array $rows):array {
+  $groups=[];$active=[];usort($rows,fn($a,$b)=>[$a['employment_id'],$a['declared_at'],$a['id']]<=>[$b['employment_id'],$b['declared_at'],$b['id']]);
+  foreach($rows as $r){$id=$r['employment_id'];if(!isset($active[$id])){$active[$id]=count($groups);$groups[]=['employment_id'=>$id,'name'=>$r['name'],'operational_date'=>$r['operational_date'],'timezone'=>$r['timezone'],'items'=>[]];}$i=$active[$id];$groups[$i]['items'][]=$r;if($r['kind']==='exit')unset($active[$id]);}
+  foreach($groups as &$g){$entry=null;$exit=null;$break=null;$seconds=0;$breaks=[];$issues=[];$state='idle';foreach($g['items'] as $r){$at=Time::parse($r['declared_at'],'UTC');if(($r['status']??'pending_review')!=='pending_review')$issues[]='El estado de recepción requiere atención individual.';if(!in_array($r['kind'],\App\Attendance\LaborAttendanceState::actions($state),true))$issues[]='La secuencia necesita una revisión individual.';
+   if($r['kind']==='entry'){if(!$entry)$entry=$at;$state='open';}elseif($r['kind']==='break_start'){$break=$at;$state='break';}elseif($r['kind']==='break_end'){if($break){$seconds+=max(0,$at->timestamp-$break->timestamp);$breaks[]=['start'=>$break->toIso8601String(),'end'=>$at->toIso8601String()];}$break=null;$state='open';}else{$exit=$at;$state='idle';}
+   foreach($r['reasons'] as $reason)if($reason!=='supervised_declaration_requires_admission')$issues[]=match($reason){'clock_uncertainty'=>'La hora del dispositivo necesita comprobación.','outside_historical_authorization_window'=>'Hay hechos fuera de la vigencia de preparación.','declared_in_future'=>'La hora declarada requiere comprobación.','recovered_under_current_review_authority'=>'Evidencia recuperada bajo otra autorización.',default=>'Hay evidencia que requiere atención.'};}
+   if(!$entry||!$exit||$break)$issues[]='La jornada está incompleta; no hay duración definitiva.';$g+=['entry'=>$entry?->toIso8601String(),'exit'=>$exit?->toIso8601String(),'breaks'=>$breaks,'open_break'=>$break?->toIso8601String(),'closed_break_seconds'=>$seconds,'declared_elapsed_seconds'=>$entry&&$exit&&!$break&& !$issues?$exit->timestamp-$entry->timestamp:null,'issues'=>array_values(array_unique($issues)),'status'=>count(array_unique(array_column($g['items'],'status')))>1?'Estados de recepción distintos':match($g['items'][0]['status']??'pending_review'){'review_rejected'=>'Revisión rechazada','conflict'=>'Conflicto pendiente','rejected'=>'Recepción rechazada','recovery_required'=>'Recuperación necesaria',default=>'Pendiente de revisión'},'candidate'=>!$issues];
+  }unset($g);return $groups;
+ }
+ public static function context(object $d):array{$a=DB::table('labor_offline_authorizations')->where('organization_id',$d->organization_id)->where('id',$d->authorization_id)->first();$pack=json_decode($a->package_json,true);$m=collect($pack['roster'])->firstWhere('employment_id',$d->employment_id);$at=Time::parse($d->declared_at,'UTC');$date=$at->setTimezone($d->calendar_timezone)->toDateString();$previous=Time::parse($date)->subDay()->toDateString();$s=$m['schedule'];if(($d->kind==='entry'||($m['state']['name']??'idle')==='idle')&&isset($m['occurrences'][$date],$m['occurrences'][$previous]))$s=ScheduleProjection::resolveOccurrences($m['occurrences'][$date],$m['occurrences'][$previous],$at);return ['timezone'=>$d->calendar_timezone,'operational_date'=>$s['operational_date']??$date];}
+}

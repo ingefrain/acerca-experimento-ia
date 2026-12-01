@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800"><title>UI-ORG-002 · Configuración patronal</title>
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#f5f6f7" stroke="none"/>
+<rect x="0" y="0" width="1280" height="66" rx="0" fill="#fff" stroke="none"/>
+<text x="30" y="41" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#272b30" text-anchor="start">acerca</text>
+<text x="220" y="39" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#272b30" text-anchor="start">CPQ Concreto · Demostración</text>
+<text x="1245" y="39" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596169" text-anchor="end">Responsable autorizado</text>
+<rect x="0" y="66" width="204" height="734" rx="0" fill="#e8eaed" stroke="none"/>
+<text x="27" y="105" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Resumen</text>
+<text x="27" y="154" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Empleados</text>
+<text x="27" y="203" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Obras</text>
+<text x="27" y="252" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Horarios</text>
+<text x="27" y="301" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Jornadas</text>
+<text x="27" y="350" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Reportes</text>
+<rect x="12" y="376" width="180" height="39" rx="5" fill="#fff" stroke="#c9ced2"/>
+<text x="27" y="399" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#272b30" text-anchor="start">Configuración</text>
+<text x="236" y="111" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#272b30" text-anchor="start">Configuración laboral</text>
+<text x="236" y="139" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#596169" text-anchor="start">Identidad patronal y reglas principales de la organización.</text>
+<rect x="1085" y="87" width="152" height="38" rx="6" fill="#fff" stroke="#c9ced2"/>
+<text x="1161.0" y="111.0" font-family="DejaVu Sans" font-size="14" font-weight="700" fill="#272b30" text-anchor="middle">⚙  Avanzado</text>
+<rect x="236" y="168" width="1002" height="130" rx="8" fill="#fff" stroke="#c9ced2"/>
+<text x="258" y="198" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#272b30" text-anchor="start">Entidad patronal</text>
+<text x="258" y="228" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Una entidad activa · Ejemplo de piloto</text>
+<text x="258" y="256" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596169" text-anchor="start">La razón social y el RFC son independientes del nombre comercial.</text>
+<rect x="1000" y="207" width="212" height="42" rx="6" fill="#fff" stroke="#c9ced2"/>
+<text x="1106.0" y="233.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#272b30" text-anchor="middle">Agregar entidad</text>
+<rect x="236" y="315" width="1002" height="180" rx="8" fill="#fff" stroke="#c9ced2"/>
+<text x="258" y="346" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#596169" text-anchor="start">Razón social</text>
+<text x="715" y="346" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#596169" text-anchor="start">Estado</text>
+<text x="922" y="346" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#596169" text-anchor="start">Acción</text>
+<line x1="258" y1="359" x2="1215" y2="359" stroke="#c9ced2"/>
+<text x="258" y="391" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#272b30" text-anchor="start">Entidad de demostración</text>
+<text x="258" y="416" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596169" text-anchor="start">RFC pendiente de confirmar</text>
+<text x="715" y="393" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#272b30" text-anchor="start">Activa</text>
+<rect x="922" y="374" width="140" height="42" rx="6" fill="#fff" stroke="#c9ced2"/>
+<text x="992.0" y="400.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#272b30" text-anchor="middle">Consultar</text>
+<line x1="258" y1="437" x2="1215" y2="437" stroke="#c9ced2"/>
+<text x="258" y="466" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596169" text-anchor="start">Los cambios de identidad conservan vigencia e historial.</text>
+<rect x="236" y="514" width="1002" height="162" rx="8" fill="#fff" stroke="#c9ced2"/>
+<text x="258" y="545" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#272b30" text-anchor="start">Configuración habitual</text>
+<text x="258" y="575" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#272b30" text-anchor="start">Aviso laboral</text>
+<text x="510" y="575" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Pendiente de publicar</text>
+<rect x="1030" y="555" width="182" height="42" rx="6" fill="#fff" stroke="#c9ced2"/>
+<text x="1121.0" y="581.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#272b30" text-anchor="middle">Gestionar aviso</text>
+<line x1="258" y1="595" x2="1215" y2="595" stroke="#c9ced2"/>
+<text x="258" y="629" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#272b30" text-anchor="start">Políticas de asistencia</text>
+<text x="510" y="629" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#272b30" text-anchor="start">Consultar configuración vigente</text>
+<rect x="1030" y="609" width="182" height="42" rx="6" fill="#fff" stroke="#c9ced2"/>
+<text x="1121.0" y="635.0" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#272b30" text-anchor="middle">Configurar</text>
+<text x="236" y="723" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#596169" text-anchor="start">Avanzado: vigencias, múltiples entidades y políticas especializadas.</text>
+</svg>

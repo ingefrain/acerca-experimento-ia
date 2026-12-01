@@ -1,0 +1,98 @@
+{
+  "type": "Prototipo documental: no motor, no SQL, no prueba real de concurrencia",
+  "checks": [
+    "Teclado/Escape: cierre y devolución de foco.",
+    "Designación exige confirmación explícita del complemento; gestión posterior habilitada en simulación.",
+    "Perfil predefinido a dos personas, ámbito/vigencia y sin grupos o facultades manuales.",
+    "Retirada de dos perfiles completos; otra fuente conservada; cero API y recursos HTTP."
+  ],
+  "screens": [
+    {
+      "name": "designacion-explicita",
+      "width": 320
+    },
+    {
+      "name": "designacion-explicita",
+      "width": 390
+    },
+    {
+      "name": "designacion-explicita",
+      "width": 768
+    },
+    {
+      "name": "designacion-explicita",
+      "width": 1440
+    },
+    {
+      "name": "designacion-explicita",
+      "width": 1920
+    },
+    {
+      "name": "revision-designacion",
+      "width": 320
+    },
+    {
+      "name": "revision-designacion",
+      "width": 390
+    },
+    {
+      "name": "revision-designacion",
+      "width": 768
+    },
+    {
+      "name": "revision-designacion",
+      "width": 1440
+    },
+    {
+      "name": "revision-designacion",
+      "width": 1920
+    },
+    {
+      "name": "asignacion-predefinida",
+      "width": 320
+    },
+    {
+      "name": "asignacion-predefinida",
+      "width": 390
+    },
+    {
+      "name": "asignacion-predefinida",
+      "width": 768
+    },
+    {
+      "name": "asignacion-predefinida",
+      "width": 1440
+    },
+    {
+      "name": "asignacion-predefinida",
+      "width": 1920
+    },
+    {
+      "name": "retiro-masivo",
+      "width": 320
+    },
+    {
+      "name": "retiro-masivo",
+      "width": 390
+    },
+    {
+      "name": "retiro-masivo",
+      "width": 768
+    },
+    {
+      "name": "retiro-masivo",
+      "width": 1440
+    },
+    {
+      "name": "retiro-masivo",
+      "width": 1920
+    }
+  ],
+  "result": "PASS",
+  "operational_files_unchanged": 1522,
+  "backend_concurrency_tests_executed": false,
+  "planned_backend_tests": 60,
+  "local_links_verified": 2586,
+  "databases_accessed": false,
+  "existing_geo_lock": "Inspección de LaborGeolocation::evaluate; no medición de rendimiento"
+}
